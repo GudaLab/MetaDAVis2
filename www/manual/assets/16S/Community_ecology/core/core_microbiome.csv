@@ -1,0 +1,1009 @@
+"","Taxon","Group","Prevalence_percent","Mean_abundance_percent","Core"
+"c__Clostridia_258483","c__Clostridia_258483","All samples",0.34965034965035,0.0048733285221764,FALSE
+"f__Acutalibacteraceae","f__Acutalibacteraceae","All samples",2.44755244755245,0.0198063037756965,FALSE
+"f__Anaerotignaceae","f__Anaerotignaceae","All samples",39.1608391608392,0.0972110227499607,FALSE
+"f__Anaerovoracaceae","f__Anaerovoracaceae","All samples",0.34965034965035,0.021157005097208,FALSE
+"f__Aristaeellaceae","f__Aristaeellaceae","All samples",0,0.00443200077377115,FALSE
+"f__Bacteroidaceae","f__Bacteroidaceae","All samples",1.04895104895105,0.00517800488819796,FALSE
+"f__Burkholderiaceae_A_595427","f__Burkholderiaceae_A_595427","All samples",1.3986013986014,0.0116167888459014,FALSE
+"f__CAG-138","f__CAG-138","All samples",0.34965034965035,0.00793406445072317,FALSE
+"f__CAG-508","f__CAG-508","All samples",25.1748251748252,0.104802804127096,FALSE
+"f__Dehalobacteriaceae","f__Dehalobacteriaceae","All samples",0,0.000873472528318049,FALSE
+"f__Enterobacteriaceae_A_725029","f__Enterobacteriaceae_A_725029","All samples",63.986013986014,0.495365607603718,FALSE
+"f__Lachnospiraceae","f__Lachnospiraceae","All samples",30.4195804195804,0.100811768818097,FALSE
+"f__Megasphaeraceae","f__Megasphaeraceae","All samples",1.04895104895105,0.00519835354018219,FALSE
+"f__Monoglobaceae","f__Monoglobaceae","All samples",0.699300699300699,0.00287357151065442,FALSE
+"f__Muribaculaceae","f__Muribaculaceae","All samples",3.14685314685315,0.0211615224318008,FALSE
+"f__Oscillospiraceae_88309","f__Oscillospiraceae_88309","All samples",2.0979020979021,0.0363226092438252,FALSE
+"f__Ruminococcaceae","f__Ruminococcaceae","All samples",0,0.00282762009301973,FALSE
+"f__UBA660","f__UBA660","All samples",0.34965034965035,0.00552061068849465,FALSE
+"g__51-20","g__51-20","All samples",1.04895104895105,0.00707352493074838,FALSE
+"g__Acutalibacter","g__Acutalibacter","All samples",6.99300699300699,0.0457803051308185,FALSE
+"g__Agathobacter_164117","g__Agathobacter_164117","All samples",8.74125874125874,0.0346105950226003,FALSE
+"g__Alistipes_A_871400","g__Alistipes_A_871400","All samples",5.59440559440559,0.0246019347206765,FALSE
+"g__Alitiscatomonas","g__Alitiscatomonas","All samples",2.0979020979021,0.0145982806556859,FALSE
+"g__Alloprevotella","g__Alloprevotella","All samples",8.39160839160839,0.0306729320005556,FALSE
+"g__Avispirillum","g__Avispirillum","All samples",0,0.00105264731227184,FALSE
+"g__Bacteroides_H_857956","g__Bacteroides_H_857956","All samples",99.6503496503496,1.55071833292046,TRUE
+"g__Bariatricus","g__Bariatricus","All samples",60.4895104895105,0.166041809620622,FALSE
+"g__Blautia_A_141780","g__Blautia_A_141780","All samples",0,0.00303144116928506,FALSE
+"g__Borkfalkia","g__Borkfalkia","All samples",0,0.00120694627152893,FALSE
+"g__Brotaphodocola","g__Brotaphodocola","All samples",26.2237762237762,0.0890523658352703,FALSE
+"g__Butyricimonas","g__Butyricimonas","All samples",2.0979020979021,0.0112646953186985,FALSE
+"g__CAG-217","g__CAG-217","All samples",19.2307692307692,0.0733837009399853,FALSE
+"g__CAG-267","g__CAG-267","All samples",0.699300699300699,0.00407332521851374,FALSE
+"g__CAG-273","g__CAG-273","All samples",25.5244755244755,0.0722604287263816,FALSE
+"g__CAG-302","g__CAG-302","All samples",11.1888111888112,0.0779316742078511,FALSE
+"g__CAG-417","g__CAG-417","All samples",5.59440559440559,0.0316709653723536,FALSE
+"g__Caproiciproducens","g__Caproiciproducens","All samples",0,0.00257579707811626,FALSE
+"g__Clostridium_T","g__Clostridium_T","All samples",4.89510489510489,0.0267488518142661,FALSE
+"g__COE1","g__COE1","All samples",20.6293706293706,0.0943986630333926,FALSE
+"g__Collinsella","g__Collinsella","All samples",16.7832167832168,0.109850874086877,FALSE
+"g__Dialister_37762","g__Dialister_37762","All samples",17.1328671328671,0.160936476807336,FALSE
+"g__Duncaniella","g__Duncaniella","All samples",2.44755244755245,0.00621667832640935,FALSE
+"g__Dysosmobacter","g__Dysosmobacter","All samples",0.34965034965035,0.0024848337749691,FALSE
+"g__Eisenbergiella","g__Eisenbergiella","All samples",96.5034965034965,0.939044344006864,TRUE
+"g__Enterenecus","g__Enterenecus","All samples",0.699300699300699,0.00815387920434463,FALSE
+"g__Enterocloster","g__Enterocloster","All samples",79.7202797202797,0.262673018848455,FALSE
+"g__Eubacterium_I","g__Eubacterium_I","All samples",0.34965034965035,0.0139653479162781,FALSE
+"g__Eubacterium_R","g__Eubacterium_R","All samples",9.79020979020979,0.0503608490691233,FALSE
+"g__Faecalibacterium","g__Faecalibacterium","All samples",14.6853146853147,0.085101009742407,FALSE
+"g__G11","g__G11","All samples",2.44755244755245,0.0161756001251361,FALSE
+"g__Gemella","g__Gemella","All samples",0,0.00172352989876635,FALSE
+"g__Gemmiger_A_73129","g__Gemmiger_A_73129","All samples",31.4685314685315,0.0974135893507809,FALSE
+"g__Jutongia","g__Jutongia","All samples",1.3986013986014,0.0107592038146247,FALSE
+"g__Lachnospira","g__Lachnospira","All samples",100,0.919893855242933,TRUE
+"g__Laedolimicola","g__Laedolimicola","All samples",2.0979020979021,0.0212851853824745,FALSE
+"g__Lawsonibacter","g__Lawsonibacter","All samples",99.6503496503496,0.462350066044972,TRUE
+"g__Merdimmobilis","g__Merdimmobilis","All samples",0.699300699300699,0.0403059516422223,FALSE
+"g__Mesosutterella","g__Mesosutterella","All samples",4.54545454545455,0.0218920606604107,FALSE
+"g__Metaruminococcus_A","g__Metaruminococcus_A","All samples",0,0.00259791557926514,FALSE
+"g__Muricomes_149720","g__Muricomes_149720","All samples",3.14685314685315,0.0270834676633184,FALSE
+"g__Onthenecus","g__Onthenecus","All samples",8.39160839160839,0.0484326437932371,FALSE
+"g__Onthomonas","g__Onthomonas","All samples",0,0.00087691926166178,FALSE
+"g__Parabacteroides_B_862066","g__Parabacteroides_B_862066","All samples",1.3986013986014,0.00895924898101227,FALSE
+"g__Phocaeicola_A","g__Phocaeicola_A","All samples",6.29370629370629,0.0260708672973767,FALSE
+"g__Porcincola","g__Porcincola","All samples",16.7832167832168,0.0664556929743577,FALSE
+"g__Prevotella","g__Prevotella","All samples",94.4055944055944,5.40425004510402,TRUE
+"g__Pseudoruminococcus","g__Pseudoruminococcus","All samples",11.5384615384615,0.0612628943346203,FALSE
+"g__RUG13038","g__RUG13038","All samples",1.74825174825175,0.0181205535970803,FALSE
+"g__RUG13077","g__RUG13077","All samples",2.0979020979021,0.0163789709816435,FALSE
+"g__RUG762","g__RUG762","All samples",0,0.00285794982934959,FALSE
+"g__Ruminococcus_C_58660","g__Ruminococcus_C_58660","All samples",0.699300699300699,0.00334796202089219,FALSE
+"g__Ruthenibacterium","g__Ruthenibacterium","All samples",0.34965034965035,0.00570476496064348,FALSE
+"g__Sarcina_200052","g__Sarcina_200052","All samples",2.7972027972028,0.0194199407219033,FALSE
+"g__SFEL01","g__SFEL01","All samples",6.64335664335664,0.0341107108490598,FALSE
+"g__SFLA01","g__SFLA01","All samples",0,0.00128397239987928,FALSE
+"g__SFMI01","g__SFMI01","All samples",80.4195804195804,0.543525567034391,TRUE
+"g__Solibaculum","g__Solibaculum","All samples",0,0.000718114821057461,FALSE
+"g__Terrisporobacter","g__Terrisporobacter","All samples",0,0.00734483216576508,FALSE
+"g__Tidjanibacter","g__Tidjanibacter","All samples",1.04895104895105,0.00626519669501991,FALSE
+"g__UBA5905","g__UBA5905","All samples",6.29370629370629,0.0399184396803208,FALSE
+"g__Veillonella_A","g__Veillonella_A","All samples",34.2657342657343,0.250044853890038,FALSE
+"o__Christensenellales","o__Christensenellales","All samples",3.14685314685315,0.03050606170511,FALSE
+"o__Lachnospirales","o__Lachnospirales","All samples",0,0.00380970405454478,FALSE
+"s__aceti","s__aceti","All samples",97.5524475524475,0.854930740984678,TRUE
+"s__acetigignens","s__acetigignens","All samples",99.3006993006993,1.01200489061318,TRUE
+"s__adiacens","s__adiacens","All samples",0,0.0074557325000145,FALSE
+"s__alactolyticus","s__alactolyticus","All samples",2.44755244755245,0.00816210760685095,FALSE
+"s__aldenensis","s__aldenensis","All samples",29.3706293706294,0.097145924322607,FALSE
+"s__aminivorans","s__aminivorans","All samples",0.699300699300699,0.0089951686565906,FALSE
+"s__ammoniilytica","s__ammoniilytica","All samples",6.64335664335664,0.0250106069174594,FALSE
+"s__ammoniilyticum","s__ammoniilyticum","All samples",0,0.0120846847110025,FALSE
+"s__amylophila","s__amylophila","All samples",40.5594405594406,0.18418317059485,FALSE
+"s__argi","s__argi","All samples",2.44755244755245,0.0202028643268753,FALSE
+"s__asaccharolyticus","s__asaccharolyticus","All samples",0.34965034965035,0.0248489036862397,FALSE
+"s__atypica","s__atypica","All samples",64.3356643356643,0.257488261107667,FALSE
+"s__bartlettii","s__bartlettii","All samples",25.5244755244755,0.0785488336875065,FALSE
+"s__bifidum","s__bifidum","All samples",2.0979020979021,0.01842771606771,FALSE
+"s__biformis","s__biformis","All samples",5.94405594405594,0.0462056962494444,FALSE
+"s__bovis","s__bovis","All samples",1.3986013986014,0.00823855929996673,FALSE
+"s__breve","s__breve","All samples",39.1608391608392,0.385615904343741,FALSE
+"s__bromii_B","s__bromii_B","All samples",91.2587412587413,0.590114533744272,TRUE
+"s__buccae","s__buccae","All samples",0.34965034965035,0.00268220251862467,FALSE
+"s__buccalis","s__buccalis","All samples",0,0.00100420998034824,FALSE
+"s__butyrica","s__butyrica","All samples",2.44755244755245,0.0225427356471891,FALSE
+"s__butyricigenerans","s__butyricigenerans","All samples",100,2.09919201275726,TRUE
+"s__butyriciproducens","s__butyriciproducens","All samples",95.1048951048951,0.295728749655055,TRUE
+"s__caccae","s__caccae","All samples",99.6503496503496,0.94311395392404,TRUE
+"s__caecimuris","s__caecimuris","All samples",11.5384615384615,0.05587829667413,FALSE
+"s__callidus","s__callidus","All samples",24.8251748251748,0.0828232134038707,FALSE
+"s__catus_A","s__catus_A","All samples",4.89510489510489,0.0375237916455196,FALSE
+"s__celatum","s__celatum","All samples",10.8391608391608,0.0557126870534634,FALSE
+"s__celeris","s__celeris","All samples",0,0.00430297957920487,FALSE
+"s__cellulosilyticus","s__cellulosilyticus","All samples",55.5944055944056,0.220534671038655,FALSE
+"s__chartatabidum","s__chartatabidum","All samples",11.1888111888112,0.0515686772062386,FALSE
+"s__chipingensis","s__chipingensis","All samples",63.6363636363636,0.305081418661055,FALSE
+"s__clara","s__clara","All samples",39.8601398601399,0.215959986290441,FALSE
+"s__clarus","s__clarus","All samples",11.5384615384615,0.0442995424167694,FALSE
+"s__clostridioformis","s__clostridioformis","All samples",97.9020979020979,0.364789473898016,TRUE
+"s__colihominis","s__colihominis","All samples",2.7972027972028,0.0254363930093213,FALSE
+"s__communis","s__communis","All samples",14.6853146853147,0.0504817107864353,FALSE
+"s__coprocola","s__coprocola","All samples",99.3006993006993,1.74853230800952,TRUE
+"s__coprophilus","s__coprophilus","All samples",24.4755244755245,0.258991654896128,FALSE
+"s__crossotus","s__crossotus","All samples",2.7972027972028,0.0222636805107513,FALSE
+"s__defectiva","s__defectiva","All samples",0,0.000750709135520934,FALSE
+"s__dispar","s__dispar","All samples",0.699300699300699,0.004325809777879,FALSE
+"s__distasonis","s__distasonis","All samples",99.6503496503496,1.55030562103876,TRUE
+"s__dorei","s__dorei","All samples",99.6503496503496,3.06058263596714,TRUE
+"s__effluvii","s__effluvii","All samples",50.3496503496504,0.143570547123851,FALSE
+"s__eggerthii","s__eggerthii","All samples",36.7132867132867,0.146133873678474,FALSE
+"s__eligens","s__eligens","All samples",100,2.07119313334019,TRUE
+"s__elsdenii","s__elsdenii","All samples",48.6013986013986,0.403560197129219,FALSE
+"s__equolifaciens","s__equolifaciens","All samples",0,0.00151925338758492,FALSE
+"s__eutactus","s__eutactus","All samples",30.7692307692308,0.112323891719878,FALSE
+"s__excrementihominis","s__excrementihominis","All samples",99.3006993006993,1.18060840919514,TRUE
+"s__faecale","s__faecale","All samples",8.39160839160839,0.135895230636258,FALSE
+"s__faecalis","s__faecalis","All samples",1.04895104895105,0.00446156674953048,FALSE
+"s__faecicola","s__faecicola","All samples",72.7272727272727,0.210971123700911,FALSE
+"s__faecigallinarum","s__faecigallinarum","All samples",9.09090909090909,0.0498541303642474,FALSE
+"s__faecihominis","s__faecihominis","All samples",3.14685314685315,0.0144941197772789,FALSE
+"s__faecipullorum","s__faecipullorum","All samples",0.699300699300699,0.00419274550930217,FALSE
+"s__faecis","s__faecis","All samples",98.9510489510489,1.0195261745485,TRUE
+"s__faecium","s__faecium","All samples",96.1538461538462,1.11644410989101,TRUE
+"s__fastidiosa","s__fastidiosa","All samples",96.8531468531469,0.736374741530866,TRUE
+"s__fastidiosus","s__fastidiosus","All samples",3.4965034965035,0.0184124063669893,FALSE
+"s__fermentans","s__fermentans","All samples",9.44055944055944,0.0498037143672075,FALSE
+"s__fessum","s__fessum","All samples",100,0.74179653830925,TRUE
+"s__finegoldii","s__finegoldii","All samples",81.4685314685315,0.257375294066958,TRUE
+"s__formicigenerans","s__formicigenerans","All samples",4.54545454545455,0.0401117420874873,FALSE
+"s__formicilis","s__formicilis","All samples",91.2587412587413,0.523555151087742,TRUE
+"s__formigenes","s__formigenes","All samples",0,0.00138648673827213,FALSE
+"s__fragilis","s__fragilis","All samples",99.6503496503496,2.31898787363273,TRUE
+"s__fusiformis","s__fusiformis","All samples",97.9020979020979,0.690533969810573,TRUE
+"s__gabavorous","s__gabavorous","All samples",3.14685314685315,0.0371873205308685,FALSE
+"s__gallinarum","s__gallinarum","All samples",8.04195804195804,0.0319902255552874,FALSE
+"s__gallistercoris","s__gallistercoris","All samples",11.5384615384615,0.0417697485679708,FALSE
+"s__glycyrrhizinilytica_A","s__glycyrrhizinilytica_A","All samples",1.04895104895105,0.0115457832704841,FALSE
+"s__gnavus","s__gnavus","All samples",98.6013986013986,0.611931067489077,TRUE
+"s__goldsteinii","s__goldsteinii","All samples",11.1888111888112,0.0480139698373943,FALSE
+"s__gordonii","s__gordonii","All samples",0,0.00270795495263941,FALSE
+"s__hadrus","s__hadrus","All samples",78.3216783216783,0.232733327226262,FALSE
+"s__hallii","s__hallii","All samples",0,0.00922865646211331,FALSE
+"s__hathewayi_A","s__hathewayi_A","All samples",22.027972027972,0.0949179648749478,FALSE
+"s__histaminiformans","s__histaminiformans","All samples",6.29370629370629,0.0395186014436088,FALSE
+"s__hominis","s__hominis","All samples",100,1.06323745212524,TRUE
+"s__hongkongensis","s__hongkongensis","All samples",1.3986013986014,0.0075870796113003,FALSE
+"s__huaianensis","s__huaianensis","All samples",3.4965034965035,0.0185017789894295,FALSE
+"s__ihumii","s__ihumii","All samples",1.3986013986014,0.0195044095404037,FALSE
+"s__ilealis","s__ilealis","All samples",32.8671328671329,0.173590375364446,FALSE
+"s__indica","s__indica","All samples",1.3986013986014,0.00780119679972714,FALSE
+"s__indistinctus","s__indistinctus","All samples",3.4965034965035,0.0305133544284457,FALSE
+"s__innocuum","s__innocuum","All samples",0,0.0116784275322469,FALSE
+"s__intestinalis","s__intestinalis","All samples",96.1538461538462,0.577513598332524,TRUE
+"s__intestini","s__intestini","All samples",5.59440559440559,0.0300810972578257,FALSE
+"s__intestinigallinarum","s__intestinigallinarum","All samples",11.8881118881119,0.0633814402503163,FALSE
+"s__intestinihominis","s__intestinihominis","All samples",66.7832167832168,0.302838100401065,FALSE
+"s__inulinivorans","s__inulinivorans","All samples",100,1.79310016701645,TRUE
+"s__invisus","s__invisus","All samples",98.6013986013986,2.19240706650501,TRUE
+"s__johnsonii","s__johnsonii","All samples",20.2797202797203,0.0767657155029848,FALSE
+"s__kerstersii","s__kerstersii","All samples",1.74825174825175,0.00753340586058091,FALSE
+"s__kribbi","s__kribbi","All samples",99.3006993006993,0.992459928936882,TRUE
+"s__lactaris","s__lactaris","All samples",31.1188811188811,0.103305848803896,FALSE
+"s__lactatifermentans","s__lactatifermentans","All samples",45.8041958041958,0.136003933016279,FALSE
+"s__lactatiformans","s__lactatiformans","All samples",43.7062937062937,0.127401673040401,FALSE
+"s__lascolaii","s__lascolaii","All samples",0.699300699300699,0.00483233629624019,FALSE
+"s__lavalensis","s__lavalensis","All samples",7.34265734265734,0.0464287476025378,FALSE
+"s__lenta","s__lenta","All samples",0.699300699300699,0.0182903951302939,FALSE
+"s__leptum","s__leptum","All samples",37.7622377622378,0.154345394655427,FALSE
+"s__longicatena","s__longicatena","All samples",24.4755244755245,0.0893000751161316,FALSE
+"s__mannosilyticum","s__mannosilyticum","All samples",0.34965034965035,0.00914284820349639,FALSE
+"s__marmotae","s__marmotae","All samples",97.9020979020979,1.93054437799729,TRUE
+"s__massiliensis","s__massiliensis","All samples",95.8041958041958,0.790213203023596,TRUE
+"s__megalosphaeroides","s__megalosphaeroides","All samples",1.74825174825175,0.0103019148266452,FALSE
+"s__merdae","s__merdae","All samples",98.9510489510489,0.915877391386029,TRUE
+"s__merdipullorum","s__merdipullorum","All samples",1.3986013986014,0.010359643564541,FALSE
+"s__micra","s__micra","All samples",0,0.00186462400153002,FALSE
+"s__micronuciformis","s__micronuciformis","All samples",1.74825174825175,0.0127428868442179,FALSE
+"s__mirabilis","s__mirabilis","All samples",0.34965034965035,0.00276912659920191,FALSE
+"s__mitsuokai","s__mitsuokai","All samples",0.699300699300699,0.00326928042981463,FALSE
+"s__morganii_731151","s__morganii_731151","All samples",1.3986013986014,0.00447439315609574,FALSE
+"s__mortiferum","s__mortiferum","All samples",8.39160839160839,0.0922905906809311,FALSE
+"s__muciniphila_D_776786","s__muciniphila_D_776786","All samples",32.5174825174825,0.49587589774859,FALSE
+"s__mulieris","s__mulieris","All samples",5.59440559440559,0.0307052520604819,FALSE
+"s__multacida","s__multacida","All samples",13.6363636363636,0.0600490757346598,FALSE
+"s__multiformis","s__multiformis","All samples",20.979020979021,0.123313623866407,FALSE
+"s__muris","s__muris","All samples",2.44755244755245,0.0277365433396289,FALSE
+"s__muris_A","s__muris_A","All samples",1.04895104895105,0.00472574078201197,FALSE
+"s__neonatale","s__neonatale","All samples",0.34965034965035,0.00244686712466529,FALSE
+"s__niger","s__niger","All samples",0.34965034965035,0.00857097200371826,FALSE
+"s__nordii","s__nordii","All samples",19.5804195804196,0.0720135291344693,FALSE
+"s__obeum","s__obeum","All samples",48.6013986013986,0.122132751133132,FALSE
+"s__oleiciplenus","s__oleiciplenus","All samples",3.14685314685315,0.0190047596944294,FALSE
+"s__onderdonkii","s__onderdonkii","All samples",78.3216783216783,0.392538612475174,FALSE
+"s__oralis_E_351036","s__oralis_E_351036","All samples",0,0.00781392657931851,FALSE
+"s__pacaense","s__pacaense","All samples",0,0.00462541556389561,FALSE
+"s__pamelaeae","s__pamelaeae","All samples",0,0.00076095108573638,FALSE
+"s__paraformigenes","s__paraformigenes","All samples",0,0.00152185379944753,FALSE
+"s__parainfluenzae_P","s__parainfluenzae_P","All samples",79.020979020979,0.515564128142845,FALSE
+"s__parasanguinis","s__parasanguinis","All samples",5.59440559440559,0.0515714956554272,FALSE
+"s__paravirosa","s__paravirosa","All samples",1.04895104895105,0.00460376745891021,FALSE
+"s__parvirubra","s__parvirubra","All samples",5.59440559440559,0.0335526058277947,FALSE
+"s__pectinilyticus","s__pectinilyticus","All samples",2.7972027972028,0.0189371372873944,FALSE
+"s__pectinoschiza_B","s__pectinoschiza_B","All samples",89.5104895104895,0.427729695466494,TRUE
+"s__phoceensis","s__phoceensis","All samples",82.8671328671329,0.318583109146,TRUE
+"s__piger_A","s__piger_A","All samples",8.04195804195804,0.0382062627484833,FALSE
+"s__piscolens","s__piscolens","All samples",3.4965034965035,0.0196693015188161,FALSE
+"s__plebeius","s__plebeius","All samples",100,3.83330270562022,TRUE
+"s__plexicaudatum","s__plexicaudatum","All samples",0,0.00440650657494584,FALSE
+"s__pneumosintes","s__pneumosintes","All samples",0.34965034965035,0.00556550081001291,FALSE
+"s__porci","s__porci","All samples",8.39160839160839,0.0372771542010915,FALSE
+"s__prausnitzii","s__prausnitzii","All samples",100,6.33477764281261,TRUE
+"s__propionicifaciens","s__propionicifaciens","All samples",4.1958041958042,0.0201066224355185,FALSE
+"s__pseudocatenulatum","s__pseudocatenulatum","All samples",56.993006993007,0.507459940569248,FALSE
+"s__psychrotolerans","s__psychrotolerans","All samples",0,0.0058433254585233,FALSE
+"s__pullicaecorum","s__pullicaecorum","All samples",0.34965034965035,0.00777383998095243,FALSE
+"s__putredinis","s__putredinis","All samples",96.8531468531469,0.784130023188106,TRUE
+"s__qucibialis","s__qucibialis","All samples",94.0559440559441,1.11469837337021,TRUE
+"s__ramosa","s__ramosa","All samples",4.89510489510489,0.0320480025540417,FALSE
+"s__ramulus","s__ramulus","All samples",1.04895104895105,0.00993266654072768,FALSE
+"s__rara","s__rara","All samples",1.04895104895105,0.00499510983135377,FALSE
+"s__rectalis","s__rectalis","All samples",98.9510489510489,1.30697045198972,TRUE
+"s__rogosae","s__rogosae","All samples",30.0699300699301,0.126266631632549,FALSE
+"s__rupellensis","s__rupellensis","All samples",92.6573426573427,1.93397289060193,TRUE
+"s__saccharivorans","s__saccharivorans","All samples",73.7762237762238,0.167140791998852,FALSE
+"s__saccharolyticum_A","s__saccharolyticum_A","All samples",36.3636363636364,0.128823158398001,FALSE
+"s__salivarius","s__salivarius","All samples",1.74825174825175,0.0137702083351273,FALSE
+"s__salyersiae","s__salyersiae","All samples",24.8251748251748,0.0969014980956222,FALSE
+"s__sanguinis","s__sanguinis","All samples",9.09090909090909,0.0475463272265706,FALSE
+"s__sartorii","s__sartorii","All samples",1.3986013986014,0.00444765741508283,FALSE
+"s__saudiense","s__saudiense","All samples",1.74825174825175,0.00858658427089956,FALSE
+"s__scindens","s__scindens","All samples",1.74825174825175,0.01450944725709,FALSE
+"s__secundus","s__secundus","All samples",0,0.00460489523000208,FALSE
+"s__shahii","s__shahii","All samples",63.2867132867133,0.16016740970316,FALSE
+"s__siraeum","s__siraeum","All samples",44.4055944055944,0.212008685349723,FALSE
+"s__soehngenii","s__soehngenii","All samples",0,0.00792398755926553,FALSE
+"s__sordellii","s__sordellii","All samples",1.74825174825175,0.0120522135159186,FALSE
+"s__sp000154245","s__sp000154245","All samples",8.04195804195804,0.0326552553714222,FALSE
+"s__sp000177015","s__sp000177015","All samples",70.979020979021,0.195930332815933,FALSE
+"s__sp000186165","s__sp000186165","All samples",0,0.00229850439832991,FALSE
+"s__sp000209385","s__sp000209385","All samples",1.3986013986014,0.00794789299969477,FALSE
+"s__sp000403435","s__sp000403435","All samples",77.6223776223776,0.187901445268577,FALSE
+"s__sp000431335","s__sp000431335","All samples",36.3636363636364,0.106250588362927,FALSE
+"s__sp000431375","s__sp000431375","All samples",100,0.757596132056346,TRUE
+"s__sp000431795","s__sp000431795","All samples",3.4965034965035,0.0308088542971131,FALSE
+"s__sp000432435","s__sp000432435","All samples",95.1048951048951,1.05831664066037,TRUE
+"s__sp000433635","s__sp000433635","All samples",10.1398601398601,0.0424961836151313,FALSE
+"s__sp000434315","s__sp000434315","All samples",14.3356643356643,0.0536945685822082,FALSE
+"s__sp000434635","s__sp000434635","All samples",86.3636363636364,0.391986471146694,TRUE
+"s__sp000435055","s__sp000435055","All samples",11.5384615384615,0.0556097113191242,FALSE
+"s__sp000435675","s__sp000435675","All samples",0,0.000770538169007979,FALSE
+"s__sp000435815","s__sp000435815","All samples",0.34965034965035,0.0151505424529303,FALSE
+"s__sp000436835","s__sp000436835","All samples",8.39160839160839,0.038605774568396,FALSE
+"s__sp000437355","s__sp000437355","All samples",0,0.00331849516258393,FALSE
+"s__sp000492175","s__sp000492175","All samples",0,0.00445022529772645,FALSE
+"s__sp001305115","s__sp001305115","All samples",5.24475524475525,0.0306227077989721,FALSE
+"s__sp001941225","s__sp001941225","All samples",96.8531468531469,0.377915369991844,TRUE
+"s__sp002159645","s__sp002159645","All samples",2.44755244755245,0.00588721166975882,FALSE
+"s__sp002160755","s__sp002160755","All samples",0,0.0018342423372497,FALSE
+"s__sp002299265","s__sp002299265","All samples",0.34965034965035,0.00448406435643383,FALSE
+"s__sp002320035","s__sp002320035","All samples",88.8111888111888,0.459591847918787,TRUE
+"s__sp002371215","s__sp002371215","All samples",1.04895104895105,0.0069518942448394,FALSE
+"s__sp002437905","s__sp002437905","All samples",0,0.00417959294821263,FALSE
+"s__sp002449395","s__sp002449395","All samples",3.14685314685315,0.0131087836800053,FALSE
+"s__sp002491305","s__sp002491305","All samples",2.0979020979021,0.0547189507655946,FALSE
+"s__sp003438075","s__sp003438075","All samples",71.3286713286713,0.876847751779663,FALSE
+"s__sp003467125","s__sp003467125","All samples",3.84615384615385,0.0208098724764091,FALSE
+"s__sp003477405","s__sp003477405","All samples",0,0.00626478068064785,FALSE
+"s__sp003477995","s__sp003477995","All samples",0,0.00157392725621948,FALSE
+"s__sp003478355","s__sp003478355","All samples",59.4405594405594,0.167266486109377,FALSE
+"s__sp003481825","s__sp003481825","All samples",93.7062937062937,0.300307817293755,TRUE
+"s__sp003491505","s__sp003491505","All samples",30.4195804195804,0.0842309705324118,FALSE
+"s__sp003507395","s__sp003507395","All samples",9.09090909090909,0.0303840770777054,FALSE
+"s__sp003529475","s__sp003529475","All samples",11.1888111888112,0.0514206936362228,FALSE
+"s__sp003538135","s__sp003538135","All samples",43.3566433566434,0.199040065257349,FALSE
+"s__sp003611875","s__sp003611875","All samples",3.4965034965035,0.0167547767478292,FALSE
+"s__sp004553575","s__sp004553575","All samples",0,0.0012055062133186,FALSE
+"s__sp011957885","s__sp011957885","All samples",0,0.0027094199783677,FALSE
+"s__sp900066135","s__sp900066135","All samples",0,0.00522966868512703,FALSE
+"s__sp900066535","s__sp900066535","All samples",100,0.668364647748168,TRUE
+"s__sp900113995","s__sp900113995","All samples",0,0.000860813170214322,FALSE
+"s__sp900317525","s__sp900317525","All samples",29.7202797202797,0.106252605354047,FALSE
+"s__sp900542245","s__sp900542245","All samples",0,0.00629554753013649,FALSE
+"s__sp900542285","s__sp900542285","All samples",0,0.0019750517856994,FALSE
+"s__sp900543675","s__sp900543675","All samples",0.34965034965035,0.00329546917102099,FALSE
+"s__sp900545305","s__sp900545305","All samples",2.7972027972028,0.0213781393058338,FALSE
+"s__sp900546745","s__sp900546745","All samples",1.04895104895105,0.00301102828017802,FALSE
+"s__sp900547445","s__sp900547445","All samples",1.3986013986014,0.0160023128856056,FALSE
+"s__sp900548305","s__sp900548305","All samples",10.4895104895105,0.0611136040348356,FALSE
+"s__sp900548875","s__sp900548875","All samples",11.5384615384615,0.0799060692330956,FALSE
+"s__sp900552255","s__sp900552255","All samples",0.699300699300699,0.00319924169269857,FALSE
+"s__spiroformis","s__spiroformis","All samples",0,0.00132727640616387,FALSE
+"s__splanchnicus","s__splanchnicus","All samples",33.2167832167832,0.0873439484861098,FALSE
+"s__stercorea","s__stercorea","All samples",52.4475524475524,0.56527154195458,FALSE
+"s__stercoris","s__stercoris","All samples",100,1.76172199058071,TRUE
+"s__succinatiphilus","s__succinatiphilus","All samples",22.7272727272727,0.245685722003006,FALSE
+"s__succinatutens_B","s__succinatutens_B","All samples",5.59440559440559,0.0350654743805775,FALSE
+"s__suis","s__suis","All samples",1.04895104895105,0.056657233030321,FALSE
+"s__symbiosa","s__symbiosa","All samples",17.8321678321678,0.0785925501109423,FALSE
+"s__synergistica","s__synergistica","All samples",0.34965034965035,0.00348786277166755,FALSE
+"s__tayi","s__tayi","All samples",16.4335664335664,0.0626241286517414,FALSE
+"s__thermophilus","s__thermophilus","All samples",66.4335664335664,0.201647257665216,FALSE
+"s__thetaiotaomicron","s__thetaiotaomicron","All samples",99.6503496503496,1.17972735155286,TRUE
+"s__timonensis","s__timonensis","All samples",18.8811188811189,0.153827291600477,FALSE
+"s__torques","s__torques","All samples",92.3076923076923,0.359374874144292,TRUE
+"s__ulcerans","s__ulcerans","All samples",2.0979020979021,0.0181930886602048,FALSE
+"s__uniformis","s__uniformis","All samples",100,3.65973436277662,TRUE
+"s__ventriosum","s__ventriosum","All samples",70.2797202797203,0.225637922417133,FALSE
+"s__vincentii","s__vincentii","All samples",1.74825174825175,0.0110374741291835,FALSE
+"s__virosa","s__virosa","All samples",2.44755244755245,0.0153178861640833,FALSE
+"s__vulgatus","s__vulgatus","All samples",100,9.44967591780617,TRUE
+"s__wadsworthensis_A_565807","s__wadsworthensis_A_565807","All samples",13.2867132867133,0.0767271036389017,FALSE
+"s__wadsworthensis_A_565869","s__wadsworthensis_A_565869","All samples",11.1888111888112,0.0837767016111692,FALSE
+"s__wadsworthia","s__wadsworthia","All samples",68.5314685314685,0.168007019459935,FALSE
+"s__welbionis","s__welbionis","All samples",88.4615384615385,0.253181831031163,TRUE
+"s__wexlerae","s__wexlerae","All samples",94.0559440559441,0.294164111737297,TRUE
+"s__xylaniphila","s__xylaniphila","All samples",2.44755244755245,0.0158015279955214,FALSE
+"s__xylanisolvens","s__xylanisolvens","All samples",99.3006993006993,1.18373678513538,TRUE
+"c__Clostridia_2584831","c__Clostridia_258483","Healthy",0.699300699300699,0.00557797719105724,FALSE
+"f__Acutalibacteraceae1","f__Acutalibacteraceae","Healthy",2.7972027972028,0.0238664676574059,FALSE
+"f__Anaerotignaceae1","f__Anaerotignaceae","Healthy",32.1678321678322,0.0879557275529762,FALSE
+"f__Anaerovoracaceae1","f__Anaerovoracaceae","Healthy",0,0.0211334464987835,FALSE
+"f__Aristaeellaceae1","f__Aristaeellaceae","Healthy",0,0.00188360897167569,FALSE
+"f__Bacteroidaceae1","f__Bacteroidaceae","Healthy",1.3986013986014,0.00793042873334464,FALSE
+"f__Burkholderiaceae_A_5954271","f__Burkholderiaceae_A_595427","Healthy",0.699300699300699,0.0142665435459907,FALSE
+"f__CAG-1381","f__CAG-138","Healthy",0.699300699300699,0.00880686155675085,FALSE
+"f__CAG-5081","f__CAG-508","Healthy",15.3846153846154,0.0744317357139312,FALSE
+"f__Dehalobacteriaceae1","f__Dehalobacteriaceae","Healthy",0,0.000757555322449637,FALSE
+"f__Enterobacteriaceae_A_7250291","f__Enterobacteriaceae_A_725029","Healthy",44.7552447552448,0.448830250467933,FALSE
+"f__Lachnospiraceae1","f__Lachnospiraceae","Healthy",22.3776223776224,0.0825949682186849,FALSE
+"f__Megasphaeraceae1","f__Megasphaeraceae","Healthy",0.699300699300699,0.00140483171668932,FALSE
+"f__Monoglobaceae1","f__Monoglobaceae","Healthy",1.3986013986014,0.00366858949525878,FALSE
+"f__Muribaculaceae1","f__Muribaculaceae","Healthy",3.4965034965035,0.0178975846451141,FALSE
+"f__Oscillospiraceae_883091","f__Oscillospiraceae_88309","Healthy",1.3986013986014,0.0337465808298002,FALSE
+"f__Ruminococcaceae1","f__Ruminococcaceae","Healthy",0,0.00218086683692865,FALSE
+"f__UBA6601","f__UBA660","Healthy",0.699300699300699,0.00464241589962659,FALSE
+"g__51-201","g__51-20","Healthy",2.0979020979021,0.0123426134872206,FALSE
+"g__Acutalibacter1","g__Acutalibacter","Healthy",7.69230769230769,0.0485072539959016,FALSE
+"g__Agathobacter_1641171","g__Agathobacter_164117","Healthy",9.09090909090909,0.0498565820795872,FALSE
+"g__Alistipes_A_8714001","g__Alistipes_A_871400","Healthy",4.1958041958042,0.0224683024365176,FALSE
+"g__Alitiscatomonas1","g__Alitiscatomonas","Healthy",1.3986013986014,0.0155679421451398,FALSE
+"g__Alloprevotella1","g__Alloprevotella","Healthy",11.8881118881119,0.0443432517922387,FALSE
+"g__Avispirillum1","g__Avispirillum","Healthy",0,0.000881020581873474,FALSE
+"g__Bacteroides_H_8579561","g__Bacteroides_H_857956","Healthy",100,1.44865732396209,TRUE
+"g__Bariatricus1","g__Bariatricus","Healthy",62.9370629370629,0.176872662516196,FALSE
+"g__Blautia_A_1417801","g__Blautia_A_141780","Healthy",0,0.00307163416832628,FALSE
+"g__Borkfalkia1","g__Borkfalkia","Healthy",0,0.000809389097855756,FALSE
+"g__Brotaphodocola1","g__Brotaphodocola","Healthy",34.965034965035,0.116924056997711,FALSE
+"g__Butyricimonas1","g__Butyricimonas","Healthy",2.7972027972028,0.0117687458271719,FALSE
+"g__CAG-2171","g__CAG-217","Healthy",18.8811188811189,0.0660566974080413,FALSE
+"g__CAG-2671","g__CAG-267","Healthy",1.3986013986014,0.00812240368069793,FALSE
+"g__CAG-2731","g__CAG-273","Healthy",13.986013986014,0.0482156740484117,FALSE
+"g__CAG-3021","g__CAG-302","Healthy",8.39160839160839,0.031589040641709,FALSE
+"g__CAG-4171","g__CAG-417","Healthy",4.89510489510489,0.0313176666215728,FALSE
+"g__Caproiciproducens1","g__Caproiciproducens","Healthy",0,0.00159207494509729,FALSE
+"g__Clostridium_T1","g__Clostridium_T","Healthy",4.89510489510489,0.0308401158990157,FALSE
+"g__COE11","g__COE1","Healthy",13.986013986014,0.0777061695557579,FALSE
+"g__Collinsella1","g__Collinsella","Healthy",12.5874125874126,0.0703191191633765,FALSE
+"g__Dialister_377621","g__Dialister_37762","Healthy",26.5734265734266,0.249795481616582,FALSE
+"g__Duncaniella1","g__Duncaniella","Healthy",2.0979020979021,0.00263071292122904,FALSE
+"g__Dysosmobacter1","g__Dysosmobacter","Healthy",0,0.00111290057568061,FALSE
+"g__Eisenbergiella1","g__Eisenbergiella","Healthy",98.6013986013986,0.798844931857458,TRUE
+"g__Enterenecus1","g__Enterenecus","Healthy",1.3986013986014,0.0103803808890771,FALSE
+"g__Enterocloster1","g__Enterocloster","Healthy",83.2167832167832,0.253750256441952,TRUE
+"g__Eubacterium_I1","g__Eubacterium_I","Healthy",0,0.0149936850917391,FALSE
+"g__Eubacterium_R1","g__Eubacterium_R","Healthy",2.0979020979021,0.00837826634860839,FALSE
+"g__Faecalibacterium1","g__Faecalibacterium","Healthy",13.986013986014,0.0554522666509649,FALSE
+"g__G111","g__G11","Healthy",0.699300699300699,0.010476125745646,FALSE
+"g__Gemella1","g__Gemella","Healthy",0,0.00114181264538201,FALSE
+"g__Gemmiger_A_731291","g__Gemmiger_A_73129","Healthy",25.8741258741259,0.084141029216995,FALSE
+"g__Jutongia1","g__Jutongia","Healthy",1.3986013986014,0.00852491928072127,FALSE
+"g__Lachnospira1","g__Lachnospira","Healthy",100,1.02265747054625,TRUE
+"g__Laedolimicola1","g__Laedolimicola","Healthy",2.7972027972028,0.0193754160531845,FALSE
+"g__Lawsonibacter1","g__Lawsonibacter","Healthy",100,0.486719174086472,TRUE
+"g__Merdimmobilis1","g__Merdimmobilis","Healthy",0.699300699300699,0.0423757780243816,FALSE
+"g__Mesosutterella1","g__Mesosutterella","Healthy",4.1958041958042,0.0152112732995834,FALSE
+"g__Metaruminococcus_A1","g__Metaruminococcus_A","Healthy",0,0.00167228742373844,FALSE
+"g__Muricomes_1497201","g__Muricomes_149720","Healthy",4.1958041958042,0.0276096200375962,FALSE
+"g__Onthenecus1","g__Onthenecus","Healthy",8.39160839160839,0.0437357988475627,FALSE
+"g__Onthomonas1","g__Onthomonas","Healthy",0,0.000777174615264624,FALSE
+"g__Parabacteroides_B_8620661","g__Parabacteroides_B_862066","Healthy",2.0979020979021,0.0115940654656577,FALSE
+"g__Phocaeicola_A1","g__Phocaeicola_A","Healthy",8.39160839160839,0.0339074438759177,FALSE
+"g__Porcincola1","g__Porcincola","Healthy",10.4895104895105,0.0592925190597158,FALSE
+"g__Prevotella1","g__Prevotella","Healthy",100,6.90891231149399,TRUE
+"g__Pseudoruminococcus1","g__Pseudoruminococcus","Healthy",4.89510489510489,0.0290567190278764,FALSE
+"g__RUG130381","g__RUG13038","Healthy",0.699300699300699,0.0146301669636889,FALSE
+"g__RUG130771","g__RUG13077","Healthy",0.699300699300699,0.0121598835177345,FALSE
+"g__RUG7621","g__RUG762","Healthy",0,0.0029821627119676,FALSE
+"g__Ruminococcus_C_586601","g__Ruminococcus_C_58660","Healthy",0,0.0010189287159922,FALSE
+"g__Ruthenibacterium1","g__Ruthenibacterium","Healthy",0.699300699300699,0.00601834571946075,FALSE
+"g__Sarcina_2000521","g__Sarcina_200052","Healthy",2.0979020979021,0.0217920422159566,FALSE
+"g__SFEL011","g__SFEL01","Healthy",7.69230769230769,0.0362793669055842,FALSE
+"g__SFLA011","g__SFLA01","Healthy",0,0.000831017827449835,FALSE
+"g__SFMI011","g__SFMI01","Healthy",83.2167832167832,0.487061868001855,TRUE
+"g__Solibaculum1","g__Solibaculum","Healthy",0,0.000619572247212385,FALSE
+"g__Terrisporobacter1","g__Terrisporobacter","Healthy",0,0.00542041249247229,FALSE
+"g__Tidjanibacter1","g__Tidjanibacter","Healthy",1.3986013986014,0.00930554426631356,FALSE
+"g__UBA59051","g__UBA5905","Healthy",3.4965034965035,0.0355931021375662,FALSE
+"g__Veillonella_A1","g__Veillonella_A","Healthy",34.965034965035,0.27287993422082,FALSE
+"o__Christensenellales1","o__Christensenellales","Healthy",2.0979020979021,0.0264651333586703,FALSE
+"o__Lachnospirales1","o__Lachnospirales","Healthy",0,0.00304783958482303,FALSE
+"s__aceti1","s__aceti","Healthy",100,0.749885180576694,TRUE
+"s__acetigignens1","s__acetigignens","Healthy",100,0.978085146656167,TRUE
+"s__adiacens1","s__adiacens","Healthy",0,0.00598545039738082,FALSE
+"s__alactolyticus1","s__alactolyticus","Healthy",2.0979020979021,0.00688744680700721,FALSE
+"s__aldenensis1","s__aldenensis","Healthy",27.972027972028,0.0975681995372001,FALSE
+"s__aminivorans1","s__aminivorans","Healthy",0,0.00730479237863287,FALSE
+"s__ammoniilytica1","s__ammoniilytica","Healthy",2.7972027972028,0.0124295310670542,FALSE
+"s__ammoniilyticum1","s__ammoniilyticum","Healthy",0,0.00968329922429896,FALSE
+"s__amylophila1","s__amylophila","Healthy",31.4685314685315,0.179793469017773,FALSE
+"s__argi1","s__argi","Healthy",1.3986013986014,0.00748907362126896,FALSE
+"s__asaccharolyticus1","s__asaccharolyticus","Healthy",0,0.0248614891607642,FALSE
+"s__atypica1","s__atypica","Healthy",61.5384615384615,0.260413911913963,FALSE
+"s__bartlettii1","s__bartlettii","Healthy",13.2867132867133,0.0675202595077513,FALSE
+"s__bifidum1","s__bifidum","Healthy",0.699300699300699,0.00572226468400752,FALSE
+"s__biformis1","s__biformis","Healthy",6.29370629370629,0.0503042818857467,FALSE
+"s__bovis1","s__bovis","Healthy",0.699300699300699,0.00439563445464187,FALSE
+"s__breve1","s__breve","Healthy",31.4685314685315,0.171003779761629,FALSE
+"s__bromii_B1","s__bromii_B","Healthy",87.4125874125874,0.628366318963707,TRUE
+"s__buccae1","s__buccae","Healthy",0.699300699300699,0.00258608080730106,FALSE
+"s__buccalis1","s__buccalis","Healthy",0,0.00125367801418419,FALSE
+"s__butyrica1","s__butyrica","Healthy",0.699300699300699,0.0172259870335143,FALSE
+"s__butyricigenerans1","s__butyricigenerans","Healthy",100,1.95394673805949,TRUE
+"s__butyriciproducens1","s__butyriciproducens","Healthy",98.6013986013986,0.309241302405216,TRUE
+"s__caccae1","s__caccae","Healthy",100,1.0454343646394,TRUE
+"s__caecimuris1","s__caecimuris","Healthy",11.1888111888112,0.0562444554214679,FALSE
+"s__callidus1","s__callidus","Healthy",21.6783216783217,0.0818819118269292,FALSE
+"s__catus_A1","s__catus_A","Healthy",4.89510489510489,0.0353507099525346,FALSE
+"s__celatum1","s__celatum","Healthy",10.4895104895105,0.05740340313543,FALSE
+"s__celeris1","s__celeris","Healthy",0,0.00597354716440992,FALSE
+"s__cellulosilyticus1","s__cellulosilyticus","Healthy",51.0489510489511,0.193008832889744,FALSE
+"s__chartatabidum1","s__chartatabidum","Healthy",9.09090909090909,0.0680652324094398,FALSE
+"s__chipingensis1","s__chipingensis","Healthy",67.1328671328671,0.29805728579766,FALSE
+"s__clara1","s__clara","Healthy",44.0559440559441,0.229542163046245,FALSE
+"s__clarus1","s__clarus","Healthy",10.4895104895105,0.043465799524369,FALSE
+"s__clostridioformis1","s__clostridioformis","Healthy",99.3006993006993,0.353540423437209,TRUE
+"s__colihominis1","s__colihominis","Healthy",4.1958041958042,0.0269499633552664,FALSE
+"s__communis1","s__communis","Healthy",12.5874125874126,0.0483132638788078,FALSE
+"s__coprocola1","s__coprocola","Healthy",100,1.8477668317137,TRUE
+"s__coprophilus1","s__coprophilus","Healthy",23.0769230769231,0.311949385265549,FALSE
+"s__crossotus1","s__crossotus","Healthy",2.0979020979021,0.0159613269814812,FALSE
+"s__defectiva1","s__defectiva","Healthy",0,0.000805129701078557,FALSE
+"s__dispar1","s__dispar","Healthy",0.699300699300699,0.00427075338572798,FALSE
+"s__distasonis1","s__distasonis","Healthy",100,1.58656530271622,TRUE
+"s__dorei1","s__dorei","Healthy",100,3.10032746862659,TRUE
+"s__effluvii1","s__effluvii","Healthy",48.2517482517483,0.141709200129614,FALSE
+"s__eggerthii1","s__eggerthii","Healthy",30.7692307692308,0.122758023337909,FALSE
+"s__eligens1","s__eligens","Healthy",100,2.21308892136577,TRUE
+"s__elsdenii1","s__elsdenii","Healthy",46.8531468531469,0.400001742223103,FALSE
+"s__equolifaciens1","s__equolifaciens","Healthy",0,0.00105702315266621,FALSE
+"s__eutactus1","s__eutactus","Healthy",18.1818181818182,0.073702949568891,FALSE
+"s__excrementihominis1","s__excrementihominis","Healthy",98.6013986013986,1.01444823596666,TRUE
+"s__faecale1","s__faecale","Healthy",3.4965034965035,0.0262457355096138,FALSE
+"s__faecalis1","s__faecalis","Healthy",0.699300699300699,0.0048030797792953,FALSE
+"s__faecicola1","s__faecicola","Healthy",76.9230769230769,0.217881317491912,FALSE
+"s__faecigallinarum1","s__faecigallinarum","Healthy",6.99300699300699,0.0335492536928678,FALSE
+"s__faecihominis1","s__faecihominis","Healthy",3.4965034965035,0.014786428941919,FALSE
+"s__faecipullorum1","s__faecipullorum","Healthy",0,0.00086148089702278,FALSE
+"s__faecis1","s__faecis","Healthy",99.3006993006993,1.06343678531303,TRUE
+"s__faecium1","s__faecium","Healthy",98.6013986013986,1.17083396477676,TRUE
+"s__fastidiosa1","s__fastidiosa","Healthy",100,0.718228158165964,TRUE
+"s__fastidiosus1","s__fastidiosus","Healthy",2.7972027972028,0.0174358921638347,FALSE
+"s__fermentans1","s__fermentans","Healthy",5.59440559440559,0.0302944960272447,FALSE
+"s__fessum1","s__fessum","Healthy",100,0.767846125897633,TRUE
+"s__finegoldii1","s__finegoldii","Healthy",88.1118881118881,0.25439773411783,TRUE
+"s__formicigenerans1","s__formicigenerans","Healthy",3.4965034965035,0.0345764978823645,FALSE
+"s__formicilis1","s__formicilis","Healthy",93.7062937062937,0.447019488185079,TRUE
+"s__formigenes1","s__formigenes","Healthy",0,0.00126734054034646,FALSE
+"s__fragilis1","s__fragilis","Healthy",100,2.16341009805153,TRUE
+"s__fusiformis1","s__fusiformis","Healthy",99.3006993006993,0.637758156247808,TRUE
+"s__gabavorous1","s__gabavorous","Healthy",2.7972027972028,0.0305855040174725,FALSE
+"s__gallinarum1","s__gallinarum","Healthy",0.699300699300699,0.0141860303084101,FALSE
+"s__gallistercoris1","s__gallistercoris","Healthy",5.59440559440559,0.0300466035112756,FALSE
+"s__glycyrrhizinilytica_A1","s__glycyrrhizinilytica_A","Healthy",0,0.00875653971720988,FALSE
+"s__gnavus1","s__gnavus","Healthy",100,0.560706953913662,TRUE
+"s__goldsteinii1","s__goldsteinii","Healthy",15.3846153846154,0.0633807366107439,FALSE
+"s__gordonii1","s__gordonii","Healthy",0,0.00426220812158118,FALSE
+"s__hadrus1","s__hadrus","Healthy",64.3356643356643,0.17700382209759,FALSE
+"s__hallii1","s__hallii","Healthy",0,0.00992765430242327,FALSE
+"s__hathewayi_A1","s__hathewayi_A","Healthy",18.1818181818182,0.0778532974351712,FALSE
+"s__histaminiformans1","s__histaminiformans","Healthy",4.1958041958042,0.030810395977996,FALSE
+"s__hominis1","s__hominis","Healthy",100,0.833452133387003,TRUE
+"s__hongkongensis1","s__hongkongensis","Healthy",0.699300699300699,0.00840258044992419,FALSE
+"s__huaianensis1","s__huaianensis","Healthy",4.89510489510489,0.0287708630847563,FALSE
+"s__ihumii1","s__ihumii","Healthy",0.699300699300699,0.0152161628198715,FALSE
+"s__ilealis1","s__ilealis","Healthy",33.5664335664336,0.200418237159052,FALSE
+"s__indica1","s__indica","Healthy",2.0979020979021,0.00947733718533211,FALSE
+"s__indistinctus1","s__indistinctus","Healthy",4.1958041958042,0.032443227178448,FALSE
+"s__innocuum1","s__innocuum","Healthy",0,0.0118299080298902,FALSE
+"s__intestinalis1","s__intestinalis","Healthy",97.2027972027972,0.643743406585652,TRUE
+"s__intestini1","s__intestini","Healthy",6.29370629370629,0.0326484026394488,FALSE
+"s__intestinigallinarum1","s__intestinigallinarum","Healthy",12.5874125874126,0.0729884344720225,FALSE
+"s__intestinihominis1","s__intestinihominis","Healthy",73.4265734265734,0.332909127504057,FALSE
+"s__inulinivorans1","s__inulinivorans","Healthy",100,1.65067346047948,TRUE
+"s__invisus1","s__invisus","Healthy",100,1.50775457429732,TRUE
+"s__johnsonii1","s__johnsonii","Healthy",15.3846153846154,0.0563215612594622,FALSE
+"s__kerstersii1","s__kerstersii","Healthy",0.699300699300699,0.00215248758376056,FALSE
+"s__kribbi1","s__kribbi","Healthy",99.3006993006993,0.944408308090903,TRUE
+"s__lactaris1","s__lactaris","Healthy",30.7692307692308,0.10993269021129,FALSE
+"s__lactatifermentans1","s__lactatifermentans","Healthy",55.2447552447552,0.158646474442508,FALSE
+"s__lactatiformans1","s__lactatiformans","Healthy",39.8601398601399,0.122672037051788,FALSE
+"s__lascolaii1","s__lascolaii","Healthy",1.3986013986014,0.00735000957077309,FALSE
+"s__lavalensis1","s__lavalensis","Healthy",4.89510489510489,0.0474573961014917,FALSE
+"s__lenta1","s__lenta","Healthy",0,0.00837794746443509,FALSE
+"s__leptum1","s__leptum","Healthy",46.1538461538462,0.190120418907663,FALSE
+"s__longicatena1","s__longicatena","Healthy",26.5734265734266,0.0940755162239802,FALSE
+"s__mannosilyticum1","s__mannosilyticum","Healthy",0.699300699300699,0.00982700017218439,FALSE
+"s__marmotae1","s__marmotae","Healthy",95.8041958041958,1.52615504357292,TRUE
+"s__massiliensis1","s__massiliensis","Healthy",95.8041958041958,0.720869477201064,TRUE
+"s__megalosphaeroides1","s__megalosphaeroides","Healthy",1.3986013986014,0.0162988179806123,FALSE
+"s__merdae1","s__merdae","Healthy",100,1.03921534017029,TRUE
+"s__merdipullorum1","s__merdipullorum","Healthy",1.3986013986014,0.00773827674770022,FALSE
+"s__micra1","s__micra","Healthy",0,0.0017601288131151,FALSE
+"s__micronuciformis1","s__micronuciformis","Healthy",0.699300699300699,0.0108208730220182,FALSE
+"s__mirabilis1","s__mirabilis","Healthy",0.699300699300699,0.00422266045188285,FALSE
+"s__mitsuokai1","s__mitsuokai","Healthy",0.699300699300699,0.00135300553126004,FALSE
+"s__morganii_7311511","s__morganii_731151","Healthy",0.699300699300699,0.0014392124335534,FALSE
+"s__mortiferum1","s__mortiferum","Healthy",8.39160839160839,0.0478097735660436,FALSE
+"s__muciniphila_D_7767861","s__muciniphila_D_776786","Healthy",30.7692307692308,0.395532564894647,FALSE
+"s__mulieris1","s__mulieris","Healthy",4.1958041958042,0.0270193562183274,FALSE
+"s__multacida1","s__multacida","Healthy",11.8881118881119,0.053840239810616,FALSE
+"s__multiformis1","s__multiformis","Healthy",14.6853146853147,0.069196325893798,FALSE
+"s__muris1","s__muris","Healthy",4.1958041958042,0.0498035247226574,FALSE
+"s__muris_A1","s__muris_A","Healthy",1.3986013986014,0.00433315944033617,FALSE
+"s__neonatale1","s__neonatale","Healthy",0,0.00270846018773444,FALSE
+"s__niger1","s__niger","Healthy",0,0.00722495281905621,FALSE
+"s__nordii1","s__nordii","Healthy",19.5804195804196,0.0705928072976261,FALSE
+"s__obeum1","s__obeum","Healthy",35.6643356643357,0.108573459298158,FALSE
+"s__oleiciplenus1","s__oleiciplenus","Healthy",5.59440559440559,0.0263418453662594,FALSE
+"s__onderdonkii1","s__onderdonkii","Healthy",74.1258741258741,0.317566055930012,FALSE
+"s__oralis_E_3510361","s__oralis_E_351036","Healthy",0,0.00739061819835009,FALSE
+"s__pacaense1","s__pacaense","Healthy",0,0.00488125212001744,FALSE
+"s__pamelaeae1","s__pamelaeae","Healthy",0,0.000506538624656137,FALSE
+"s__paraformigenes1","s__paraformigenes","Healthy",0,0.00120529347236211,FALSE
+"s__parainfluenzae_P1","s__parainfluenzae_P","Healthy",77.6223776223776,0.476837334304957,FALSE
+"s__parasanguinis1","s__parasanguinis","Healthy",6.29370629370629,0.0564068722024748,FALSE
+"s__paravirosa1","s__paravirosa","Healthy",1.3986013986014,0.00477930403751149,FALSE
+"s__parvirubra1","s__parvirubra","Healthy",4.1958041958042,0.0197101446767703,FALSE
+"s__pectinilyticus1","s__pectinilyticus","Healthy",1.3986013986014,0.0109280737016959,FALSE
+"s__pectinoschiza_B1","s__pectinoschiza_B","Healthy",90.2097902097902,0.442695661394593,TRUE
+"s__phoceensis1","s__phoceensis","Healthy",89.5104895104895,0.314034816666243,TRUE
+"s__piger_A1","s__piger_A","Healthy",12.5874125874126,0.0589278214423233,FALSE
+"s__piscolens1","s__piscolens","Healthy",3.4965034965035,0.0218513143903873,FALSE
+"s__plebeius1","s__plebeius","Healthy",100,4.63583859453092,TRUE
+"s__plexicaudatum1","s__plexicaudatum","Healthy",0,0.00246116786229596,FALSE
+"s__pneumosintes1","s__pneumosintes","Healthy",0.699300699300699,0.00758689920109064,FALSE
+"s__porci1","s__porci","Healthy",6.99300699300699,0.0350315292164208,FALSE
+"s__prausnitzii1","s__prausnitzii","Healthy",100,6.44723969518673,TRUE
+"s__propionicifaciens1","s__propionicifaciens","Healthy",3.4965034965035,0.0155860616723519,FALSE
+"s__pseudocatenulatum1","s__pseudocatenulatum","Healthy",51.0489510489511,0.251093523580388,FALSE
+"s__psychrotolerans1","s__psychrotolerans","Healthy",0,0.00503185823134117,FALSE
+"s__pullicaecorum1","s__pullicaecorum","Healthy",0,0.00548050946474079,FALSE
+"s__putredinis1","s__putredinis","Healthy",100,0.789580242859221,TRUE
+"s__qucibialis1","s__qucibialis","Healthy",98.6013986013986,1.04740053457189,TRUE
+"s__ramosa1","s__ramosa","Healthy",4.1958041958042,0.0270821100436576,FALSE
+"s__ramulus1","s__ramulus","Healthy",2.0979020979021,0.0135385587111013,FALSE
+"s__rara1","s__rara","Healthy",2.0979020979021,0.00609549780078663,FALSE
+"s__rectalis1","s__rectalis","Healthy",100,1.47060075547802,TRUE
+"s__rogosae1","s__rogosae","Healthy",31.4685314685315,0.141519109622531,FALSE
+"s__rupellensis1","s__rupellensis","Healthy",97.2027972027972,2.45854597920369,TRUE
+"s__saccharivorans1","s__saccharivorans","Healthy",72.027972027972,0.154755962265082,FALSE
+"s__saccharolyticum_A1","s__saccharolyticum_A","Healthy",37.7622377622378,0.129887605696353,FALSE
+"s__salivarius1","s__salivarius","Healthy",2.7972027972028,0.0164386549611939,FALSE
+"s__salyersiae1","s__salyersiae","Healthy",17.4825174825175,0.0593753563104658,FALSE
+"s__sanguinis1","s__sanguinis","Healthy",2.7972027972028,0.0343262869884151,FALSE
+"s__sartorii1","s__sartorii","Healthy",2.0979020979021,0.00555741633284761,FALSE
+"s__saudiense1","s__saudiense","Healthy",2.7972027972028,0.013150799528284,FALSE
+"s__scindens1","s__scindens","Healthy",2.7972027972028,0.0150725779185451,FALSE
+"s__secundus1","s__secundus","Healthy",0,0.00540763964803855,FALSE
+"s__shahii1","s__shahii","Healthy",69.9300699300699,0.173844380517556,FALSE
+"s__siraeum1","s__siraeum","Healthy",23.7762237762238,0.0930403909720402,FALSE
+"s__soehngenii1","s__soehngenii","Healthy",0,0.00705097627248742,FALSE
+"s__sordellii1","s__sordellii","Healthy",0.699300699300699,0.00542674192064766,FALSE
+"s__sp0001542451","s__sp000154245","Healthy",5.59440559440559,0.0225395135223547,FALSE
+"s__sp0001770151","s__sp000177015","Healthy",75.5244755244755,0.209148418542914,FALSE
+"s__sp0001861651","s__sp000186165","Healthy",0,0.00261848786629352,FALSE
+"s__sp0002093851","s__sp000209385","Healthy",0,0.00187001410659996,FALSE
+"s__sp0004034351","s__sp000403435","Healthy",77.6223776223776,0.183661067471153,FALSE
+"s__sp0004313351","s__sp000431335","Healthy",23.7762237762238,0.0713360431424835,FALSE
+"s__sp0004313751","s__sp000431375","Healthy",100,0.788494528412601,TRUE
+"s__sp0004317951","s__sp000431795","Healthy",2.7972027972028,0.0377090150413523,FALSE
+"s__sp0004324351","s__sp000432435","Healthy",100,1.02723373368315,TRUE
+"s__sp0004336351","s__sp000433635","Healthy",7.69230769230769,0.0363804020830885,FALSE
+"s__sp0004343151","s__sp000434315","Healthy",8.39160839160839,0.0408630530283687,FALSE
+"s__sp0004346351","s__sp000434635","Healthy",92.3076923076923,0.319609914985262,TRUE
+"s__sp0004350551","s__sp000435055","Healthy",7.69230769230769,0.0462300818095348,FALSE
+"s__sp0004356751","s__sp000435675","Healthy",0,0.000296426271039052,FALSE
+"s__sp0004358151","s__sp000435815","Healthy",0.699300699300699,0.0168065362610382,FALSE
+"s__sp0004368351","s__sp000436835","Healthy",11.8881118881119,0.0483794274338106,FALSE
+"s__sp0004373551","s__sp000437355","Healthy",0,0.00401354278166983,FALSE
+"s__sp0004921751","s__sp000492175","Healthy",0,0.00475983298900336,FALSE
+"s__sp0013051151","s__sp001305115","Healthy",1.3986013986014,0.0157895686396471,FALSE
+"s__sp0019412251","s__sp001941225","Healthy",97.9020979020979,0.344317192824429,TRUE
+"s__sp0021596451","s__sp002159645","Healthy",2.0979020979021,0.00427500868101904,FALSE
+"s__sp0021607551","s__sp002160755","Healthy",0,0.00191721941226657,FALSE
+"s__sp0022992651","s__sp002299265","Healthy",0,0.00244681566670678,FALSE
+"s__sp0023200351","s__sp002320035","Healthy",90.9090909090909,0.353867511645257,TRUE
+"s__sp0023712151","s__sp002371215","Healthy",2.0979020979021,0.0120212340795882,FALSE
+"s__sp0024379051","s__sp002437905","Healthy",0,0.00180273948735572,FALSE
+"s__sp0024493951","s__sp002449395","Healthy",3.4965034965035,0.0173944118274727,FALSE
+"s__sp0024913051","s__sp002491305","Healthy",3.4965034965035,0.0291262284929543,FALSE
+"s__sp0034380751","s__sp003438075","Healthy",76.2237762237762,1.21824602244403,FALSE
+"s__sp0034671251","s__sp003467125","Healthy",4.89510489510489,0.0252675995106131,FALSE
+"s__sp0034774051","s__sp003477405","Healthy",0,0.00447795976416831,FALSE
+"s__sp0034779951","s__sp003477995","Healthy",0,0.00203872875061075,FALSE
+"s__sp0034783551","s__sp003478355","Healthy",46.1538461538462,0.107895838413126,FALSE
+"s__sp0034818251","s__sp003481825","Healthy",95.1048951048951,0.282150424505256,TRUE
+"s__sp0034915051","s__sp003491505","Healthy",12.5874125874126,0.0509695846788637,FALSE
+"s__sp0035073951","s__sp003507395","Healthy",11.1888111888112,0.0356887935779307,FALSE
+"s__sp0035294751","s__sp003529475","Healthy",6.99300699300699,0.0381145846989039,FALSE
+"s__sp0035381351","s__sp003538135","Healthy",31.4685314685315,0.143475179351759,FALSE
+"s__sp0036118751","s__sp003611875","Healthy",4.1958041958042,0.0142609422072461,FALSE
+"s__sp0045535751","s__sp004553575","Healthy",0,0.00125169006692954,FALSE
+"s__sp0119578851","s__sp011957885","Healthy",0,0.00261266311115106,FALSE
+"s__sp9000661351","s__sp900066135","Healthy",0,0.00504886754101738,FALSE
+"s__sp9000665351","s__sp900066535","Healthy",100,0.668722988085007,TRUE
+"s__sp9001139951","s__sp900113995","Healthy",0,0.000986631371539999,FALSE
+"s__sp9003175251","s__sp900317525","Healthy",26.5734265734266,0.101364851599161,FALSE
+"s__sp9005422451","s__sp900542245","Healthy",0,0.0070485268681932,FALSE
+"s__sp9005422851","s__sp900542285","Healthy",0,0.00273010288990993,FALSE
+"s__sp9005436751","s__sp900543675","Healthy",0.699300699300699,0.00446147163737527,FALSE
+"s__sp9005453051","s__sp900545305","Healthy",3.4965034965035,0.022471792871342,FALSE
+"s__sp9005467451","s__sp900546745","Healthy",0.699300699300699,0.00334823202733649,FALSE
+"s__sp9005474451","s__sp900547445","Healthy",0,0.0112902766850582,FALSE
+"s__sp9005483051","s__sp900548305","Healthy",9.09090909090909,0.0560976946211207,FALSE
+"s__sp9005488751","s__sp900548875","Healthy",16.0839160839161,0.135966206968672,FALSE
+"s__sp9005522551","s__sp900552255","Healthy",0.699300699300699,0.00448644150064643,FALSE
+"s__spiroformis1","s__spiroformis","Healthy",0,0.000974823499243035,FALSE
+"s__splanchnicus1","s__splanchnicus","Healthy",44.0559440559441,0.105634428496729,FALSE
+"s__stercorea1","s__stercorea","Healthy",73.4265734265734,0.732846020890774,FALSE
+"s__stercoris1","s__stercoris","Healthy",100,2.03842959806813,TRUE
+"s__succinatiphilus1","s__succinatiphilus","Healthy",25.8741258741259,0.250038758123606,FALSE
+"s__succinatutens_B1","s__succinatutens_B","Healthy",4.89510489510489,0.0366453322089336,FALSE
+"s__suis1","s__suis","Healthy",0,0.000278402113980363,FALSE
+"s__symbiosa1","s__symbiosa","Healthy",15.3846153846154,0.0757857761474104,FALSE
+"s__synergistica1","s__synergistica","Healthy",0.699300699300699,0.0048124541153259,FALSE
+"s__tayi1","s__tayi","Healthy",8.39160839160839,0.0448483992855996,FALSE
+"s__thermophilus1","s__thermophilus","Healthy",63.6363636363636,0.184209472459768,FALSE
+"s__thetaiotaomicron1","s__thetaiotaomicron","Healthy",100,1.14463814773825,TRUE
+"s__timonensis1","s__timonensis","Healthy",29.3706293706294,0.219765103479463,FALSE
+"s__torques1","s__torques","Healthy",97.2027972027972,0.344361436468825,TRUE
+"s__ulcerans1","s__ulcerans","Healthy",1.3986013986014,0.00606513042314087,FALSE
+"s__uniformis1","s__uniformis","Healthy",100,3.40832663479284,TRUE
+"s__ventriosum1","s__ventriosum","Healthy",74.8251748251748,0.238882358409334,FALSE
+"s__vincentii1","s__vincentii","Healthy",0.699300699300699,0.00517070002577084,FALSE
+"s__virosa1","s__virosa","Healthy",1.3986013986014,0.0144575049108135,FALSE
+"s__vulgatus1","s__vulgatus","Healthy",100,9.41422175928501,TRUE
+"s__wadsworthensis_A_5658071","s__wadsworthensis_A_565807","Healthy",18.8811188811189,0.107192269463993,FALSE
+"s__wadsworthensis_A_5658691","s__wadsworthensis_A_565869","Healthy",9.79020979020979,0.0686782862184301,FALSE
+"s__wadsworthia1","s__wadsworthia","Healthy",72.027972027972,0.176047716315161,FALSE
+"s__welbionis1","s__welbionis","Healthy",90.2097902097902,0.284652958309121,TRUE
+"s__wexlerae1","s__wexlerae","Healthy",94.4055944055944,0.216593777362497,TRUE
+"s__xylaniphila1","s__xylaniphila","Healthy",3.4965034965035,0.0274489446711054,FALSE
+"s__xylanisolvens1","s__xylanisolvens","Healthy",98.6013986013986,1.27814414508015,TRUE
+"c__Clostridia_2584832","c__Clostridia_258483","Autism_spectrum_disorder",0,0.00416867985329557,FALSE
+"f__Acutalibacteraceae2","f__Acutalibacteraceae","Autism_spectrum_disorder",2.0979020979021,0.0157461398939871,FALSE
+"f__Anaerotignaceae2","f__Anaerotignaceae","Autism_spectrum_disorder",46.1538461538462,0.106466317946945,FALSE
+"f__Anaerovoracaceae2","f__Anaerovoracaceae","Autism_spectrum_disorder",0.699300699300699,0.0211805636956326,FALSE
+"f__Aristaeellaceae2","f__Aristaeellaceae","Autism_spectrum_disorder",0,0.00698039257586662,FALSE
+"f__Bacteroidaceae2","f__Bacteroidaceae","Autism_spectrum_disorder",0.699300699300699,0.00242558104305129,FALSE
+"f__Burkholderiaceae_A_5954272","f__Burkholderiaceae_A_595427","Autism_spectrum_disorder",2.0979020979021,0.00896703414581209,FALSE
+"f__CAG-1382","f__CAG-138","Autism_spectrum_disorder",0,0.0070612673446955,FALSE
+"f__CAG-5082","f__CAG-508","Autism_spectrum_disorder",34.965034965035,0.135173872540261,FALSE
+"f__Dehalobacteriaceae2","f__Dehalobacteriaceae","Autism_spectrum_disorder",0,0.000989389734186462,FALSE
+"f__Enterobacteriaceae_A_7250292","f__Enterobacteriaceae_A_725029","Autism_spectrum_disorder",83.2167832167832,0.541900964739503,TRUE
+"f__Lachnospiraceae2","f__Lachnospiraceae","Autism_spectrum_disorder",38.4615384615385,0.119028569417509,FALSE
+"f__Megasphaeraceae2","f__Megasphaeraceae","Autism_spectrum_disorder",1.3986013986014,0.00899187536367505,FALSE
+"f__Monoglobaceae2","f__Monoglobaceae","Autism_spectrum_disorder",0,0.00207855352605006,FALSE
+"f__Muribaculaceae2","f__Muribaculaceae","Autism_spectrum_disorder",2.7972027972028,0.0244254602184875,FALSE
+"f__Oscillospiraceae_883092","f__Oscillospiraceae_88309","Autism_spectrum_disorder",2.7972027972028,0.0388986376578502,FALSE
+"f__Ruminococcaceae2","f__Ruminococcaceae","Autism_spectrum_disorder",0,0.00347437334911082,FALSE
+"f__UBA6602","f__UBA660","Autism_spectrum_disorder",0,0.00639880547736272,FALSE
+"g__51-202","g__51-20","Autism_spectrum_disorder",0,0.00180443637427612,FALSE
+"g__Acutalibacter2","g__Acutalibacter","Autism_spectrum_disorder",6.29370629370629,0.0430533562657355,FALSE
+"g__Agathobacter_1641172","g__Agathobacter_164117","Autism_spectrum_disorder",8.39160839160839,0.0193646079656135,FALSE
+"g__Alistipes_A_8714002","g__Alistipes_A_871400","Autism_spectrum_disorder",6.99300699300699,0.0267355670048354,FALSE
+"g__Alitiscatomonas2","g__Alitiscatomonas","Autism_spectrum_disorder",2.7972027972028,0.0136286191662321,FALSE
+"g__Alloprevotella2","g__Alloprevotella","Autism_spectrum_disorder",4.89510489510489,0.0170026122088725,FALSE
+"g__Avispirillum2","g__Avispirillum","Autism_spectrum_disorder",0,0.00122427404267021,FALSE
+"g__Bacteroides_H_8579562","g__Bacteroides_H_857956","Autism_spectrum_disorder",99.3006993006993,1.65277934187884,TRUE
+"g__Bariatricus2","g__Bariatricus","Autism_spectrum_disorder",58.041958041958,0.155210956725049,FALSE
+"g__Blautia_A_1417802","g__Blautia_A_141780","Autism_spectrum_disorder",0,0.00299124817024384,FALSE
+"g__Borkfalkia2","g__Borkfalkia","Autism_spectrum_disorder",0,0.0016045034452021,FALSE
+"g__Brotaphodocola2","g__Brotaphodocola","Autism_spectrum_disorder",17.4825174825175,0.0611806746728297,FALSE
+"g__Butyricimonas2","g__Butyricimonas","Autism_spectrum_disorder",1.3986013986014,0.0107606448102251,FALSE
+"g__CAG-2172","g__CAG-217","Autism_spectrum_disorder",19.5804195804196,0.0807107044719293,FALSE
+"g__CAG-2672","g__CAG-267","Autism_spectrum_disorder",0,2.42467563295551e-05,FALSE
+"g__CAG-2732","g__CAG-273","Autism_spectrum_disorder",37.0629370629371,0.0963051834043514,FALSE
+"g__CAG-3022","g__CAG-302","Autism_spectrum_disorder",13.986013986014,0.124274307773993,FALSE
+"g__CAG-4172","g__CAG-417","Autism_spectrum_disorder",6.29370629370629,0.0320242641231344,FALSE
+"g__Caproiciproducens2","g__Caproiciproducens","Autism_spectrum_disorder",0,0.00355951921113523,FALSE
+"g__Clostridium_T2","g__Clostridium_T","Autism_spectrum_disorder",4.89510489510489,0.0226575877295166,FALSE
+"g__COE12","g__COE1","Autism_spectrum_disorder",27.2727272727273,0.111091156511027,FALSE
+"g__Collinsella2","g__Collinsella","Autism_spectrum_disorder",20.979020979021,0.149382629010378,FALSE
+"g__Dialister_377622","g__Dialister_37762","Autism_spectrum_disorder",7.69230769230769,0.0720774719980896,FALSE
+"g__Duncaniella2","g__Duncaniella","Autism_spectrum_disorder",2.7972027972028,0.00980264373158964,FALSE
+"g__Dysosmobacter2","g__Dysosmobacter","Autism_spectrum_disorder",0.699300699300699,0.00385676697425758,FALSE
+"g__Eisenbergiella2","g__Eisenbergiella","Autism_spectrum_disorder",94.4055944055944,1.07924375615627,TRUE
+"g__Enterenecus2","g__Enterenecus","Autism_spectrum_disorder",0,0.00592737751961215,FALSE
+"g__Enterocloster2","g__Enterocloster","Autism_spectrum_disorder",76.2237762237762,0.271595781254959,FALSE
+"g__Eubacterium_I2","g__Eubacterium_I","Autism_spectrum_disorder",0.699300699300699,0.012937010740817,FALSE
+"g__Eubacterium_R2","g__Eubacterium_R","Autism_spectrum_disorder",17.4825174825175,0.0923434317896382,FALSE
+"g__Faecalibacterium2","g__Faecalibacterium","Autism_spectrum_disorder",15.3846153846154,0.114749752833849,FALSE
+"g__G112","g__G11","Autism_spectrum_disorder",4.1958041958042,0.0218750745046261,FALSE
+"g__Gemella2","g__Gemella","Autism_spectrum_disorder",0,0.00230524715215069,FALSE
+"g__Gemmiger_A_731292","g__Gemmiger_A_73129","Autism_spectrum_disorder",37.0629370629371,0.110686149484567,FALSE
+"g__Jutongia2","g__Jutongia","Autism_spectrum_disorder",1.3986013986014,0.0129934883485282,FALSE
+"g__Lachnospira2","g__Lachnospira","Autism_spectrum_disorder",100,0.817130239939612,TRUE
+"g__Laedolimicola2","g__Laedolimicola","Autism_spectrum_disorder",1.3986013986014,0.0231949547117645,FALSE
+"g__Lawsonibacter2","g__Lawsonibacter","Autism_spectrum_disorder",99.3006993006993,0.437980958003472,TRUE
+"g__Merdimmobilis2","g__Merdimmobilis","Autism_spectrum_disorder",0.699300699300699,0.0382361252600631,FALSE
+"g__Mesosutterella2","g__Mesosutterella","Autism_spectrum_disorder",4.89510489510489,0.0285728480212379,FALSE
+"g__Metaruminococcus_A2","g__Metaruminococcus_A","Autism_spectrum_disorder",0,0.00352354373479184,FALSE
+"g__Muricomes_1497202","g__Muricomes_149720","Autism_spectrum_disorder",2.0979020979021,0.0265573152890406,FALSE
+"g__Onthenecus2","g__Onthenecus","Autism_spectrum_disorder",8.39160839160839,0.0531294887389115,FALSE
+"g__Onthomonas2","g__Onthomonas","Autism_spectrum_disorder",0,0.000976663908058935,FALSE
+"g__Parabacteroides_B_8620662","g__Parabacteroides_B_862066","Autism_spectrum_disorder",0.699300699300699,0.00632443249636683,FALSE
+"g__Phocaeicola_A2","g__Phocaeicola_A","Autism_spectrum_disorder",4.1958041958042,0.0182342907188357,FALSE
+"g__Porcincola2","g__Porcincola","Autism_spectrum_disorder",23.0769230769231,0.0736188668889996,FALSE
+"g__Prevotella2","g__Prevotella","Autism_spectrum_disorder",88.8111888111888,3.89958777871405,TRUE
+"g__Pseudoruminococcus2","g__Pseudoruminococcus","Autism_spectrum_disorder",18.1818181818182,0.0934690696413641,FALSE
+"g__RUG130382","g__RUG13038","Autism_spectrum_disorder",2.7972027972028,0.0216109402304717,FALSE
+"g__RUG130772","g__RUG13077","Autism_spectrum_disorder",3.4965034965035,0.0205980584455525,FALSE
+"g__RUG7622","g__RUG762","Autism_spectrum_disorder",0,0.00273373694673158,FALSE
+"g__Ruminococcus_C_586602","g__Ruminococcus_C_58660","Autism_spectrum_disorder",1.3986013986014,0.00567699532579219,FALSE
+"g__Ruthenibacterium2","g__Ruthenibacterium","Autism_spectrum_disorder",0,0.00539118420182622,FALSE
+"g__Sarcina_2000522","g__Sarcina_200052","Autism_spectrum_disorder",3.4965034965035,0.01704783922785,FALSE
+"g__SFEL012","g__SFEL01","Autism_spectrum_disorder",5.59440559440559,0.0319420547925355,FALSE
+"g__SFLA012","g__SFLA01","Autism_spectrum_disorder",0,0.00173692697230872,FALSE
+"g__SFMI012","g__SFMI01","Autism_spectrum_disorder",77.6223776223776,0.599989266066927,FALSE
+"g__Solibaculum2","g__Solibaculum","Autism_spectrum_disorder",0,0.000816657394902536,FALSE
+"g__Terrisporobacter2","g__Terrisporobacter","Autism_spectrum_disorder",0,0.00926925183905788,FALSE
+"g__Tidjanibacter2","g__Tidjanibacter","Autism_spectrum_disorder",0.699300699300699,0.00322484912372627,FALSE
+"g__UBA59052","g__UBA5905","Autism_spectrum_disorder",9.09090909090909,0.0442437772230754,FALSE
+"g__Veillonella_A2","g__Veillonella_A","Autism_spectrum_disorder",33.5664335664336,0.227209773559256,FALSE
+"o__Christensenellales2","o__Christensenellales","Autism_spectrum_disorder",4.1958041958042,0.0345469900515497,FALSE
+"o__Lachnospirales2","o__Lachnospirales","Autism_spectrum_disorder",0,0.00457156852426653,FALSE
+"s__aceti2","s__aceti","Autism_spectrum_disorder",95.1048951048951,0.959976301392662,TRUE
+"s__acetigignens2","s__acetigignens","Autism_spectrum_disorder",98.6013986013986,1.04592463457018,TRUE
+"s__adiacens2","s__adiacens","Autism_spectrum_disorder",0,0.00892601460264817,FALSE
+"s__alactolyticus2","s__alactolyticus","Autism_spectrum_disorder",2.7972027972028,0.0094367684066947,FALSE
+"s__aldenensis2","s__aldenensis","Autism_spectrum_disorder",30.7692307692308,0.096723649108014,FALSE
+"s__aminivorans2","s__aminivorans","Autism_spectrum_disorder",1.3986013986014,0.0106855449345483,FALSE
+"s__ammoniilytica2","s__ammoniilytica","Autism_spectrum_disorder",10.4895104895105,0.0375916827678646,FALSE
+"s__ammoniilyticum2","s__ammoniilyticum","Autism_spectrum_disorder",0,0.0144860701977061,FALSE
+"s__amylophila2","s__amylophila","Autism_spectrum_disorder",49.6503496503497,0.188572872171927,FALSE
+"s__argi2","s__argi","Autism_spectrum_disorder",3.4965034965035,0.0329166550324817,FALSE
+"s__asaccharolyticus2","s__asaccharolyticus","Autism_spectrum_disorder",0.699300699300699,0.0248363182117152,FALSE
+"s__atypica2","s__atypica","Autism_spectrum_disorder",67.1328671328671,0.254562610301371,FALSE
+"s__bartlettii2","s__bartlettii","Autism_spectrum_disorder",37.7622377622378,0.0895774078672616,FALSE
+"s__bifidum2","s__bifidum","Autism_spectrum_disorder",3.4965034965035,0.0311331674514125,FALSE
+"s__biformis2","s__biformis","Autism_spectrum_disorder",5.59440559440559,0.042107110613142,FALSE
+"s__bovis2","s__bovis","Autism_spectrum_disorder",2.0979020979021,0.0120814841452916,FALSE
+"s__breve2","s__breve","Autism_spectrum_disorder",46.8531468531469,0.600228028925852,FALSE
+"s__bromii_B2","s__bromii_B","Autism_spectrum_disorder",95.1048951048951,0.551862748524837,TRUE
+"s__buccae2","s__buccae","Autism_spectrum_disorder",0,0.00277832422994829,FALSE
+"s__buccalis2","s__buccalis","Autism_spectrum_disorder",0,0.000754741946512283,FALSE
+"s__butyrica2","s__butyrica","Autism_spectrum_disorder",4.1958041958042,0.0278594842608639,FALSE
+"s__butyricigenerans2","s__butyricigenerans","Autism_spectrum_disorder",100,2.24443728745503,TRUE
+"s__butyriciproducens2","s__butyriciproducens","Autism_spectrum_disorder",91.6083916083916,0.282216196904893,TRUE
+"s__caccae2","s__caccae","Autism_spectrum_disorder",99.3006993006993,0.840793543208682,TRUE
+"s__caecimuris2","s__caecimuris","Autism_spectrum_disorder",11.8881118881119,0.055512137926792,FALSE
+"s__callidus2","s__callidus","Autism_spectrum_disorder",27.972027972028,0.0837645149808122,FALSE
+"s__catus_A2","s__catus_A","Autism_spectrum_disorder",4.89510489510489,0.0396968733385046,FALSE
+"s__celatum2","s__celatum","Autism_spectrum_disorder",11.1888111888112,0.0540219709714968,FALSE
+"s__celeris2","s__celeris","Autism_spectrum_disorder",0,0.00263241199399983,FALSE
+"s__cellulosilyticus2","s__cellulosilyticus","Autism_spectrum_disorder",60.1398601398601,0.248060509187567,FALSE
+"s__chartatabidum2","s__chartatabidum","Autism_spectrum_disorder",13.2867132867133,0.0350721220030374,FALSE
+"s__chipingensis2","s__chipingensis","Autism_spectrum_disorder",60.1398601398601,0.312105551524449,FALSE
+"s__clara2","s__clara","Autism_spectrum_disorder",35.6643356643357,0.202377809534637,FALSE
+"s__clarus2","s__clarus","Autism_spectrum_disorder",12.5874125874126,0.0451332853091698,FALSE
+"s__clostridioformis2","s__clostridioformis","Autism_spectrum_disorder",96.5034965034965,0.376038524358823,TRUE
+"s__colihominis2","s__colihominis","Autism_spectrum_disorder",1.3986013986014,0.0239228226633763,FALSE
+"s__communis2","s__communis","Autism_spectrum_disorder",16.7832167832168,0.0526501576940627,FALSE
+"s__coprocola2","s__coprocola","Autism_spectrum_disorder",98.6013986013986,1.64929778430533,TRUE
+"s__coprophilus2","s__coprophilus","Autism_spectrum_disorder",25.8741258741259,0.206033924526707,FALSE
+"s__crossotus2","s__crossotus","Autism_spectrum_disorder",3.4965034965035,0.0285660340400214,FALSE
+"s__defectiva2","s__defectiva","Autism_spectrum_disorder",0,0.00069628856996331,FALSE
+"s__dispar2","s__dispar","Autism_spectrum_disorder",0.699300699300699,0.00438086617003002,FALSE
+"s__distasonis2","s__distasonis","Autism_spectrum_disorder",99.3006993006993,1.51404593936129,TRUE
+"s__dorei2","s__dorei","Autism_spectrum_disorder",99.3006993006993,3.02083780330768,TRUE
+"s__effluvii2","s__effluvii","Autism_spectrum_disorder",52.4475524475524,0.145431894118087,FALSE
+"s__eggerthii2","s__eggerthii","Autism_spectrum_disorder",42.6573426573427,0.169509724019038,FALSE
+"s__eligens2","s__eligens","Autism_spectrum_disorder",100,1.92929734531462,TRUE
+"s__elsdenii2","s__elsdenii","Autism_spectrum_disorder",50.3496503496504,0.407118652035336,FALSE
+"s__equolifaciens2","s__equolifaciens","Autism_spectrum_disorder",0,0.00198148362250364,FALSE
+"s__eutactus2","s__eutactus","Autism_spectrum_disorder",43.3566433566434,0.150944833870865,FALSE
+"s__excrementihominis2","s__excrementihominis","Autism_spectrum_disorder",100,1.34676858242361,TRUE
+"s__faecale2","s__faecale","Autism_spectrum_disorder",13.2867132867133,0.245544725762902,FALSE
+"s__faecalis2","s__faecalis","Autism_spectrum_disorder",1.3986013986014,0.00412005371976566,FALSE
+"s__faecicola2","s__faecicola","Autism_spectrum_disorder",68.5314685314685,0.204060929909909,FALSE
+"s__faecigallinarum2","s__faecigallinarum","Autism_spectrum_disorder",11.1888111888112,0.066159007035627,FALSE
+"s__faecihominis2","s__faecihominis","Autism_spectrum_disorder",2.7972027972028,0.0142018106126388,FALSE
+"s__faecipullorum2","s__faecipullorum","Autism_spectrum_disorder",1.3986013986014,0.00752401012158156,FALSE
+"s__faecis2","s__faecis","Autism_spectrum_disorder",98.6013986013986,0.975615563783967,TRUE
+"s__faecium2","s__faecium","Autism_spectrum_disorder",93.7062937062937,1.06205425500527,TRUE
+"s__fastidiosa2","s__fastidiosa","Autism_spectrum_disorder",93.7062937062937,0.754521324895768,TRUE
+"s__fastidiosus2","s__fastidiosus","Autism_spectrum_disorder",4.1958041958042,0.0193889205701439,FALSE
+"s__fermentans2","s__fermentans","Autism_spectrum_disorder",13.2867132867133,0.0693129327071704,FALSE
+"s__fessum2","s__fessum","Autism_spectrum_disorder",100,0.715746950720868,TRUE
+"s__finegoldii2","s__finegoldii","Autism_spectrum_disorder",74.8251748251748,0.260352854016086,FALSE
+"s__formicigenerans2","s__formicigenerans","Autism_spectrum_disorder",5.59440559440559,0.0456469862926101,FALSE
+"s__formicilis2","s__formicilis","Autism_spectrum_disorder",88.8111888111888,0.600090813990405,TRUE
+"s__formigenes2","s__formigenes","Autism_spectrum_disorder",0,0.00150563293619779,FALSE
+"s__fragilis2","s__fragilis","Autism_spectrum_disorder",99.3006993006993,2.47456564921394,TRUE
+"s__fusiformis2","s__fusiformis","Autism_spectrum_disorder",96.5034965034965,0.743309783373337,TRUE
+"s__gabavorous2","s__gabavorous","Autism_spectrum_disorder",3.4965034965035,0.0437891370442646,FALSE
+"s__gallinarum2","s__gallinarum","Autism_spectrum_disorder",15.3846153846154,0.0497944208021647,FALSE
+"s__gallistercoris2","s__gallistercoris","Autism_spectrum_disorder",17.4825174825175,0.0534928936246659,FALSE
+"s__glycyrrhizinilytica_A2","s__glycyrrhizinilytica_A","Autism_spectrum_disorder",2.0979020979021,0.0143350268237583,FALSE
+"s__gnavus2","s__gnavus","Autism_spectrum_disorder",97.2027972027972,0.663155181064493,TRUE
+"s__goldsteinii2","s__goldsteinii","Autism_spectrum_disorder",6.99300699300699,0.0326472030640448,FALSE
+"s__gordonii2","s__gordonii","Autism_spectrum_disorder",0,0.00115370178369764,FALSE
+"s__hadrus2","s__hadrus","Autism_spectrum_disorder",92.3076923076923,0.288462832354933,TRUE
+"s__hallii2","s__hallii","Autism_spectrum_disorder",0,0.00852965862180335,FALSE
+"s__hathewayi_A2","s__hathewayi_A","Autism_spectrum_disorder",25.8741258741259,0.111982632314724,FALSE
+"s__histaminiformans2","s__histaminiformans","Autism_spectrum_disorder",8.39160839160839,0.0482268069092217,FALSE
+"s__hominis2","s__hominis","Autism_spectrum_disorder",100,1.29302277086347,TRUE
+"s__hongkongensis2","s__hongkongensis","Autism_spectrum_disorder",2.0979020979021,0.00677157877267641,FALSE
+"s__huaianensis2","s__huaianensis","Autism_spectrum_disorder",2.0979020979021,0.00823269489410281,FALSE
+"s__ihumii2","s__ihumii","Autism_spectrum_disorder",2.0979020979021,0.0237926562609358,FALSE
+"s__ilealis2","s__ilealis","Autism_spectrum_disorder",32.1678321678322,0.146762513569839,FALSE
+"s__indica2","s__indica","Autism_spectrum_disorder",0.699300699300699,0.00612505641412218,FALSE
+"s__indistinctus2","s__indistinctus","Autism_spectrum_disorder",2.7972027972028,0.0285834816784434,FALSE
+"s__innocuum2","s__innocuum","Autism_spectrum_disorder",0,0.0115269470346036,FALSE
+"s__intestinalis2","s__intestinalis","Autism_spectrum_disorder",95.1048951048951,0.511283790079396,TRUE
+"s__intestini2","s__intestini","Autism_spectrum_disorder",4.89510489510489,0.0275137918762026,FALSE
+"s__intestinigallinarum2","s__intestinigallinarum","Autism_spectrum_disorder",11.1888111888112,0.05377444602861,FALSE
+"s__intestinihominis2","s__intestinihominis","Autism_spectrum_disorder",60.1398601398601,0.272767073298072,FALSE
+"s__inulinivorans2","s__inulinivorans","Autism_spectrum_disorder",100,1.93552687355343,TRUE
+"s__invisus2","s__invisus","Autism_spectrum_disorder",97.2027972027972,2.8770595587127,TRUE
+"s__johnsonii2","s__johnsonii","Autism_spectrum_disorder",25.1748251748252,0.0972098697465073,FALSE
+"s__kerstersii2","s__kerstersii","Autism_spectrum_disorder",2.7972027972028,0.0129143241374013,FALSE
+"s__kribbi2","s__kribbi","Autism_spectrum_disorder",99.3006993006993,1.04051154978286,TRUE
+"s__lactaris2","s__lactaris","Autism_spectrum_disorder",31.4685314685315,0.0966790073965028,FALSE
+"s__lactatifermentans2","s__lactatifermentans","Autism_spectrum_disorder",36.3636363636364,0.113361391590051,FALSE
+"s__lactatiformans2","s__lactatiformans","Autism_spectrum_disorder",47.5524475524476,0.132131309029013,FALSE
+"s__lascolaii2","s__lascolaii","Autism_spectrum_disorder",0,0.0023146630217073,FALSE
+"s__lavalensis2","s__lavalensis","Autism_spectrum_disorder",9.79020979020979,0.0454000991035839,FALSE
+"s__lenta2","s__lenta","Autism_spectrum_disorder",1.3986013986014,0.0282028427961528,FALSE
+"s__leptum2","s__leptum","Autism_spectrum_disorder",29.3706293706294,0.118570370403191,FALSE
+"s__longicatena2","s__longicatena","Autism_spectrum_disorder",22.3776223776224,0.0845246340082831,FALSE
+"s__mannosilyticum2","s__mannosilyticum","Autism_spectrum_disorder",0,0.00845869623480838,FALSE
+"s__marmotae2","s__marmotae","Autism_spectrum_disorder",100,2.33493371242166,TRUE
+"s__massiliensis2","s__massiliensis","Autism_spectrum_disorder",95.8041958041958,0.859556928846129,TRUE
+"s__megalosphaeroides2","s__megalosphaeroides","Autism_spectrum_disorder",2.0979020979021,0.00430501167267802,FALSE
+"s__merdae2","s__merdae","Autism_spectrum_disorder",97.9020979020979,0.792539442601771,TRUE
+"s__merdipullorum2","s__merdipullorum","Autism_spectrum_disorder",1.3986013986014,0.0129810103813817,FALSE
+"s__micra2","s__micra","Autism_spectrum_disorder",0,0.00196911918994495,FALSE
+"s__micronuciformis2","s__micronuciformis","Autism_spectrum_disorder",2.7972027972028,0.0146649006664177,FALSE
+"s__mirabilis2","s__mirabilis","Autism_spectrum_disorder",0,0.00131559274652096,FALSE
+"s__mitsuokai2","s__mitsuokai","Autism_spectrum_disorder",0.699300699300699,0.00518555532836922,FALSE
+"s__morganii_7311512","s__morganii_731151","Autism_spectrum_disorder",2.0979020979021,0.00750957387863807,FALSE
+"s__mortiferum2","s__mortiferum","Autism_spectrum_disorder",8.39160839160839,0.136771407795819,FALSE
+"s__muciniphila_D_7767862","s__muciniphila_D_776786","Autism_spectrum_disorder",34.2657342657343,0.596219230602533,FALSE
+"s__mulieris2","s__mulieris","Autism_spectrum_disorder",6.99300699300699,0.0343911479026365,FALSE
+"s__multacida2","s__multacida","Autism_spectrum_disorder",15.3846153846154,0.0662579116587035,FALSE
+"s__multiformis2","s__multiformis","Autism_spectrum_disorder",27.2727272727273,0.177430921839016,FALSE
+"s__muris2","s__muris","Autism_spectrum_disorder",0.699300699300699,0.00566956195660047,FALSE
+"s__muris_A2","s__muris_A","Autism_spectrum_disorder",0.699300699300699,0.00511832212368776,FALSE
+"s__neonatale2","s__neonatale","Autism_spectrum_disorder",0.699300699300699,0.00218527406159615,FALSE
+"s__niger2","s__niger","Autism_spectrum_disorder",0.699300699300699,0.00991699118838031,FALSE
+"s__nordii2","s__nordii","Autism_spectrum_disorder",19.5804195804196,0.0734342509713126,FALSE
+"s__obeum2","s__obeum","Autism_spectrum_disorder",61.5384615384615,0.135692042968105,FALSE
+"s__oleiciplenus2","s__oleiciplenus","Autism_spectrum_disorder",0.699300699300699,0.0116676740225993,FALSE
+"s__onderdonkii2","s__onderdonkii","Autism_spectrum_disorder",82.5174825174825,0.467511169020337,TRUE
+"s__oralis_E_3510362","s__oralis_E_351036","Autism_spectrum_disorder",0,0.00823723496028692,FALSE
+"s__pacaense2","s__pacaense","Autism_spectrum_disorder",0,0.00436957900777377,FALSE
+"s__pamelaeae2","s__pamelaeae","Autism_spectrum_disorder",0,0.00101536354681662,FALSE
+"s__paraformigenes2","s__paraformigenes","Autism_spectrum_disorder",0,0.00183841412653294,FALSE
+"s__parainfluenzae_P2","s__parainfluenzae_P","Autism_spectrum_disorder",80.4195804195804,0.554290921980734,TRUE
+"s__parasanguinis2","s__parasanguinis","Autism_spectrum_disorder",4.89510489510489,0.0467361191083796,FALSE
+"s__paravirosa2","s__paravirosa","Autism_spectrum_disorder",0.699300699300699,0.00442823088030893,FALSE
+"s__parvirubra2","s__parvirubra","Autism_spectrum_disorder",6.99300699300699,0.0473950669788192,FALSE
+"s__pectinilyticus2","s__pectinilyticus","Autism_spectrum_disorder",4.1958041958042,0.0269462008730929,FALSE
+"s__pectinoschiza_B2","s__pectinoschiza_B","Autism_spectrum_disorder",88.8111888111888,0.412763729538395,TRUE
+"s__phoceensis2","s__phoceensis","Autism_spectrum_disorder",76.2237762237762,0.323131401625757,FALSE
+"s__piger_A2","s__piger_A","Autism_spectrum_disorder",3.4965034965035,0.0174847040546432,FALSE
+"s__piscolens2","s__piscolens","Autism_spectrum_disorder",3.4965034965035,0.0174872886472448,FALSE
+"s__plebeius2","s__plebeius","Autism_spectrum_disorder",100,3.03076681670952,TRUE
+"s__plexicaudatum2","s__plexicaudatum","Autism_spectrum_disorder",0,0.00635184528759571,FALSE
+"s__pneumosintes2","s__pneumosintes","Autism_spectrum_disorder",0,0.00354410241893518,FALSE
+"s__porci2","s__porci","Autism_spectrum_disorder",9.79020979020979,0.0395227791857622,FALSE
+"s__prausnitzii2","s__prausnitzii","Autism_spectrum_disorder",100,6.22231559043848,TRUE
+"s__propionicifaciens2","s__propionicifaciens","Autism_spectrum_disorder",4.89510489510489,0.0246271831986851,FALSE
+"s__pseudocatenulatum2","s__pseudocatenulatum","Autism_spectrum_disorder",62.9370629370629,0.763826357558107,FALSE
+"s__psychrotolerans2","s__psychrotolerans","Autism_spectrum_disorder",0,0.00665479268570542,FALSE
+"s__pullicaecorum2","s__pullicaecorum","Autism_spectrum_disorder",0.699300699300699,0.0100671704971641,FALSE
+"s__putredinis2","s__putredinis","Autism_spectrum_disorder",93.7062937062937,0.77867980351699,TRUE
+"s__qucibialis2","s__qucibialis","Autism_spectrum_disorder",89.5104895104895,1.18199621216853,TRUE
+"s__ramosa2","s__ramosa","Autism_spectrum_disorder",5.59440559440559,0.0370138950644257,FALSE
+"s__ramulus2","s__ramulus","Autism_spectrum_disorder",0,0.00632677437035407,FALSE
+"s__rara2","s__rara","Autism_spectrum_disorder",0,0.00389472186192092,FALSE
+"s__rectalis2","s__rectalis","Autism_spectrum_disorder",97.9020979020979,1.14334014850142,TRUE
+"s__rogosae2","s__rogosae","Autism_spectrum_disorder",28.6713286713287,0.111014153642566,FALSE
+"s__rupellensis2","s__rupellensis","Autism_spectrum_disorder",88.1118881118881,1.40939980200018,TRUE
+"s__saccharivorans2","s__saccharivorans","Autism_spectrum_disorder",75.5244755244755,0.179525621732621,FALSE
+"s__saccharolyticum_A2","s__saccharolyticum_A","Autism_spectrum_disorder",34.965034965035,0.127758711099649,FALSE
+"s__salivarius2","s__salivarius","Autism_spectrum_disorder",0.699300699300699,0.0111017617090607,FALSE
+"s__salyersiae2","s__salyersiae","Autism_spectrum_disorder",32.1678321678322,0.134427639880779,FALSE
+"s__sanguinis2","s__sanguinis","Autism_spectrum_disorder",15.3846153846154,0.060766367464726,FALSE
+"s__sartorii2","s__sartorii","Autism_spectrum_disorder",0.699300699300699,0.00333789849731805,FALSE
+"s__saudiense2","s__saudiense","Autism_spectrum_disorder",0.699300699300699,0.00402236901351512,FALSE
+"s__scindens2","s__scindens","Autism_spectrum_disorder",0.699300699300699,0.0139463165956349,FALSE
+"s__secundus2","s__secundus","Autism_spectrum_disorder",0,0.00380215081196561,FALSE
+"s__shahii2","s__shahii","Autism_spectrum_disorder",56.6433566433566,0.146490438888763,FALSE
+"s__siraeum2","s__siraeum","Autism_spectrum_disorder",65.034965034965,0.330976979727405,FALSE
+"s__soehngenii2","s__soehngenii","Autism_spectrum_disorder",0,0.00879699884604364,FALSE
+"s__sordellii2","s__sordellii","Autism_spectrum_disorder",2.7972027972028,0.0186776851111896,FALSE
+"s__sp0001542452","s__sp000154245","Autism_spectrum_disorder",10.4895104895105,0.0427709972204897,FALSE
+"s__sp0001770152","s__sp000177015","Autism_spectrum_disorder",66.4335664335664,0.182712247088952,FALSE
+"s__sp0001861652","s__sp000186165","Autism_spectrum_disorder",0,0.0019785209303663,FALSE
+"s__sp0002093852","s__sp000209385","Autism_spectrum_disorder",2.7972027972028,0.0140257718927896,FALSE
+"s__sp0004034352","s__sp000403435","Autism_spectrum_disorder",77.6223776223776,0.192141823066001,FALSE
+"s__sp0004313352","s__sp000431335","Autism_spectrum_disorder",48.951048951049,0.14116513358337,FALSE
+"s__sp0004313752","s__sp000431375","Autism_spectrum_disorder",100,0.72669773570009,TRUE
+"s__sp0004317952","s__sp000431795","Autism_spectrum_disorder",4.1958041958042,0.023908693552874,FALSE
+"s__sp0004324352","s__sp000432435","Autism_spectrum_disorder",90.2097902097902,1.08939954763759,TRUE
+"s__sp0004336352","s__sp000433635","Autism_spectrum_disorder",12.5874125874126,0.048611965147174,FALSE
+"s__sp0004343152","s__sp000434315","Autism_spectrum_disorder",20.2797202797203,0.0665260841360477,FALSE
+"s__sp0004346352","s__sp000434635","Autism_spectrum_disorder",80.4195804195804,0.464363027308126,TRUE
+"s__sp0004350552","s__sp000435055","Autism_spectrum_disorder",15.3846153846154,0.0649893408287136,FALSE
+"s__sp0004356752","s__sp000435675","Autism_spectrum_disorder",0,0.00124465006697691,FALSE
+"s__sp0004358152","s__sp000435815","Autism_spectrum_disorder",0,0.0134945486448223,FALSE
+"s__sp0004368352","s__sp000436835","Autism_spectrum_disorder",4.89510489510489,0.0288321217029814,FALSE
+"s__sp0004373552","s__sp000437355","Autism_spectrum_disorder",0,0.00262344754349804,FALSE
+"s__sp0004921752","s__sp000492175","Autism_spectrum_disorder",0,0.00414061760644954,FALSE
+"s__sp0013051152","s__sp001305115","Autism_spectrum_disorder",9.09090909090909,0.045455846958297,FALSE
+"s__sp0019412252","s__sp001941225","Autism_spectrum_disorder",95.8041958041958,0.411513547159259,TRUE
+"s__sp0021596452","s__sp002159645","Autism_spectrum_disorder",2.7972027972028,0.0074994146584986,FALSE
+"s__sp0021607552","s__sp002160755","Autism_spectrum_disorder",0,0.00175126526223284,FALSE
+"s__sp0022992652","s__sp002299265","Autism_spectrum_disorder",0.699300699300699,0.00652131304616087,FALSE
+"s__sp0023200352","s__sp002320035","Autism_spectrum_disorder",86.7132867132867,0.565316184192317,TRUE
+"s__sp0023712152","s__sp002371215","Autism_spectrum_disorder",0,0.00188255441009065,FALSE
+"s__sp0024379052","s__sp002437905","Autism_spectrum_disorder",0,0.00655644640906954,FALSE
+"s__sp0024493952","s__sp002449395","Autism_spectrum_disorder",2.7972027972028,0.00882315553253786,FALSE
+"s__sp0024913052","s__sp002491305","Autism_spectrum_disorder",0.699300699300699,0.0803116730382349,FALSE
+"s__sp0034380752","s__sp003438075","Autism_spectrum_disorder",66.4335664335664,0.535449481115297,FALSE
+"s__sp0034671252","s__sp003467125","Autism_spectrum_disorder",2.7972027972028,0.0163521454422051,FALSE
+"s__sp0034774052","s__sp003477405","Autism_spectrum_disorder",0,0.0080516015971274,FALSE
+"s__sp0034779952","s__sp003477995","Autism_spectrum_disorder",0,0.00110912576182821,FALSE
+"s__sp0034783552","s__sp003478355","Autism_spectrum_disorder",72.7272727272727,0.226637133805628,FALSE
+"s__sp0034818252","s__sp003481825","Autism_spectrum_disorder",92.3076923076923,0.318465210082254,TRUE
+"s__sp0034915052","s__sp003491505","Autism_spectrum_disorder",48.2517482517483,0.11749235638596,FALSE
+"s__sp0035073952","s__sp003507395","Autism_spectrum_disorder",6.99300699300699,0.0250793605774801,FALSE
+"s__sp0035294752","s__sp003529475","Autism_spectrum_disorder",15.3846153846154,0.0647268025735417,FALSE
+"s__sp0035381352","s__sp003538135","Autism_spectrum_disorder",55.2447552447552,0.25460495116294,FALSE
+"s__sp0036118752","s__sp003611875","Autism_spectrum_disorder",2.7972027972028,0.0192486112884123,FALSE
+"s__sp0045535752","s__sp004553575","Autism_spectrum_disorder",0,0.00115932235970765,FALSE
+"s__sp0119578852","s__sp011957885","Autism_spectrum_disorder",0,0.00280617684558434,FALSE
+"s__sp9000661352","s__sp900066135","Autism_spectrum_disorder",0,0.00541046982923667,FALSE
+"s__sp9000665352","s__sp900066535","Autism_spectrum_disorder",100,0.668006307411329,TRUE
+"s__sp9001139952","s__sp900113995","Autism_spectrum_disorder",0,0.000734994968888646,FALSE
+"s__sp9003175252","s__sp900317525","Autism_spectrum_disorder",32.8671328671329,0.111140359108934,FALSE
+"s__sp9005422452","s__sp900542245","Autism_spectrum_disorder",0,0.00554256819207978,FALSE
+"s__sp9005422852","s__sp900542285","Autism_spectrum_disorder",0,0.00122000068148887,FALSE
+"s__sp9005436752","s__sp900543675","Autism_spectrum_disorder",0,0.00212946670466671,FALSE
+"s__sp9005453052","s__sp900545305","Autism_spectrum_disorder",2.0979020979021,0.0202844857403256,FALSE
+"s__sp9005467452","s__sp900546745","Autism_spectrum_disorder",1.3986013986014,0.00267382453301954,FALSE
+"s__sp9005474452","s__sp900547445","Autism_spectrum_disorder",2.7972027972028,0.020714349086153,FALSE
+"s__sp9005483052","s__sp900548305","Autism_spectrum_disorder",11.8881118881119,0.0661295134485506,FALSE
+"s__sp9005488752","s__sp900548875","Autism_spectrum_disorder",6.99300699300699,0.0238459314975194,FALSE
+"s__sp9005522552","s__sp900552255","Autism_spectrum_disorder",0.699300699300699,0.00191204188475072,FALSE
+"s__spiroformis2","s__spiroformis","Autism_spectrum_disorder",0,0.00167972931308471,FALSE
+"s__splanchnicus2","s__splanchnicus","Autism_spectrum_disorder",22.3776223776224,0.0690534684754906,FALSE
+"s__stercorea2","s__stercorea","Autism_spectrum_disorder",31.4685314685315,0.397697063018385,FALSE
+"s__stercoris2","s__stercoris","Autism_spectrum_disorder",100,1.48501438309328,TRUE
+"s__succinatiphilus2","s__succinatiphilus","Autism_spectrum_disorder",19.5804195804196,0.241332685882406,FALSE
+"s__succinatutens_B2","s__succinatutens_B","Autism_spectrum_disorder",6.29370629370629,0.0334856165522213,FALSE
+"s__suis2","s__suis","Autism_spectrum_disorder",2.0979020979021,0.113036063946662,FALSE
+"s__symbiosa2","s__symbiosa","Autism_spectrum_disorder",20.2797202797203,0.0813993240744742,FALSE
+"s__synergistica2","s__synergistica","Autism_spectrum_disorder",0,0.00216327142800919,FALSE
+"s__tayi2","s__tayi","Autism_spectrum_disorder",24.4755244755245,0.0803998580178832,FALSE
+"s__thermophilus2","s__thermophilus","Autism_spectrum_disorder",69.2307692307692,0.219085042870665,FALSE
+"s__thetaiotaomicron2","s__thetaiotaomicron","Autism_spectrum_disorder",99.3006993006993,1.21481655536746,TRUE
+"s__timonensis2","s__timonensis","Autism_spectrum_disorder",8.39160839160839,0.0878894797214912,FALSE
+"s__torques2","s__torques","Autism_spectrum_disorder",87.4125874125874,0.374388311819758,TRUE
+"s__ulcerans2","s__ulcerans","Autism_spectrum_disorder",2.7972027972028,0.0303210468972688,FALSE
+"s__uniformis2","s__uniformis","Autism_spectrum_disorder",100,3.91114209076041,TRUE
+"s__ventriosum2","s__ventriosum","Autism_spectrum_disorder",65.7342657342657,0.212393486424932,FALSE
+"s__vincentii2","s__vincentii","Autism_spectrum_disorder",2.7972027972028,0.0169042482325962,FALSE
+"s__virosa2","s__virosa","Autism_spectrum_disorder",3.4965034965035,0.016178267417353,FALSE
+"s__vulgatus2","s__vulgatus","Autism_spectrum_disorder",100,9.48513007632732,TRUE
+"s__wadsworthensis_A_5658072","s__wadsworthensis_A_565807","Autism_spectrum_disorder",7.69230769230769,0.0462619378138106,FALSE
+"s__wadsworthensis_A_5658692","s__wadsworthensis_A_565869","Autism_spectrum_disorder",12.5874125874126,0.0988751170039083,FALSE
+"s__wadsworthia2","s__wadsworthia","Autism_spectrum_disorder",65.034965034965,0.159966322604709,FALSE
+"s__welbionis2","s__welbionis","Autism_spectrum_disorder",86.7132867132867,0.221710703753205,TRUE
+"s__wexlerae2","s__wexlerae","Autism_spectrum_disorder",93.7062937062937,0.371734446112097,TRUE
+"s__xylaniphila2","s__xylaniphila","Autism_spectrum_disorder",1.3986013986014,0.00415411131993745,FALSE
+"s__xylanisolvens2","s__xylanisolvens","Autism_spectrum_disorder",100,1.08932942519062,TRUE

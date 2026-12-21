@@ -1,0 +1,1 @@
+PERMANOVA tests community composition; inspect dispersion alongside it. Term tests: margin ; dispersion center: median . CLR adds the chosen pseudocount to proportions.

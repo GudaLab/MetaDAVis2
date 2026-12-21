@@ -1,0 +1,1 @@
+SIMPER is descriptive: abundant or variable taxa can contribute strongly without being differentially abundant. Inspect permutation p-values and BH FDR alongside the contributions.

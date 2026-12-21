@@ -1,0 +1,92 @@
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26200)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=English_United States.utf8  LC_CTYPE=English_United States.utf8    LC_MONETARY=English_United States.utf8
+[4] LC_NUMERIC=C                           LC_TIME=English_United States.utf8    
+
+time zone: America/Chicago
+tzcode source: internal
+
+attached base packages:
+[1] stats4    grid      stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] circlize_0.4.18                 ggtree_4.2.0                    treeio_1.36.1                   tidytree_0.4.8                 
+ [5] microbiomeMarker_1.13.2         ALDEx2_1.44.0                   latticeExtra_0.6-31             lattice_0.23-1                 
+ [9] zCompositions_1.6.2             truncnorm_1.0-9                 NADA_1.6-1.2                    survival_3.8-12                
+[13] MASS_7.3-66                     ANCOMBC_2.14.0                  ggpicrust2_2.5.17               micropan_2.1                   
+[17] igraph_2.3.4                    microseq_2.1.7                  rlang_1.3.0                     stringr_1.6.0                  
+[21] picante_1.8.4                   nlme_3.1-171                    ape_5.8-1                       pROC_1.19.1                    
+[25] mikropml_1.7.1                  lefser_1.22.0                   maaslin3_1.4.0                  microbiomeutilities_1.00.17    
+[29] mia_1.20.0                      TreeSummarizedExperiment_2.20.0 Biostrings_2.80.1               XVector_0.52.0                 
+[33] MultiAssayExperiment_1.38.0     bluster_1.22.0                  metagenomeSeq_1.54.0            glmnet_5.0                     
+[37] Matrix_1.7-6                    edgeR_4.10.1                    limma_3.68.4                    DESeq2_1.52.0                  
+[41] scater_1.40.2                   scuttle_1.22.0                  SingleCellExperiment_1.34.0     SummarizedExperiment_1.42.0    
+[45] Biobase_2.72.0                  GenomicRanges_1.64.0            Seqinfo_1.2.0                   IRanges_2.46.0                 
+[49] S4Vectors_0.50.3                BiocGenerics_0.58.1             generics_0.1.4                  MatrixGenerics_1.24.0          
+[53] matrixStats_1.5.0               qvalue_2.44.0                   ComplexHeatmap_2.28.0           microbiome_1.34.0              
+[57] phyloseq_1.56.0                 RColorBrewer_1.1-3              shinycssloaders_1.1.0           callr_3.8.0                    
+[61] filelock_1.0.3                  zip_3.0.2                       plotly_4.12.1                   GGally_2.4.0                   
+[65] patchwork_1.3.2                 dplyr_1.2.1                     tidyr_1.3.2                     dunn.test_1.4.1                
+[69] scales_1.4.0                    tibble_3.3.1                    reshape2_1.4.5                  ggplotify_0.1.3                
+[73] ggfortify_0.4.23                vegan_2.7-6                     permute_0.9-10                  ggpubr_1.0.0                   
+[77] ggplot2_4.0.3                   shinydashboard_0.7.3            shinyjs_2.1.1                   shinyFiles_0.9.3               
+[81] shinythemes_1.2.0               DT_0.34.0                       promises_1.5.0                  future_1.75.0                  
+[85] shiny_1.14.0                   
+
+loaded via a namespace (and not attached):
+  [1] orca_1.1-3                  ca_0.72                     Formula_1.2-6               tidyselect_1.2.1            doParallel_1.0.17          
+  [6] clue_0.3-68                 rjson_0.2.23                rngtools_1.5.2              S4Arrays_1.12.1             parallel_4.6.1             
+ [11] caret_7.0-1                 dichromat_2.0-1             png_0.1-9                   registry_0.5-1              cli_3.6.6                  
+ [16] pulsar_0.3.13               MLmetrics_1.1.3             multtest_2.68.0             lavaan_0.7-2                doSNOW_1.0.20              
+ [21] textshaping_1.0.5           kernlab_0.9-33              purrr_1.2.2                 BiocNeighbors_2.6.0         dendextend_1.19.1          
+ [26] mime_0.13                   evaluate_1.0.5              coin_1.4-5                  ggh4x_0.3.1                 stringi_1.8.9              
+ [31] fBasics_4052.98             backports_1.5.1             lmerTest_3.2-1              gsl_2.1-9                   Exact_3.3                  
+ [36] lubridate_1.9.5             httpuv_1.6.17               Wrench_1.30.0               magrittr_2.0.5              rappdirs_0.3.4             
+ [41] splines_4.6.1               prodlim_2026.03.11          jpeg_0.1-11                 doRNG_1.8.6.3               pcaPP_2.0-5                
+ [46] corrplot_0.95               webshot_0.5.5               rootSolve_1.8.2.4           ggbeeswarm_0.7.3            DBI_1.3.0                  
+ [51] corpcor_1.6.10              jquerylib_0.1.4             withr_3.0.3                 reformulas_0.4.4            class_7.3-24               
+ [56] systemfonts_1.3.2           xgboost_3.2.1.1             brio_1.1.5                  filematrix_1.3              htmlwidgets_1.6.4          
+ [61] fs_2.1.0                    directlabels_2026.8.27      ggrepel_0.9.8               labeling_0.4.3              NetCoMi_1.2.0              
+ [66] SparseArray_1.12.3          cellranger_1.1.0            spatial_7.3-19              lmom_3.3                    zoo_1.9-1                  
+ [71] knitr_1.52                  pbivnorm_0.6.0              timechange_0.4.0            decontam_1.32.0             qgraph_1.10.1              
+ [76] foreach_1.5.2               caTools_1.18.4              data.table_1.18.6.1         timeDate_4052.112           seriation_1.5.8            
+ [81] psych_2.6.5                 ggiraph_0.9.6               irlba_2.4.1                 gridGraphics_0.5-1          DescTools_0.99.60          
+ [86] lazyeval_0.2.3              yaml_2.3.12                 ade4_1.7-24                 crayon_1.5.3                later_1.4.8                
+ [91] microbenchmark_1.5.0        codetools_0.2-20            base64enc_0.1-6             GlobalOptions_0.1.4         Rtsne_0.17                 
+ [96] shape_1.4.6.1               SpiecEasi_2.0.0             gdtools_0.5.1               foreign_0.8-91              glasso_1.11                
+[101] pkgconfig_2.0.3             scrutiny_0.6.1              aplot_0.3.2                 viridisLite_0.4.3           xtable_1.8-8               
+[106] SPRING_0.99.0               interp_1.1-6                fastcluster_1.3.0           car_3.1-5                   plyr_1.8.9                 
+[111] httr_1.4.9                  rbibutils_2.4.1             tools_4.6.1                 globals_0.19.1              hardhat_1.4.3              
+[116] Rfast_2.1.5.2               beeswarm_0.4.0              htmlTable_2.5.0             broom_1.0.13                checkmate_2.3.4            
+[121] latentcor_2.0.2             crosstalk_1.2.2             assertthat_0.2.1            lme4_2.0-6                  digest_0.6.39              
+[126] optparse_1.8.2              numDeriv_2016.8-1.1         farver_2.1.2                tzdb_0.5.0                  ModelMetrics_1.2.2.2       
+[131] yulab.utils_0.2.5           gghalves_0.1.4              viridis_0.6.5               DirichletMultinomial_1.54.0 rpart_4.1.27               
+[136] glue_1.8.1                  cachem_1.1.0                WGCNA_1.74                  Hmisc_5.3-0                 dynamicTreeCut_1.63-1      
+[141] mvtnorm_1.4-2               parallelly_1.48.0           mnormt_2.1.2                statmod_1.5.2               biomformat_1.40.0          
+[146] impute_1.86.0               huge_2.0.1                  ragg_1.5.2                  ScaledMatrix_1.20.0         pbapply_1.7-5              
+[151] fontBitstreamVera_0.1.1     carData_3.0-6               minqa_1.2.8                 timeSeries_4052.112         snow_0.4-4                 
+[156] mixedCCA_1.6.3              gower_1.0.2                 gtools_3.9.5                readxl_1.5.0.1              preprocessCore_1.74.0      
+[161] fontawesome_0.5.3           ggsignif_0.6.4              gridExtra_2.3.1             lava_1.9.3                  energy_1.7-12              
+[166] memoise_2.0.1               rmarkdown_2.32              pheatmap_1.0.13             gld_2.6.8                   doFuture_1.3.0             
+[171] fontLiberation_0.1.0        rstudioapi_0.19.0           cluster_2.1.8.3             magic_1.6-1                 hms_1.1.4                  
+[176] fdrtool_1.2.18              cowplot_1.2.0               colorspace_2.1-4            quadprog_1.5-8              DelayedMatrixStats_1.34.0  
+[181] sparseMatrixStats_1.24.0    shinyWidgets_0.9.1          ipred_0.9-16                mgcv_1.9-4                  xfun_0.61                  
+[186] heatmaply_1.6.0             e1071_1.7-17                TH.data_1.1-5               fMultivar_4031.84           recipes_1.4.0              
+[191] plotROC_2.3.3               iterators_1.0.14            modeltools_0.2-24           abind_1.4-8                 randomForest_4.7-1.2       
+[196] libcoin_1.0-13              DECIPHER_3.8.1              readr_2.2.0                 bitops_1.1-0                Rdpack_2.6.6               
+[201] TSP_1.2.7                   sandwich_3.1-3              DelayedArray_0.38.2         proxy_0.4-29                compiler_4.6.1             
+[206] forcats_1.0.1               boot_1.3-32                 beachmat_2.28.0             ecodive_2.2.6               listenv_1.0.0              
+[211] Rcpp_1.1.2                  fontquiver_0.2.1            BiocSingular_1.28.1         BiocParallel_1.46.0         R6_2.6.1                   
+[216] fastmap_1.2.0               multcomp_1.4-32             rstatix_1.1.0               geometry_0.5.2              vipor_0.4.7                
+[221] ggstats_0.14.0              rsvd_1.0.5                  nnet_7.3-21                 gtable_0.3.6                KernSmooth_2.23-27         
+[226] deldir_2.0-4                htmltools_0.5.9             RcppParallel_6.2.1          lifecycle_1.0.5             S7_0.2.2                   
+[231] zigg_0.0.2                  processx_3.9.0              nloptr_2.2.1                sass_0.4.10                 vctrs_0.7.3                
+[236] testthat_3.3.2              VGAM_1.1-14                 sn_2.1.3                    haven_2.5.5                 ggfun_0.2.1                
+[241] future.apply_1.20.2         bslib_0.12.0                pillar_1.11.1               gplots_3.3.0                locfit_1.5-9.12            
+[246] otel_0.2.0                  jsonlite_2.0.0              expm_1.0-1                  GetoptLong_1.1.1           

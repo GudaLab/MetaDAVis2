@@ -1,0 +1,1 @@
+Exploratory community types: 4 components using 100 taxa. Selection: Laplace ; confidence threshold: 0.8 . Interpret assignments with their probabilities.
