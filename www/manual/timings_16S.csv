@@ -1,0 +1,206 @@
+workflow,run,section,analysis,submitted,completed,elapsed_seconds,parameters
+16S,1,Upload files,Upload files,2026-11-04 12:08:58 PM,2026-11-04 12:09:01 PM,3,"Select Input format: qiime_format
+Upload count file: greengenes2_level7.csv
+Fields separated by: ,
+Upload meta-data: metadata_16S.csv
+Fields separated by: ,
+Metadata column for condition groups: Condition
+Choose the level to display: 7"
+16S,2,Quality control,Quality control,2026-11-04 12:09:11 PM,2026-11-04 12:09:11 PM,0,"Minimum taxon prevalence (% of samples): 10
+Minimum total abundance per taxon: 10
+Minimum sample total (input units): 0
+Use filtered data for downstream analyses?: yes"
+16S,3,Distribution,Group,2026-11-04 12:09:16 PM,2026-11-04 12:09:17 PM,1,"Selected input: greengenes2_level7.csv
+Types of plot: 1
+Colors: RdYlBu
+Number of top taxa (Max = 100): 15
+Output image format: .jpg"
+16S,4,ML classifier,ML classifier,2026-11-04 12:09:29 PM,2026-11-04 12:10:31 PM,62,"Selected input: greengenes2_level7.csv
+Algorithm: glmnet
+Cross-validation folds: 10
+Training fraction: 0.8
+Feature importance: model
+Maximum features to permute: 50
+Permutations per feature: 20
+Maximum CPUs: 8
+Output image format: .jpg"
+16S,5,Distribution,Individual,2026-11-04 12:32:09 PM,2026-11-04 12:32:10 PM,1,"Selected input: greengenes2_level7.csv
+Types of plot: 1
+Colors: RdYlBu
+Number of top taxa (Max = 100): 15
+Output image format: .jpg"
+16S,6,Diversity,Alpha,2026-11-04 12:32:14 PM,2026-11-04 12:32:15 PM,1,"Selected input: greengenes2_level7.csv
+Select Method: 1
+Wilcoxon test: No
+Types of plot: 1
+Colors: RdYlBu
+Output image format: .jpg"
+16S,7,Diversity,Alpha,2026-11-04 12:32:18 PM,2026-11-04 12:32:20 PM,2,"Selected input: greengenes2_level7.csv
+Select Method: 8
+Wilcoxon test: No
+Types of plot: 1
+Colors: RdYlBu
+Output image format: .jpg"
+16S,8,Diversity,Beta,2026-11-04 12:33:04 PM,2026-11-04 12:33:06 PM,2,"Selected input: greengenes2_level7.csv
+Select diversity methods: bray
+Number of permutations: 99
+Square root of dissimilarities: FALSE
+Boxplot Wilcoxon test: No
+PERMANOVA p-value: No
+Select ordination based method: PCoA
+Colors: RdYlBu
+Output image format: .jpg"
+16S,9,Diversity,Phylogenetic,2026-11-04 12:33:21 PM,2026-11-04 12:33:32 PM,11,"ASV/feature count table (TSV/CSV): ASV_table.tsv
+Phylogenetic tree (Newick .nwk): tree.nwk
+UniFrac type: weighted
+PERMANOVA permutations: 999
+Colors: RdYlBu
+Output image format: .jpg"
+16S,10,Dimension reduction,PCA-2D,2026-11-04 12:33:38 PM,2026-11-04 12:33:39 PM,1,"Selected input: greengenes2_level7.csv
+Label: FALSE
+Label size: 3
+Frame: FALSE
+Colors: RdYlBu
+Output image format: .jpg"
+16S,11,Dimension reduction,PCA-3D,2026-11-04 12:33:45 PM,2026-11-04 12:33:46 PM,1,"Selected input: greengenes2_level7.csv
+Colors: RdYlBu"
+16S,12,Dimension reduction,t-SNE,2026-11-04 12:33:50 PM,2026-11-04 12:33:51 PM,1,"Selected input: greengenes2_level7.csv
+Select method: counts
+Select dimension to display: 2
+Colors: RdYlBu
+Output image format: .jpg"
+16S,13,Dimension reduction,UMAP,2026-11-04 12:33:54 PM,2026-11-04 12:33:59 PM,5,"Selected input: greengenes2_level7.csv
+Select method: counts
+Select k value (for graph construction): 2
+Colors: RdYlBu
+Output image format: .jpg"
+16S,14,Correlation,Taxa-based,2026-11-04 12:34:08 PM,2026-11-04 12:34:12 PM,4,"Selected input: greengenes2_level7.csv
+Select condition(s): Healthy
+Correlation methods: spearman
+Label size: 3
+Geom shapes: circle
+Taxa to include: all
+Number of taxa (N): 50
+Output image format: .jpg"
+16S,15,Correlation,Taxa-based,2026-11-04 12:34:51 PM,2026-11-04 12:34:52 PM,1,"Selected input: greengenes2_level7.csv
+Select condition(s): Healthy
+Correlation methods: spearman
+Label size: 3
+Geom shapes: circle
+Taxa to include: topn
+Number of taxa (N): 50
+Output image format: .jpg"
+16S,16,Correlation,Sample-based,2026-11-04 12:34:56 PM,2026-11-04 12:34:58 PM,2,"Selected input: greengenes2_level7.csv
+Select condition(s): Healthy
+Correlation methods: spearman
+Label size: 3
+Geom shapes: circle
+Output image format: .jpg"
+16S,17,Correlation,Co-occurrence network,2026-11-04 12:35:05 PM,2026-11-04 12:35:09 PM,4,"Selected input: greengenes2_level7.csv
+Association measure: spearman
+Top N taxa (by frequency): 50
+Edge |association| threshold: 0.3
+Compare two conditions: TRUE
+Output image format: .jpg"
+16S,18,Heatmap,Heatmap,2026-11-04 12:36:10 PM,2026-11-04 12:36:11 PM,1,"Selected input: greengenes2_level7.csv
+Taxa to include: all
+Top N most variable taxa: 50
+Clustering method rows: complete
+Clustering method columns: complete
+Normalization method: scale
+Colors: RdYlBu
+Show row names: TRUE
+Row name size: 7
+Show column names: TRUE
+Column name size: 7
+Show row cladogram: TRUE
+Show column cladogram: TRUE
+Output image format: .jpg"
+16S,19,Differential analysis,Differential analysis,2026-11-04 12:36:56 PM,2026-11-04 12:36:58 PM,2,"Comparison: two
+Method: metagenomeseq
+Select condition1 (Control): Healthy
+Select condition2 (Test): Autism_spectrum_disorder
+Test correction: padj
+FDR / P-value threshold: 0.05
+Types of plot: 1
+Significant taxa in plot: all
+Number of significant taxa in plot: 25
+Show labels (volcano / MA / Manhattan / heatmap): TRUE
+Post-hoc test: No
+ANCOM-BC2 prevalence cut-off: 0.1
+ALDEx2 Monte-Carlo samples: 128
+Colors: RdYlBu
+Output image format: .jpg"
+16S,20,Effect size & multivariable,LEfSe,2026-11-04 12:37:10 PM,2026-11-04 12:37:11 PM,1,"Selected input: greengenes2_level7.csv
+Select condition1 (Control): Healthy
+Select condition2 (Test): Autism_spectrum_disorder
+Method: BH
+kruskal.threshold: 0.05
+lda.threshold: 2
+Colors: RdYlBu
+Output image format: .jpg"
+16S,21,Effect size & multivariable,MaAsLin3,2026-11-04 12:37:16 PM,2026-11-04 12:38:06 PM,50,"Selected input: greengenes2_level7.csv
+Select condition1 (Control): Healthy
+Select condition2 (Test): Autism_spectrum_disorder
+Normalization: TSS
+Transformation: LOG
+Correction: BH
+FDR corrected q-value: 0.1"
+16S,22,Community ecology,Core microbiome,2026-11-04 12:41:17 PM,2026-11-04 12:41:17 PM,0,"Detection above relative abundance (%): 0.1
+Core prevalence at least (%): 80
+Taxa displayed: 30
+Rank displayed taxa by: abundance
+Display only taxa core across all samples: FALSE"
+16S,23,Community ecology,Composition and dispersion,2026-11-04 12:41:24 PM,2026-11-04 12:41:25 PM,1,"Distance: aitchison
+CLR pseudocount on proportions: 1e-05
+Permutations: 999
+PERMANOVA covariates: Not selected
+Restrict permutations within: 
+Dispersion center: median
+PERMANOVA term tests: margin
+Random seed: 2026
+Label sample IDs: FALSE
+Show 95% group ellipses (at least four samples): FALSE"
+16S,24,Community ecology,Composition and dispersion,2026-11-04 12:41:57 PM,2026-11-04 12:41:58 PM,1,"Distance: aitchison
+CLR pseudocount on proportions: 1e-05
+Permutations: 999
+PERMANOVA covariates: Not selected
+Restrict permutations within: 
+Dispersion center: median
+PERMANOVA term tests: margin
+Random seed: 2026
+Label sample IDs: FALSE
+Show 95% group ellipses (at least four samples): FALSE"
+16S,25,Community ecology,SIMPER taxon contributions,2026-11-04 12:42:04 PM,2026-11-04 12:42:45 PM,41,"Condition 1: Healthy
+Condition 2: Autism_spectrum_disorder
+SIMPER permutations: 999
+Maximum taxa displayed: 20
+Restrict permutations within: 
+Display contributors up to cumulative (%): 100
+Random seed: 2026"
+16S,26,Community ecology,Community types,2026-11-04 12:48:54 PM,2026-11-04 12:49:16 PM,22,"Maximum community types: 4
+Most abundant taxa used: 100
+Model selection: Laplace
+Assignment confidence threshold: 0.8
+Random seed: 2026"
+16S,27,Marker & Functional,Marker discovery,2026-11-04 12:49:41 PM,2026-11-04 12:49:54 PM,13,"Selected input: greengenes2_level7.csv
+Method: lefse
+LDA score cut-off (LEfSe): 2
+p-value cut-off: 0.05
+Output image format: .jpg"
+16S,29,Marker & Functional,Functional prediction,2026-11-04 12:50:17 PM,2026-11-04 12:51:04 PM,47,"PICRUSt2 abundance table (TSV): METACYC_path_abun_unstrat_descrip.tsv
+DA method: ALDEx2
+Adjusted p cut-off: 0.05
+Feature type: MetaCyc
+Output image format: .jpg"
+16S,30,Taxon presence / Pangenome,Taxon presence / Pangenome,2026-11-04 12:54:23 PM,2026-11-04 12:54:25 PM,2,"Input: taxonomy
+Gene presence/absence file (CSV/TSV): Not selected
+Numeric matrix layout: features
+Accumulation permutations: 100
+Random seed: 2026
+Presence heatmap features: topn
+Top N most variable features: 50
+Heatmap and bar-chart sample order: condition
+Show all sample / genome labels: FALSE
+Use filtered data for downstream analyses?: yes
+Output image format: .jpg"

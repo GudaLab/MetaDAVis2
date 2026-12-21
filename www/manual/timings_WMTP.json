@@ -1,0 +1,252 @@
+[
+  {
+    "workflow": "WMTP",
+    "run": "1",
+    "section": "Whole metagenome",
+    "analysis": "Load taxprofiler / MEGAN results",
+    "submitted": "2026-11-04 01:29:49 PM",
+    "completed": "2026-11-04 01:29:54 PM",
+    "elapsed_seconds": 5,
+    "parameters": "Data source: upload\nProfiler / database: C:\\Users\\s.jagadesan\\Documents\\subu\\MetaDAVis2\\www\\example_data\\taxprofiler\\GSE113540\\centrifuge\\centrifuge_centrifuge_phv.tsv\nMerged profiler table: diamond_nr.tsv\nSample metadata (first column = sample ID): metadata.tsv\nTable format / profiler / database: diamond_nr.tsv\nTaxonomic rank: Species\nMetadata column for condition groups: condition\nMeasurement scale: counts"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "2",
+    "section": "Quality control",
+    "analysis": "Quality control",
+    "submitted": "2026-11-04 01:30:51 PM",
+    "completed": "2026-11-04 01:30:52 PM",
+    "elapsed_seconds": 1,
+    "parameters": "Minimum taxon prevalence (% of samples): 10\nMinimum total abundance per taxon: 10\nMinimum sample total (input units): 0\nUse filtered data for downstream analyses?: yes"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "3",
+    "section": "Distribution",
+    "analysis": "Group",
+    "submitted": "2026-11-04 01:30:57 PM",
+    "completed": "2026-11-04 01:30:58 PM",
+    "elapsed_seconds": 1,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nTypes of plot: 1\nColors: RdYlBu\nNumber of top taxa (Max = 100): 15\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "4",
+    "section": "Distribution",
+    "analysis": "Individual",
+    "submitted": "2026-11-04 01:34:03 PM",
+    "completed": "2026-11-04 01:34:04 PM",
+    "elapsed_seconds": 1,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nTypes of plot: 1\nColors: RdYlBu\nNumber of top taxa (Max = 100): 15\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "5",
+    "section": "Diversity",
+    "analysis": "Alpha",
+    "submitted": "2026-11-04 01:34:11 PM",
+    "completed": "2026-11-04 01:34:13 PM",
+    "elapsed_seconds": 2,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nSelect Method: 8\nWilcoxon test: No\nTypes of plot: 1\nColors: RdYlBu\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "6",
+    "section": "Diversity",
+    "analysis": "Beta",
+    "submitted": "2026-11-04 01:34:17 PM",
+    "completed": "2026-11-04 01:34:19 PM",
+    "elapsed_seconds": 2,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nSelect diversity methods: bray\nNumber of permutations: 99\nSquare root of dissimilarities: FALSE\nBoxplot Wilcoxon test: No\nPERMANOVA p-value: No\nSelect ordination based method: PCoA\nColors: RdYlBu\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "7",
+    "section": "Dimension reduction",
+    "analysis": "PCA-2D",
+    "submitted": "2026-11-04 01:34:23 PM",
+    "completed": "2026-11-04 01:34:24 PM",
+    "elapsed_seconds": 1,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nLabel: FALSE\nLabel size: 3\nFrame: FALSE\nColors: RdYlBu\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "8",
+    "section": "Dimension reduction",
+    "analysis": "PCA-3D",
+    "submitted": "2026-11-04 01:34:27 PM",
+    "completed": "2026-11-04 01:34:27 PM",
+    "elapsed_seconds": 0,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nColors: RdYlBu"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "9",
+    "section": "Dimension reduction",
+    "analysis": "t-SNE",
+    "submitted": "2026-11-04 01:34:30 PM",
+    "completed": "2026-11-04 01:34:30 PM",
+    "elapsed_seconds": 0,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nSelect method: counts\nSelect dimension to display: 2\nColors: RdYlBu\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "10",
+    "section": "Dimension reduction",
+    "analysis": "UMAP",
+    "submitted": "2026-11-04 01:34:35 PM",
+    "completed": "2026-11-04 01:34:40 PM",
+    "elapsed_seconds": 5,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nSelect method: counts\nSelect k value (for graph construction): 2\nColors: RdYlBu\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "11",
+    "section": "ML classifier",
+    "analysis": "ML classifier",
+    "submitted": "2026-11-04 01:34:47 PM",
+    "completed": "2026-11-04 01:39:24 PM",
+    "elapsed_seconds": 277,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nAlgorithm: glmnet\nCross-validation folds: 10\nTraining fraction: 0.8\nFeature importance: model\nMaximum features to permute: 50\nPermutations per feature: 20\nMaximum CPUs: 8\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "12",
+    "section": "Correlation",
+    "analysis": "Taxa-based",
+    "submitted": "2026-11-04 01:42:16 PM",
+    "completed": "2026-11-04 01:42:17 PM",
+    "elapsed_seconds": 1,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nSelect condition(s): healthy_control\nCorrelation methods: spearman\nLabel size: 3\nGeom shapes: circle\nTaxa to include: topn\nNumber of taxa (N): 50\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "13",
+    "section": "Correlation",
+    "analysis": "Sample-based",
+    "submitted": "2026-11-04 01:42:37 PM",
+    "completed": "2026-11-04 01:42:44 PM",
+    "elapsed_seconds": 7,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nSelect condition(s): healthy_control\nCorrelation methods: spearman\nLabel size: 3\nGeom shapes: circle\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "14",
+    "section": "Correlation",
+    "analysis": "Co-occurrence network",
+    "submitted": "2026-11-04 01:42:54 PM",
+    "completed": "2026-11-04 01:42:59 PM",
+    "elapsed_seconds": 5,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nAssociation measure: spearman\nTop N taxa (by frequency): 50\nEdge |association| threshold: 0.3\nCompare two conditions: TRUE\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "15",
+    "section": "Heatmap",
+    "analysis": "Heatmap",
+    "submitted": "2026-11-04 01:43:25 PM",
+    "completed": "2026-11-04 01:43:26 PM",
+    "elapsed_seconds": 1,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nTaxa to include: topn\nTop N most variable taxa: 50\nClustering method rows: complete\nClustering method columns: complete\nNormalization method: scale\nColors: RdYlBu\nShow row names: TRUE\nRow name size: 7\nShow column names: TRUE\nColumn name size: 7\nShow row cladogram: TRUE\nShow column cladogram: TRUE\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "16",
+    "section": "Differential analysis",
+    "analysis": "Differential analysis",
+    "submitted": "2026-11-04 01:43:36 PM",
+    "completed": "2026-11-04 01:43:48 PM",
+    "elapsed_seconds": 12,
+    "parameters": "Comparison: two\nMethod: deseq2\nSelect condition1 (Control): healthy_control\nSelect condition2 (Test): Autism_spectrum_disorder\nTest correction: padj\nFDR / P-value threshold: 0.05\nTypes of plot: 1\nSignificant taxa in plot: selected\nNumber of significant taxa in plot: 25\nShow labels (volcano / MA / Manhattan / heatmap): TRUE\nPost-hoc test: No\nANCOM-BC2 prevalence cut-off: 0.1\nALDEx2 Monte-Carlo samples: 128\nColors: RdYlBu\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "17",
+    "section": "Effect size & multivariable",
+    "analysis": "LEfSe",
+    "submitted": "2026-11-04 01:44:28 PM",
+    "completed": "2026-11-04 01:44:33 PM",
+    "elapsed_seconds": 5,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nSelect condition1 (Control): healthy_control\nSelect condition2 (Test): Autism_spectrum_disorder\nMethod: BH\nkruskal.threshold: 0.05\nlda.threshold: 2\nColors: RdYlBu\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "18",
+    "section": "Effect size & multivariable",
+    "analysis": "MaAsLin3",
+    "submitted": "2026-11-04 01:44:38 PM",
+    "completed": "2026-11-04 01:54:03 PM",
+    "elapsed_seconds": 565,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nSelect condition1 (Control): healthy_control\nSelect condition2 (Test): Autism_spectrum_disorder\nNormalization: TSS\nTransformation: LOG\nCorrection: BH\nFDR corrected q-value: 0.1"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "19",
+    "section": "Community ecology",
+    "analysis": "Core microbiome",
+    "submitted": "2026-11-04 01:57:55 PM",
+    "completed": "2026-11-04 01:57:59 PM",
+    "elapsed_seconds": 4,
+    "parameters": "Detection above relative abundance (%): 0.1\nCore prevalence at least (%): 80\nTaxa displayed: 30\nRank displayed taxa by: abundance\nDisplay only taxa core across all samples: FALSE"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "20",
+    "section": "Community ecology",
+    "analysis": "Composition and dispersion",
+    "submitted": "2026-11-04 01:59:58 PM",
+    "completed": "2026-11-04 02:00:02 PM",
+    "elapsed_seconds": 4,
+    "parameters": "Distance: aitchison\nCLR pseudocount on proportions: 1e-05\nPermutations: 999\nPERMANOVA covariates: Not selected\nRestrict permutations within: \nDispersion center: median\nPERMANOVA term tests: margin\nRandom seed: 2026\nLabel sample IDs: FALSE\nShow 95% group ellipses (at least four samples): FALSE"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "21",
+    "section": "Community ecology",
+    "analysis": "SIMPER taxon contributions",
+    "submitted": "2026-11-04 02:00:54 PM",
+    "completed": "2026-11-04 02:01:30 PM",
+    "elapsed_seconds": 36,
+    "parameters": "Condition 1: healthy_control\nCondition 2: Autism_spectrum_disorder\nSIMPER permutations: 999\nMaximum taxa displayed: 20\nRestrict permutations within: \nDisplay contributors up to cumulative (%): 100\nRandom seed: 2026"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "22",
+    "section": "Community ecology",
+    "analysis": "Profiler / database agreement",
+    "submitted": "2026-11-04 02:03:34 PM",
+    "completed": "2026-11-04 02:03:38 PM",
+    "elapsed_seconds": 4,
+    "parameters": "Reference profiler / database: C:\\Users\\s.jagadesan\\Documents\\subu\\MetaDAVis2\\www\\example_data\\taxprofiler\\GSE113540\\diamond\\diamond_nr.tsv\nComparison distance: bray\nPermutations: 999\nMantel correlation: spearman\nPCoA axes used by PROTEST: 2\nLabel sample IDs: FALSE\nRandom seed: 2026"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "23",
+    "section": "Community ecology",
+    "analysis": "Community types",
+    "submitted": "2026-11-04 02:04:03 PM",
+    "completed": "2026-11-04 02:04:07 PM",
+    "elapsed_seconds": 4,
+    "parameters": "Maximum community types: 4\nMost abundant taxa used: 100\nModel selection: Laplace\nAssignment confidence threshold: 0.8\nRandom seed: 2026"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "24",
+    "section": "Marker & Functional",
+    "analysis": "Marker discovery",
+    "submitted": "2026-11-04 02:07:04 PM",
+    "completed": "2026-11-04 02:08:39 PM",
+    "elapsed_seconds": 95,
+    "parameters": "Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv\nMethod: lefse\nLDA score cut-off (LEfSe): 2\np-value cut-off: 0.05\nOutput image format: .jpg"
+  },
+  {
+    "workflow": "WMTP",
+    "run": "25",
+    "section": "Taxon presence / Pangenome",
+    "analysis": "Taxon presence / Pangenome",
+    "submitted": "2026-11-04 02:09:03 PM",
+    "completed": "2026-11-04 02:09:12 PM",
+    "elapsed_seconds": 9,
+    "parameters": "Input: taxonomy\nGene presence/absence file (CSV/TSV): Not selected\nNumeric matrix layout: features\nAccumulation permutations: 100\nRandom seed: 2026\nPresence heatmap features: topn\nTop N most variable features: 50\nHeatmap and bar-chart sample order: condition\nShow all sample / genome labels: FALSE\nUse filtered data for downstream analyses?: yes\nOutput image format: .jpg"
+  }
+]
