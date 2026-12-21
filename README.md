@@ -27,6 +27,18 @@ MetaDAVis2 includes:
 
 Every figure has its own height, width, resolution and font-size settings and can be saved as JPG, TIFF, PDF, SVG, BMP, EPS or PS.
 
+## What's New in MetaDAVis2
+
+![MetaDAVis2 workflow: two input workflows, shared core analyses, new modules and export](www/manual/MetaDAVis2_workflow.jpg)
+
+The flowchart shows the four steps of MetaDAVis2: input, shared core analyses, new modules, and interpretation and export. Everything marked **NEW** is new compared with MetaDAVis:
+
+- **New inputs**: nine nf-core/taxprofiler profile formats for whole-metagenome data; for 16S data, the ASV table and Newick tree from nf-core/ampliseq and PICRUSt2 KO, EC or pathway tables.
+- **New modules in both workflows**: ML classifier, co-occurrence network, effect size and multivariable models, community ecology, marker and functional analysis\*, and taxon presence / pangenome.
+- **New for 16S data**: 16S phylogeny (Faith's PD, UniFrac PCoA and PERMANOVA).
+
+\* In the whole-metagenome workflow, marker and functional analysis covers marker discovery on profiler taxon counts; functional-table (KO, EC or pathway) analysis is available in the 16S workflow.
+
 ## Use MetaDAVis2 Online
 
 MetaDAVis2 is deployed at:
