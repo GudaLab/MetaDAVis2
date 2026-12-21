@@ -1,0 +1,57 @@
+      .md-page-header { display: flex; align-items: baseline; gap: 12px; margin: 0 0 12px 2px; flex-wrap: wrap; }
+      .md-page-header h2 { margin: 0; font-size: 22px; font-weight: 600; color: #2c3e50; }
+      .md-page-header h2 .fa, .md-page-header h2 .fas, .md-page-header h2 svg { margin-right: 8px; color: #3c8dbc; }
+      .md-page-group { color: #6e7781; font-size: 13px; }
+      .main-header .logo { font-weight: 700; letter-spacing: .3px; }
+      .sidebar-menu .treeview-menu > li > a { white-space: normal; line-height: 1.3; padding-top: 6px; padding-bottom: 6px; }
+      .sidebar-menu > li > a { white-space: normal; }
+      /* workflow pages that are not unlocked yet: greyed out with a lock, not clickable */
+      .sidebar-menu li .md-lock-icon { display: none; }
+      .sidebar-menu li.md-menu-locked { cursor: not-allowed; }
+      .sidebar-menu li.md-menu-locked > a { pointer-events: none; opacity: .45; }
+      .sidebar-menu li.md-menu-locked .md-lock-icon { display: inline-block; float: right; margin: 2px 4px 0 6px; font-size: 11px; }
+      .md-dots-switch { display: inline-block; vertical-align: middle; margin: 0 0 0 14px; }
+      .md-dots-switch .form-group { margin: 0; }
+      .md-dots-switch .material-switch { margin-top: 0; }
+      .md-bulk-track { margin-bottom: 12px; }
+      #export_inventory { white-space: pre-wrap; word-break: break-word; max-height: 420px; overflow: auto; }
+      .md-bulk-track .progress-bar { transition: width .3s ease; }
+      pre.md-bulk-status { white-space: pre-wrap; word-break: break-word; max-height: 160px; overflow: auto; }
+      .md-cancel-row { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 2px 0 14px 0; }
+      .md-cancel-row .help-block { margin: 0; flex: 1 1 260px; }
+      .md-cancel-row .bttn[disabled] { opacity: .45; cursor: not-allowed; }
+      /* Home page */
+      .md-subhead { margin: 14px 0 6px 0; padding-top: 10px; border-top: 1px dashed #d2d6de; color: #333; }
+        .md-hero { background: linear-gradient(120deg, #1f3b57 0%, #3c8dbc 100%); color: #fff; border-radius: 6px; padding: 28px 30px; margin-bottom: 18px; box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+      .md-hero h1 { margin: 0 0 6px; font-size: 34px; font-weight: 700; }
+      .md-hero .lead { font-size: 18px; margin-bottom: 10px; opacity: .95; }
+      .md-hero p { max-width: 980px; font-size: 15px; }
+      .md-hero-actions { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; }
+      .md-hero-actions .btn { border-radius: 4px; }
+      .md-hero-actions .btn-primary { background: #fff; color: #1f3b57; border-color: #fff; font-weight: 600; }
+      .md-hero-actions .btn-primary:hover { background: #eaf2f8; color: #1f3b57; }
+      .small-box .inner p { font-size: 14px; }
+      .small-box h3 { font-size: 34px; }
+      .md-hero-actions .btn-default { background: rgba(255,255,255,.12); color: #fff; border-color: rgba(255,255,255,.55); }
+      .md-hero-actions .btn-default:hover { background: rgba(255,255,255,.25); color: #fff; }
+      .md-flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; }
+      .md-flow .step { flex: 1 1 150px; background: #fff; border: 1px solid #d2d6de; border-left: 4px solid #3c8dbc; border-radius: 4px; padding: 10px 12px; }
+      .md-flow .step b { display: block; color: #2c3e50; margin-bottom: 3px; }
+      .md-flow .step span { color: #555; font-size: 13px; }
+      .md-flow .step.new { border-left-color: #00a65a; }
+      .md-flow .arrow { align-self: center; color: #9aa5b1; font-size: 18px; }
+      .md-feature-list { padding-left: 18px; margin: 0; }
+      .md-feature-list li { margin-bottom: 6px; }
+      .md-badge-new { display: inline-block; background: #00a65a; color: #fff; font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 3px; margin-left: 6px; vertical-align: 1px; }
+      #view_count { font-weight: 700; }
+
+/* Preserve the VST-DAVis2 Home buttons alongside the legacy analysis buttons. */
+.md-hero-actions .btn-primary { background: #fff !important; color: #1f3b57 !important; border-color: #fff !important; }
+.md-hero-actions .btn-default { background: rgba(255,255,255,.12) !important; color: #fff !important; border-color: rgba(255,255,255,.55) !important; }
+
+/* Match the VST dashboard's full-width figures and responsive controls. */
+.shiny-plot-output, .shiny-image-output { width: 100% !important; }
+.box-body .btn, .box-body .bttn { white-space: normal; }
+.md-settings-col .shiny-input-container { max-width: 100%; }
+.md-control-panel { margin: 0; padding: 0; border: 0; background: transparent; }
+.md-results-col > .md-box-group, .md-result-placeholder { width: 100%; }
