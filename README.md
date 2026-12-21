@@ -276,7 +276,7 @@ www/example_data
 
 MetaDAVis2 has been tested on:
 
-- Windows: 11 (R 4.6.1)
+- Windows: 11 (R 4.6.1), Ubuntu 24.04.5
 
 ## Citation
 
