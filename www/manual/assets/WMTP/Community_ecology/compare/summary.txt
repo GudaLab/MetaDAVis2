@@ -1,0 +1,1 @@
+Compares sample-to-sample structure, without matching taxa across taxonomies. Agreement is not accuracy. Mantel method: spearman ; PROTEST axes: 2 . The alignment figure shows the first two axes. Active QC filters apply only to the active profile; the reference is imported at the same rank without those filters.

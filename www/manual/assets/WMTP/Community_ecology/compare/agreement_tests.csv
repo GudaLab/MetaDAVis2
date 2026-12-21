@@ -1,0 +1,3 @@
+"","Test","Statistic","P_value","Shared_samples","Distance","Active_profile","Reference_profile"
+"1","Mantel spearman (all pairwise distances)",0.999958608759404,0.001,60,"bray","DIAMOND / nr (TAXPASTA) / diamond_nr.tsv","DIAMOND / nr (TAXPASTA)"
+"2","PROTEST ( 2 PCoA axes)",0.99999880623184,0.001,60,"bray","DIAMOND / nr (TAXPASTA) / diamond_nr.tsv","DIAMOND / nr (TAXPASTA)"

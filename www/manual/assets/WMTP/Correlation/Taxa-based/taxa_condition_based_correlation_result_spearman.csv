@@ -1,0 +1,1226 @@
+"","Var1","Var2","corr"
+"1","Phocaeicola plebeius","Bacillota bacterium",0.15
+"2","Phocaeicola plebeius","Caudoviricetes sp.",0.01
+"3","Bacillota bacterium","Caudoviricetes sp.",0.43
+"4","Phocaeicola plebeius","Alistipes putredinis",0
+"5","Bacillota bacterium","Alistipes putredinis",0.49
+"6","Caudoviricetes sp.","Alistipes putredinis",0.15
+"7","Phocaeicola plebeius","Bacteroides uniformis",-0.06
+"8","Bacillota bacterium","Bacteroides uniformis",-0.07
+"9","Caudoviricetes sp.","Bacteroides uniformis",0.05
+"10","Alistipes putredinis","Bacteroides uniformis",0.13
+"11","Phocaeicola plebeius","Bacteroides fragilis",-0.34
+"12","Bacillota bacterium","Bacteroides fragilis",-0.38
+"13","Caudoviricetes sp.","Bacteroides fragilis",-0.03
+"14","Alistipes putredinis","Bacteroides fragilis",-0.05
+"15","Bacteroides uniformis","Bacteroides fragilis",0.37
+"16","Phocaeicola plebeius","Alistipes sp.",-0.12
+"17","Bacillota bacterium","Alistipes sp.",0.58
+"18","Caudoviricetes sp.","Alistipes sp.",0.3
+"19","Alistipes putredinis","Alistipes sp.",0.88
+"20","Bacteroides uniformis","Alistipes sp.",0.14
+"21","Bacteroides fragilis","Alistipes sp.",0.03
+"22","Phocaeicola plebeius","Phocaeicola coprophilus",0.63
+"23","Bacillota bacterium","Phocaeicola coprophilus",-0.16
+"24","Caudoviricetes sp.","Phocaeicola coprophilus",0.05
+"25","Alistipes putredinis","Phocaeicola coprophilus",-0.12
+"26","Bacteroides uniformis","Phocaeicola coprophilus",0.13
+"27","Bacteroides fragilis","Phocaeicola coprophilus",-0.03
+"28","Alistipes sp.","Phocaeicola coprophilus",-0.07
+"29","Phocaeicola plebeius","Bacteroides caccae",-0.38
+"30","Bacillota bacterium","Bacteroides caccae",-0.16
+"31","Caudoviricetes sp.","Bacteroides caccae",-0.02
+"32","Alistipes putredinis","Bacteroides caccae",0.33
+"33","Bacteroides uniformis","Bacteroides caccae",0.4
+"34","Bacteroides fragilis","Bacteroides caccae",0.23
+"35","Alistipes sp.","Bacteroides caccae",0.25
+"36","Phocaeicola coprophilus","Bacteroides caccae",-0.25
+"37","Phocaeicola plebeius","Faecalibacterium prausnitzii",-0.04
+"38","Bacillota bacterium","Faecalibacterium prausnitzii",-0.47
+"39","Caudoviricetes sp.","Faecalibacterium prausnitzii",-0.13
+"40","Alistipes putredinis","Faecalibacterium prausnitzii",-0.5
+"41","Bacteroides uniformis","Faecalibacterium prausnitzii",-0.14
+"42","Bacteroides fragilis","Faecalibacterium prausnitzii",0.12
+"43","Alistipes sp.","Faecalibacterium prausnitzii",-0.45
+"44","Phocaeicola coprophilus","Faecalibacterium prausnitzii",0
+"45","Bacteroides caccae","Faecalibacterium prausnitzii",-0.17
+"46","Phocaeicola plebeius","Bacteroides stercoris",0.09
+"47","Bacillota bacterium","Bacteroides stercoris",-0.2
+"48","Caudoviricetes sp.","Bacteroides stercoris",0.25
+"49","Alistipes putredinis","Bacteroides stercoris",-0.25
+"50","Bacteroides uniformis","Bacteroides stercoris",0.17
+"51","Bacteroides fragilis","Bacteroides stercoris",0.17
+"52","Alistipes sp.","Bacteroides stercoris",-0.24
+"53","Phocaeicola coprophilus","Bacteroides stercoris",0.27
+"54","Bacteroides caccae","Bacteroides stercoris",-0.3
+"55","Faecalibacterium prausnitzii","Bacteroides stercoris",0.32
+"56","Phocaeicola plebeius","Bacteroides thetaiotaomicron",-0.14
+"57","Bacillota bacterium","Bacteroides thetaiotaomicron",-0.14
+"58","Caudoviricetes sp.","Bacteroides thetaiotaomicron",-0.09
+"59","Alistipes putredinis","Bacteroides thetaiotaomicron",0.26
+"60","Bacteroides uniformis","Bacteroides thetaiotaomicron",0.55
+"61","Bacteroides fragilis","Bacteroides thetaiotaomicron",0.45
+"62","Alistipes sp.","Bacteroides thetaiotaomicron",0.29
+"63","Phocaeicola coprophilus","Bacteroides thetaiotaomicron",0
+"64","Bacteroides caccae","Bacteroides thetaiotaomicron",0.5
+"65","Faecalibacterium prausnitzii","Bacteroides thetaiotaomicron",0.07
+"66","Bacteroides stercoris","Bacteroides thetaiotaomicron",-0.03
+"67","Phocaeicola plebeius","Roseburia inulinivorans",0.04
+"68","Bacillota bacterium","Roseburia inulinivorans",0.19
+"69","Caudoviricetes sp.","Roseburia inulinivorans",0.35
+"70","Alistipes putredinis","Roseburia inulinivorans",-0.04
+"71","Bacteroides uniformis","Roseburia inulinivorans",-0.13
+"72","Bacteroides fragilis","Roseburia inulinivorans",-0.04
+"73","Alistipes sp.","Roseburia inulinivorans",-0.02
+"74","Phocaeicola coprophilus","Roseburia inulinivorans",0.02
+"75","Bacteroides caccae","Roseburia inulinivorans",-0.31
+"76","Faecalibacterium prausnitzii","Roseburia inulinivorans",0.11
+"77","Bacteroides stercoris","Roseburia inulinivorans",0.34
+"78","Bacteroides thetaiotaomicron","Roseburia inulinivorans",-0.23
+"79","Phocaeicola plebeius","Clostridiales bacterium",-0.08
+"80","Bacillota bacterium","Clostridiales bacterium",0.85
+"81","Caudoviricetes sp.","Clostridiales bacterium",0.46
+"82","Alistipes putredinis","Clostridiales bacterium",0.56
+"83","Bacteroides uniformis","Clostridiales bacterium",-0.14
+"84","Bacteroides fragilis","Clostridiales bacterium",-0.32
+"85","Alistipes sp.","Clostridiales bacterium",0.68
+"86","Phocaeicola coprophilus","Clostridiales bacterium",-0.22
+"87","Bacteroides caccae","Clostridiales bacterium",0.01
+"88","Faecalibacterium prausnitzii","Clostridiales bacterium",-0.46
+"89","Bacteroides stercoris","Clostridiales bacterium",-0.15
+"90","Bacteroides thetaiotaomicron","Clostridiales bacterium",-0.05
+"91","Roseburia inulinivorans","Clostridiales bacterium",0.12
+"92","Phocaeicola plebeius","Eubacterium ventriosum",0.21
+"93","Bacillota bacterium","Eubacterium ventriosum",0.12
+"94","Caudoviricetes sp.","Eubacterium ventriosum",0.12
+"95","Alistipes putredinis","Eubacterium ventriosum",-0.09
+"96","Bacteroides uniformis","Eubacterium ventriosum",0.1
+"97","Bacteroides fragilis","Eubacterium ventriosum",-0.11
+"98","Alistipes sp.","Eubacterium ventriosum",-0.05
+"99","Phocaeicola coprophilus","Eubacterium ventriosum",0.12
+"100","Bacteroides caccae","Eubacterium ventriosum",0.02
+"101","Faecalibacterium prausnitzii","Eubacterium ventriosum",0.06
+"102","Bacteroides stercoris","Eubacterium ventriosum",-0.09
+"103","Bacteroides thetaiotaomicron","Eubacterium ventriosum",-0.01
+"104","Roseburia inulinivorans","Eubacterium ventriosum",-0.03
+"105","Clostridiales bacterium","Eubacterium ventriosum",-0.01
+"106","Phocaeicola plebeius","Bacteriophage sp.",0.26
+"107","Bacillota bacterium","Bacteriophage sp.",0.23
+"108","Caudoviricetes sp.","Bacteriophage sp.",0.54
+"109","Alistipes putredinis","Bacteriophage sp.",0.29
+"110","Bacteroides uniformis","Bacteriophage sp.",0.19
+"111","Bacteroides fragilis","Bacteriophage sp.",0.1
+"112","Alistipes sp.","Bacteriophage sp.",0.32
+"113","Phocaeicola coprophilus","Bacteriophage sp.",0.28
+"114","Bacteroides caccae","Bacteriophage sp.",0.01
+"115","Faecalibacterium prausnitzii","Bacteriophage sp.",-0.18
+"116","Bacteroides stercoris","Bacteriophage sp.",0.12
+"117","Bacteroides thetaiotaomicron","Bacteriophage sp.",0.12
+"118","Roseburia inulinivorans","Bacteriophage sp.",0.08
+"119","Clostridiales bacterium","Bacteriophage sp.",0.14
+"120","Eubacterium ventriosum","Bacteriophage sp.",0.01
+"121","Phocaeicola plebeius","Lachnospira eligens",0.2
+"122","Bacillota bacterium","Lachnospira eligens",0.24
+"123","Caudoviricetes sp.","Lachnospira eligens",0.24
+"124","Alistipes putredinis","Lachnospira eligens",0.19
+"125","Bacteroides uniformis","Lachnospira eligens",0.12
+"126","Bacteroides fragilis","Lachnospira eligens",0.13
+"127","Alistipes sp.","Lachnospira eligens",0.12
+"128","Phocaeicola coprophilus","Lachnospira eligens",0.08
+"129","Bacteroides caccae","Lachnospira eligens",-0.13
+"130","Faecalibacterium prausnitzii","Lachnospira eligens",0.02
+"131","Bacteroides stercoris","Lachnospira eligens",0.22
+"132","Bacteroides thetaiotaomicron","Lachnospira eligens",-0.08
+"133","Roseburia inulinivorans","Lachnospira eligens",0.38
+"134","Clostridiales bacterium","Lachnospira eligens",0.17
+"135","Eubacterium ventriosum","Lachnospira eligens",0.25
+"136","Bacteriophage sp.","Lachnospira eligens",0.36
+"137","Phocaeicola plebeius","Lachnospiraceae bacterium",0.08
+"138","Bacillota bacterium","Lachnospiraceae bacterium",0.41
+"139","Caudoviricetes sp.","Lachnospiraceae bacterium",0.37
+"140","Alistipes putredinis","Lachnospiraceae bacterium",0.22
+"141","Bacteroides uniformis","Lachnospiraceae bacterium",-0.03
+"142","Bacteroides fragilis","Lachnospiraceae bacterium",-0.19
+"143","Alistipes sp.","Lachnospiraceae bacterium",0.33
+"144","Phocaeicola coprophilus","Lachnospiraceae bacterium",0.08
+"145","Bacteroides caccae","Lachnospiraceae bacterium",0.17
+"146","Faecalibacterium prausnitzii","Lachnospiraceae bacterium",-0.37
+"147","Bacteroides stercoris","Lachnospiraceae bacterium",-0.24
+"148","Bacteroides thetaiotaomicron","Lachnospiraceae bacterium",-0.09
+"149","Roseburia inulinivorans","Lachnospiraceae bacterium",0.17
+"150","Clostridiales bacterium","Lachnospiraceae bacterium",0.47
+"151","Eubacterium ventriosum","Lachnospiraceae bacterium",0.05
+"152","Bacteriophage sp.","Lachnospiraceae bacterium",0.27
+"153","Lachnospira eligens","Lachnospiraceae bacterium",0.34
+"154","Phocaeicola plebeius","Phocaeicola coprocola",0.62
+"155","Bacillota bacterium","Phocaeicola coprocola",0.21
+"156","Caudoviricetes sp.","Phocaeicola coprocola",0
+"157","Alistipes putredinis","Phocaeicola coprocola",0.37
+"158","Bacteroides uniformis","Phocaeicola coprocola",0.07
+"159","Bacteroides fragilis","Phocaeicola coprocola",0.05
+"160","Alistipes sp.","Phocaeicola coprocola",0.17
+"161","Phocaeicola coprophilus","Phocaeicola coprocola",0.17
+"162","Bacteroides caccae","Phocaeicola coprocola",-0.14
+"163","Faecalibacterium prausnitzii","Phocaeicola coprocola",-0.13
+"164","Bacteroides stercoris","Phocaeicola coprocola",-0.02
+"165","Bacteroides thetaiotaomicron","Phocaeicola coprocola",0.13
+"166","Roseburia inulinivorans","Phocaeicola coprocola",0.11
+"167","Clostridiales bacterium","Phocaeicola coprocola",0.07
+"168","Eubacterium ventriosum","Phocaeicola coprocola",0.03
+"169","Bacteriophage sp.","Phocaeicola coprocola",0.35
+"170","Lachnospira eligens","Phocaeicola coprocola",0.38
+"171","Lachnospiraceae bacterium","Phocaeicola coprocola",0.11
+"172","Phocaeicola plebeius","Bacteroides finegoldii",-0.08
+"173","Bacillota bacterium","Bacteroides finegoldii",-0.04
+"174","Caudoviricetes sp.","Bacteroides finegoldii",-0.05
+"175","Alistipes putredinis","Bacteroides finegoldii",0.22
+"176","Bacteroides uniformis","Bacteroides finegoldii",0.67
+"177","Bacteroides fragilis","Bacteroides finegoldii",0.42
+"178","Alistipes sp.","Bacteroides finegoldii",0.3
+"179","Phocaeicola coprophilus","Bacteroides finegoldii",0.23
+"180","Bacteroides caccae","Bacteroides finegoldii",0.26
+"181","Faecalibacterium prausnitzii","Bacteroides finegoldii",-0.04
+"182","Bacteroides stercoris","Bacteroides finegoldii",0.25
+"183","Bacteroides thetaiotaomicron","Bacteroides finegoldii",0.49
+"184","Roseburia inulinivorans","Bacteroides finegoldii",0.01
+"185","Clostridiales bacterium","Bacteroides finegoldii",-0.14
+"186","Eubacterium ventriosum","Bacteroides finegoldii",0.09
+"187","Bacteriophage sp.","Bacteroides finegoldii",0.3
+"188","Lachnospira eligens","Bacteroides finegoldii",0.18
+"189","Lachnospiraceae bacterium","Bacteroides finegoldii",0
+"190","Phocaeicola coprocola","Bacteroides finegoldii",0.11
+"191","Phocaeicola plebeius","Bacteroides eggerthii",0.06
+"192","Bacillota bacterium","Bacteroides eggerthii",0.03
+"193","Caudoviricetes sp.","Bacteroides eggerthii",0.3
+"194","Alistipes putredinis","Bacteroides eggerthii",-0.21
+"195","Bacteroides uniformis","Bacteroides eggerthii",0.5
+"196","Bacteroides fragilis","Bacteroides eggerthii",0.28
+"197","Alistipes sp.","Bacteroides eggerthii",-0.03
+"198","Phocaeicola coprophilus","Bacteroides eggerthii",0.22
+"199","Bacteroides caccae","Bacteroides eggerthii",-0.25
+"200","Faecalibacterium prausnitzii","Bacteroides eggerthii",0.25
+"201","Bacteroides stercoris","Bacteroides eggerthii",0.69
+"202","Bacteroides thetaiotaomicron","Bacteroides eggerthii",0.14
+"203","Roseburia inulinivorans","Bacteroides eggerthii",0.15
+"204","Clostridiales bacterium","Bacteroides eggerthii",-0.01
+"205","Eubacterium ventriosum","Bacteroides eggerthii",0.18
+"206","Bacteriophage sp.","Bacteroides eggerthii",0.25
+"207","Lachnospira eligens","Bacteroides eggerthii",0.38
+"208","Lachnospiraceae bacterium","Bacteroides eggerthii",-0.15
+"209","Phocaeicola coprocola","Bacteroides eggerthii",-0.05
+"210","Bacteroides finegoldii","Bacteroides eggerthii",0.44
+"211","Phocaeicola plebeius","Bacteroides ovatus",-0.24
+"212","Bacillota bacterium","Bacteroides ovatus",-0.3
+"213","Caudoviricetes sp.","Bacteroides ovatus",-0.2
+"214","Alistipes putredinis","Bacteroides ovatus",0.28
+"215","Bacteroides uniformis","Bacteroides ovatus",0.44
+"216","Bacteroides fragilis","Bacteroides ovatus",0.25
+"217","Alistipes sp.","Bacteroides ovatus",0.2
+"218","Phocaeicola coprophilus","Bacteroides ovatus",-0.22
+"219","Bacteroides caccae","Bacteroides ovatus",0.68
+"220","Faecalibacterium prausnitzii","Bacteroides ovatus",0.07
+"221","Bacteroides stercoris","Bacteroides ovatus",-0.07
+"222","Bacteroides thetaiotaomicron","Bacteroides ovatus",0.58
+"223","Roseburia inulinivorans","Bacteroides ovatus",-0.23
+"224","Clostridiales bacterium","Bacteroides ovatus",-0.23
+"225","Eubacterium ventriosum","Bacteroides ovatus",0.07
+"226","Bacteriophage sp.","Bacteroides ovatus",0.03
+"227","Lachnospira eligens","Bacteroides ovatus",0
+"228","Lachnospiraceae bacterium","Bacteroides ovatus",0.06
+"229","Phocaeicola coprocola","Bacteroides ovatus",0.05
+"230","Bacteroides finegoldii","Bacteroides ovatus",0.56
+"231","Bacteroides eggerthii","Bacteroides ovatus",-0.06
+"232","Phocaeicola plebeius","Prevotella sp. CAG:1058",-0.02
+"233","Bacillota bacterium","Prevotella sp. CAG:1058",0.39
+"234","Caudoviricetes sp.","Prevotella sp. CAG:1058",0.24
+"235","Alistipes putredinis","Prevotella sp. CAG:1058",0.25
+"236","Bacteroides uniformis","Prevotella sp. CAG:1058",0.03
+"237","Bacteroides fragilis","Prevotella sp. CAG:1058",-0.51
+"238","Alistipes sp.","Prevotella sp. CAG:1058",0.33
+"239","Phocaeicola coprophilus","Prevotella sp. CAG:1058",0.05
+"240","Bacteroides caccae","Prevotella sp. CAG:1058",0.15
+"241","Faecalibacterium prausnitzii","Prevotella sp. CAG:1058",-0.08
+"242","Bacteroides stercoris","Prevotella sp. CAG:1058",-0.16
+"243","Bacteroides thetaiotaomicron","Prevotella sp. CAG:1058",-0.16
+"244","Roseburia inulinivorans","Prevotella sp. CAG:1058",0.01
+"245","Clostridiales bacterium","Prevotella sp. CAG:1058",0.31
+"246","Eubacterium ventriosum","Prevotella sp. CAG:1058",0.05
+"247","Bacteriophage sp.","Prevotella sp. CAG:1058",0.19
+"248","Lachnospira eligens","Prevotella sp. CAG:1058",-0.05
+"249","Lachnospiraceae bacterium","Prevotella sp. CAG:1058",0.16
+"250","Phocaeicola coprocola","Prevotella sp. CAG:1058",-0.17
+"251","Bacteroides finegoldii","Prevotella sp. CAG:1058",0.05
+"252","Bacteroides eggerthii","Prevotella sp. CAG:1058",0.03
+"253","Bacteroides ovatus","Prevotella sp. CAG:1058",-0.05
+"254","Phocaeicola plebeius","Segatella copri",0.02
+"255","Bacillota bacterium","Segatella copri",0.11
+"256","Caudoviricetes sp.","Segatella copri",0.2
+"257","Alistipes putredinis","Segatella copri",-0.08
+"258","Bacteroides uniformis","Segatella copri",-0.18
+"259","Bacteroides fragilis","Segatella copri",-0.3
+"260","Alistipes sp.","Segatella copri",-0.02
+"261","Phocaeicola coprophilus","Segatella copri",0.16
+"262","Bacteroides caccae","Segatella copri",-0.04
+"263","Faecalibacterium prausnitzii","Segatella copri",-0.29
+"264","Bacteroides stercoris","Segatella copri",-0.38
+"265","Bacteroides thetaiotaomicron","Segatella copri",-0.43
+"266","Roseburia inulinivorans","Segatella copri",-0.01
+"267","Clostridiales bacterium","Segatella copri",0.05
+"268","Eubacterium ventriosum","Segatella copri",0.08
+"269","Bacteriophage sp.","Segatella copri",0.15
+"270","Lachnospira eligens","Segatella copri",-0.21
+"271","Lachnospiraceae bacterium","Segatella copri",0.15
+"272","Phocaeicola coprocola","Segatella copri",-0.25
+"273","Bacteroides finegoldii","Segatella copri",-0.4
+"274","Bacteroides eggerthii","Segatella copri",-0.28
+"275","Bacteroides ovatus","Segatella copri",-0.48
+"276","Prevotella sp. CAG:1058","Segatella copri",0.43
+"277","Phocaeicola plebeius","Phocaeicola vulgatus",-0.02
+"278","Bacillota bacterium","Phocaeicola vulgatus",-0.22
+"279","Caudoviricetes sp.","Phocaeicola vulgatus",-0.18
+"280","Alistipes putredinis","Phocaeicola vulgatus",0.12
+"281","Bacteroides uniformis","Phocaeicola vulgatus",0.26
+"282","Bacteroides fragilis","Phocaeicola vulgatus",0.07
+"283","Alistipes sp.","Phocaeicola vulgatus",0.02
+"284","Phocaeicola coprophilus","Phocaeicola vulgatus",0.05
+"285","Bacteroides caccae","Phocaeicola vulgatus",0.59
+"286","Faecalibacterium prausnitzii","Phocaeicola vulgatus",-0.03
+"287","Bacteroides stercoris","Phocaeicola vulgatus",-0.16
+"288","Bacteroides thetaiotaomicron","Phocaeicola vulgatus",0.39
+"289","Roseburia inulinivorans","Phocaeicola vulgatus",-0.11
+"290","Clostridiales bacterium","Phocaeicola vulgatus",-0.13
+"291","Eubacterium ventriosum","Phocaeicola vulgatus",0.05
+"292","Bacteriophage sp.","Phocaeicola vulgatus",0.13
+"293","Lachnospira eligens","Phocaeicola vulgatus",0.2
+"294","Lachnospiraceae bacterium","Phocaeicola vulgatus",0.25
+"295","Phocaeicola coprocola","Phocaeicola vulgatus",0.12
+"296","Bacteroides finegoldii","Phocaeicola vulgatus",0.34
+"297","Bacteroides eggerthii","Phocaeicola vulgatus",-0.23
+"298","Bacteroides ovatus","Phocaeicola vulgatus",0.67
+"299","Prevotella sp. CAG:1058","Phocaeicola vulgatus",-0.06
+"300","Segatella copri","Phocaeicola vulgatus",-0.19
+"301","Phocaeicola plebeius","Oscillospiraceae bacterium",0.03
+"302","Bacillota bacterium","Oscillospiraceae bacterium",0.87
+"303","Caudoviricetes sp.","Oscillospiraceae bacterium",0.52
+"304","Alistipes putredinis","Oscillospiraceae bacterium",0.44
+"305","Bacteroides uniformis","Oscillospiraceae bacterium",-0.2
+"306","Bacteroides fragilis","Oscillospiraceae bacterium",-0.36
+"307","Alistipes sp.","Oscillospiraceae bacterium",0.57
+"308","Phocaeicola coprophilus","Oscillospiraceae bacterium",-0.18
+"309","Bacteroides caccae","Oscillospiraceae bacterium",-0.06
+"310","Faecalibacterium prausnitzii","Oscillospiraceae bacterium",-0.39
+"311","Bacteroides stercoris","Oscillospiraceae bacterium",-0.21
+"312","Bacteroides thetaiotaomicron","Oscillospiraceae bacterium",-0.17
+"313","Roseburia inulinivorans","Oscillospiraceae bacterium",0.17
+"314","Clostridiales bacterium","Oscillospiraceae bacterium",0.87
+"315","Eubacterium ventriosum","Oscillospiraceae bacterium",0.08
+"316","Bacteriophage sp.","Oscillospiraceae bacterium",0.18
+"317","Lachnospira eligens","Oscillospiraceae bacterium",0.16
+"318","Lachnospiraceae bacterium","Oscillospiraceae bacterium",0.5
+"319","Phocaeicola coprocola","Oscillospiraceae bacterium",0.11
+"320","Bacteroides finegoldii","Oscillospiraceae bacterium",-0.17
+"321","Bacteroides eggerthii","Oscillospiraceae bacterium",-0.08
+"322","Bacteroides ovatus","Oscillospiraceae bacterium",-0.33
+"323","Prevotella sp. CAG:1058","Oscillospiraceae bacterium",0.32
+"324","Segatella copri","Oscillospiraceae bacterium",0.18
+"325","Phocaeicola vulgatus","Oscillospiraceae bacterium",-0.25
+"326","Phocaeicola plebeius","Roseburia hominis",0.33
+"327","Bacillota bacterium","Roseburia hominis",0.47
+"328","Caudoviricetes sp.","Roseburia hominis",0.33
+"329","Alistipes putredinis","Roseburia hominis",0.38
+"330","Bacteroides uniformis","Roseburia hominis",-0.3
+"331","Bacteroides fragilis","Roseburia hominis",-0.45
+"332","Alistipes sp.","Roseburia hominis",0.39
+"333","Phocaeicola coprophilus","Roseburia hominis",0.17
+"334","Bacteroides caccae","Roseburia hominis",-0.07
+"335","Faecalibacterium prausnitzii","Roseburia hominis",-0.35
+"336","Bacteroides stercoris","Roseburia hominis",-0.3
+"337","Bacteroides thetaiotaomicron","Roseburia hominis",-0.16
+"338","Roseburia inulinivorans","Roseburia hominis",0.29
+"339","Clostridiales bacterium","Roseburia hominis",0.49
+"340","Eubacterium ventriosum","Roseburia hominis",-0.01
+"341","Bacteriophage sp.","Roseburia hominis",0.32
+"342","Lachnospira eligens","Roseburia hominis",0.32
+"343","Lachnospiraceae bacterium","Roseburia hominis",0.6
+"344","Phocaeicola coprocola","Roseburia hominis",0.23
+"345","Bacteroides finegoldii","Roseburia hominis",-0.24
+"346","Bacteroides eggerthii","Roseburia hominis",-0.27
+"347","Bacteroides ovatus","Roseburia hominis",-0.07
+"348","Prevotella sp. CAG:1058","Roseburia hominis",0.31
+"349","Segatella copri","Roseburia hominis",0.21
+"350","Phocaeicola vulgatus","Roseburia hominis",0.18
+"351","Oscillospiraceae bacterium","Roseburia hominis",0.44
+"352","Phocaeicola plebeius","Bacteroides xylanisolvens",-0.28
+"353","Bacillota bacterium","Bacteroides xylanisolvens",-0.19
+"354","Caudoviricetes sp.","Bacteroides xylanisolvens",-0.42
+"355","Alistipes putredinis","Bacteroides xylanisolvens",0.39
+"356","Bacteroides uniformis","Bacteroides xylanisolvens",0.23
+"357","Bacteroides fragilis","Bacteroides xylanisolvens",0.28
+"358","Alistipes sp.","Bacteroides xylanisolvens",0.29
+"359","Phocaeicola coprophilus","Bacteroides xylanisolvens",-0.29
+"360","Bacteroides caccae","Bacteroides xylanisolvens",0.57
+"361","Faecalibacterium prausnitzii","Bacteroides xylanisolvens",-0.08
+"362","Bacteroides stercoris","Bacteroides xylanisolvens",-0.2
+"363","Bacteroides thetaiotaomicron","Bacteroides xylanisolvens",0.57
+"364","Roseburia inulinivorans","Bacteroides xylanisolvens",-0.22
+"365","Clostridiales bacterium","Bacteroides xylanisolvens",-0.07
+"366","Eubacterium ventriosum","Bacteroides xylanisolvens",-0.06
+"367","Bacteriophage sp.","Bacteroides xylanisolvens",-0.02
+"368","Lachnospira eligens","Bacteroides xylanisolvens",0.03
+"369","Lachnospiraceae bacterium","Bacteroides xylanisolvens",-0.02
+"370","Phocaeicola coprocola","Bacteroides xylanisolvens",0.15
+"371","Bacteroides finegoldii","Bacteroides xylanisolvens",0.41
+"372","Bacteroides eggerthii","Bacteroides xylanisolvens",-0.19
+"373","Bacteroides ovatus","Bacteroides xylanisolvens",0.77
+"374","Prevotella sp. CAG:1058","Bacteroides xylanisolvens",-0.09
+"375","Segatella copri","Bacteroides xylanisolvens",-0.33
+"376","Phocaeicola vulgatus","Bacteroides xylanisolvens",0.56
+"377","Oscillospiraceae bacterium","Bacteroides xylanisolvens",-0.16
+"378","Roseburia hominis","Bacteroides xylanisolvens",0.02
+"379","Phocaeicola plebeius","Bacteroides intestinalis",-0.16
+"380","Bacillota bacterium","Bacteroides intestinalis",-0.19
+"381","Caudoviricetes sp.","Bacteroides intestinalis",0.05
+"382","Alistipes putredinis","Bacteroides intestinalis",0.28
+"383","Bacteroides uniformis","Bacteroides intestinalis",0.58
+"384","Bacteroides fragilis","Bacteroides intestinalis",0.37
+"385","Alistipes sp.","Bacteroides intestinalis",0.25
+"386","Phocaeicola coprophilus","Bacteroides intestinalis",0.12
+"387","Bacteroides caccae","Bacteroides intestinalis",0.45
+"388","Faecalibacterium prausnitzii","Bacteroides intestinalis",-0.02
+"389","Bacteroides stercoris","Bacteroides intestinalis",0.09
+"390","Bacteroides thetaiotaomicron","Bacteroides intestinalis",0.63
+"391","Roseburia inulinivorans","Bacteroides intestinalis",-0.03
+"392","Clostridiales bacterium","Bacteroides intestinalis",-0.19
+"393","Eubacterium ventriosum","Bacteroides intestinalis",0.03
+"394","Bacteriophage sp.","Bacteroides intestinalis",0.12
+"395","Lachnospira eligens","Bacteroides intestinalis",0.1
+"396","Lachnospiraceae bacterium","Bacteroides intestinalis",0.2
+"397","Phocaeicola coprocola","Bacteroides intestinalis",-0.01
+"398","Bacteroides finegoldii","Bacteroides intestinalis",0.6
+"399","Bacteroides eggerthii","Bacteroides intestinalis",0.12
+"400","Bacteroides ovatus","Bacteroides intestinalis",0.65
+"401","Prevotella sp. CAG:1058","Bacteroides intestinalis",-0.06
+"402","Segatella copri","Bacteroides intestinalis",-0.39
+"403","Phocaeicola vulgatus","Bacteroides intestinalis",0.28
+"404","Oscillospiraceae bacterium","Bacteroides intestinalis",-0.22
+"405","Roseburia hominis","Bacteroides intestinalis",-0.04
+"406","Bacteroides xylanisolvens","Bacteroides intestinalis",0.39
+"407","Phocaeicola plebeius","Escherichia coli",-0.24
+"408","Bacillota bacterium","Escherichia coli",0
+"409","Caudoviricetes sp.","Escherichia coli",0.01
+"410","Alistipes putredinis","Escherichia coli",-0.06
+"411","Bacteroides uniformis","Escherichia coli",-0.49
+"412","Bacteroides fragilis","Escherichia coli",-0.05
+"413","Alistipes sp.","Escherichia coli",-0.14
+"414","Phocaeicola coprophilus","Escherichia coli",-0.36
+"415","Bacteroides caccae","Escherichia coli",-0.04
+"416","Faecalibacterium prausnitzii","Escherichia coli",0.21
+"417","Bacteroides stercoris","Escherichia coli",0.06
+"418","Bacteroides thetaiotaomicron","Escherichia coli",-0.03
+"419","Roseburia inulinivorans","Escherichia coli",0.12
+"420","Clostridiales bacterium","Escherichia coli",0.07
+"421","Eubacterium ventriosum","Escherichia coli",-0.02
+"422","Bacteriophage sp.","Escherichia coli",-0.12
+"423","Lachnospira eligens","Escherichia coli",-0.08
+"424","Lachnospiraceae bacterium","Escherichia coli",-0.32
+"425","Phocaeicola coprocola","Escherichia coli",-0.06
+"426","Bacteroides finegoldii","Escherichia coli",-0.25
+"427","Bacteroides eggerthii","Escherichia coli",-0.17
+"428","Bacteroides ovatus","Escherichia coli",-0.03
+"429","Prevotella sp. CAG:1058","Escherichia coli",0.04
+"430","Segatella copri","Escherichia coli",-0.26
+"431","Phocaeicola vulgatus","Escherichia coli",-0.11
+"432","Oscillospiraceae bacterium","Escherichia coli",-0.04
+"433","Roseburia hominis","Escherichia coli",-0.03
+"434","Bacteroides xylanisolvens","Escherichia coli",0.02
+"435","Bacteroides intestinalis","Escherichia coli",-0.21
+"436","Phocaeicola plebeius","Ruminococcus sp.",0.08
+"437","Bacillota bacterium","Ruminococcus sp.",0.45
+"438","Caudoviricetes sp.","Ruminococcus sp.",0.48
+"439","Alistipes putredinis","Ruminococcus sp.",0.3
+"440","Bacteroides uniformis","Ruminococcus sp.",0.23
+"441","Bacteroides fragilis","Ruminococcus sp.",-0.02
+"442","Alistipes sp.","Ruminococcus sp.",0.29
+"443","Phocaeicola coprophilus","Ruminococcus sp.",0.08
+"444","Bacteroides caccae","Ruminococcus sp.",0.25
+"445","Faecalibacterium prausnitzii","Ruminococcus sp.",-0.38
+"446","Bacteroides stercoris","Ruminococcus sp.",0.13
+"447","Bacteroides thetaiotaomicron","Ruminococcus sp.",0.01
+"448","Roseburia inulinivorans","Ruminococcus sp.",0.3
+"449","Clostridiales bacterium","Ruminococcus sp.",0.3
+"450","Eubacterium ventriosum","Ruminococcus sp.",0.36
+"451","Bacteriophage sp.","Ruminococcus sp.",0.43
+"452","Lachnospira eligens","Ruminococcus sp.",0.37
+"453","Lachnospiraceae bacterium","Ruminococcus sp.",0.39
+"454","Phocaeicola coprocola","Ruminococcus sp.",0.11
+"455","Bacteroides finegoldii","Ruminococcus sp.",0.3
+"456","Bacteroides eggerthii","Ruminococcus sp.",0.16
+"457","Bacteroides ovatus","Ruminococcus sp.",0.11
+"458","Prevotella sp. CAG:1058","Ruminococcus sp.",0.25
+"459","Segatella copri","Ruminococcus sp.",0.24
+"460","Phocaeicola vulgatus","Ruminococcus sp.",0.25
+"461","Oscillospiraceae bacterium","Ruminococcus sp.",0.41
+"462","Roseburia hominis","Ruminococcus sp.",0.21
+"463","Bacteroides xylanisolvens","Ruminococcus sp.",0.1
+"464","Bacteroides intestinalis","Ruminococcus sp.",0.16
+"465","Escherichia coli","Ruminococcus sp.",-0.18
+"466","Phocaeicola plebeius","Faecalibacterium duncaniae",0.37
+"467","Bacillota bacterium","Faecalibacterium duncaniae",-0.12
+"468","Caudoviricetes sp.","Faecalibacterium duncaniae",0.17
+"469","Alistipes putredinis","Faecalibacterium duncaniae",-0.29
+"470","Bacteroides uniformis","Faecalibacterium duncaniae",-0.19
+"471","Bacteroides fragilis","Faecalibacterium duncaniae",-0.33
+"472","Alistipes sp.","Faecalibacterium duncaniae",-0.32
+"473","Phocaeicola coprophilus","Faecalibacterium duncaniae",0.35
+"474","Bacteroides caccae","Faecalibacterium duncaniae",-0.4
+"475","Faecalibacterium prausnitzii","Faecalibacterium duncaniae",0.6
+"476","Bacteroides stercoris","Faecalibacterium duncaniae",0.35
+"477","Bacteroides thetaiotaomicron","Faecalibacterium duncaniae",-0.13
+"478","Roseburia inulinivorans","Faecalibacterium duncaniae",0.43
+"479","Clostridiales bacterium","Faecalibacterium duncaniae",-0.22
+"480","Eubacterium ventriosum","Faecalibacterium duncaniae",0.03
+"481","Bacteriophage sp.","Faecalibacterium duncaniae",0.2
+"482","Lachnospira eligens","Faecalibacterium duncaniae",0.26
+"483","Lachnospiraceae bacterium","Faecalibacterium duncaniae",0.05
+"484","Phocaeicola coprocola","Faecalibacterium duncaniae",0.08
+"485","Bacteroides finegoldii","Faecalibacterium duncaniae",-0.03
+"486","Bacteroides eggerthii","Faecalibacterium duncaniae",0.21
+"487","Bacteroides ovatus","Faecalibacterium duncaniae",-0.1
+"488","Prevotella sp. CAG:1058","Faecalibacterium duncaniae",0.19
+"489","Segatella copri","Faecalibacterium duncaniae",-0.07
+"490","Phocaeicola vulgatus","Faecalibacterium duncaniae",-0.02
+"491","Oscillospiraceae bacterium","Faecalibacterium duncaniae",-0.14
+"492","Roseburia hominis","Faecalibacterium duncaniae",0.26
+"493","Bacteroides xylanisolvens","Faecalibacterium duncaniae",-0.26
+"494","Bacteroides intestinalis","Faecalibacterium duncaniae",0.08
+"495","Escherichia coli","Faecalibacterium duncaniae",0.14
+"496","Ruminococcus sp.","Faecalibacterium duncaniae",-0.08
+"497","Phocaeicola plebeius","Prevotella sp.",0
+"498","Bacillota bacterium","Prevotella sp.",0.06
+"499","Caudoviricetes sp.","Prevotella sp.",0.12
+"500","Alistipes putredinis","Prevotella sp.",-0.09
+"501","Bacteroides uniformis","Prevotella sp.",-0.31
+"502","Bacteroides fragilis","Prevotella sp.",-0.3
+"503","Alistipes sp.","Prevotella sp.",-0.01
+"504","Phocaeicola coprophilus","Prevotella sp.",0.2
+"505","Bacteroides caccae","Prevotella sp.",-0.06
+"506","Faecalibacterium prausnitzii","Prevotella sp.",-0.24
+"507","Bacteroides stercoris","Prevotella sp.",-0.24
+"508","Bacteroides thetaiotaomicron","Prevotella sp.",-0.4
+"509","Roseburia inulinivorans","Prevotella sp.",0.05
+"510","Clostridiales bacterium","Prevotella sp.",0.14
+"511","Eubacterium ventriosum","Prevotella sp.",-0.15
+"512","Bacteriophage sp.","Prevotella sp.",0.06
+"513","Lachnospira eligens","Prevotella sp.",-0.17
+"514","Lachnospiraceae bacterium","Prevotella sp.",0.21
+"515","Phocaeicola coprocola","Prevotella sp.",-0.35
+"516","Bacteroides finegoldii","Prevotella sp.",-0.46
+"517","Bacteroides eggerthii","Prevotella sp.",-0.26
+"518","Bacteroides ovatus","Prevotella sp.",-0.52
+"519","Prevotella sp. CAG:1058","Prevotella sp.",0.32
+"520","Segatella copri","Prevotella sp.",0.85
+"521","Phocaeicola vulgatus","Prevotella sp.",-0.1
+"522","Oscillospiraceae bacterium","Prevotella sp.",0.17
+"523","Roseburia hominis","Prevotella sp.",0.28
+"524","Bacteroides xylanisolvens","Prevotella sp.",-0.29
+"525","Bacteroides intestinalis","Prevotella sp.",-0.44
+"526","Escherichia coli","Prevotella sp.",-0.21
+"527","Ruminococcus sp.","Prevotella sp.",0.11
+"528","Faecalibacterium duncaniae","Prevotella sp.",0.01
+"529","Phocaeicola plebeius","Dialister invisus",0.17
+"530","Bacillota bacterium","Dialister invisus",0.4
+"531","Caudoviricetes sp.","Dialister invisus",0.39
+"532","Alistipes putredinis","Dialister invisus",0.12
+"533","Bacteroides uniformis","Dialister invisus",-0.36
+"534","Bacteroides fragilis","Dialister invisus",-0.27
+"535","Alistipes sp.","Dialister invisus",0.21
+"536","Phocaeicola coprophilus","Dialister invisus",0.15
+"537","Bacteroides caccae","Dialister invisus",-0.35
+"538","Faecalibacterium prausnitzii","Dialister invisus",0.04
+"539","Bacteroides stercoris","Dialister invisus",-0.09
+"540","Bacteroides thetaiotaomicron","Dialister invisus",-0.19
+"541","Roseburia inulinivorans","Dialister invisus",0.18
+"542","Clostridiales bacterium","Dialister invisus",0.4
+"543","Eubacterium ventriosum","Dialister invisus",0.14
+"544","Bacteriophage sp.","Dialister invisus",0.09
+"545","Lachnospira eligens","Dialister invisus",0.04
+"546","Lachnospiraceae bacterium","Dialister invisus",0.02
+"547","Phocaeicola coprocola","Dialister invisus",0.03
+"548","Bacteroides finegoldii","Dialister invisus",-0.19
+"549","Bacteroides eggerthii","Dialister invisus",0.04
+"550","Bacteroides ovatus","Dialister invisus",-0.49
+"551","Prevotella sp. CAG:1058","Dialister invisus",0.19
+"552","Segatella copri","Dialister invisus",0.07
+"553","Phocaeicola vulgatus","Dialister invisus",-0.53
+"554","Oscillospiraceae bacterium","Dialister invisus",0.52
+"555","Roseburia hominis","Dialister invisus",0.23
+"556","Bacteroides xylanisolvens","Dialister invisus",-0.46
+"557","Bacteroides intestinalis","Dialister invisus",-0.21
+"558","Escherichia coli","Dialister invisus",0.3
+"559","Ruminococcus sp.","Dialister invisus",-0.09
+"560","Faecalibacterium duncaniae","Dialister invisus",0.25
+"561","Prevotella sp.","Dialister invisus",0.07
+"562","Phocaeicola plebeius","Clostridia bacterium",0.04
+"563","Bacillota bacterium","Clostridia bacterium",0.79
+"564","Caudoviricetes sp.","Clostridia bacterium",0.67
+"565","Alistipes putredinis","Clostridia bacterium",0.23
+"566","Bacteroides uniformis","Clostridia bacterium",-0.14
+"567","Bacteroides fragilis","Clostridia bacterium",-0.24
+"568","Alistipes sp.","Clostridia bacterium",0.36
+"569","Phocaeicola coprophilus","Clostridia bacterium",-0.14
+"570","Bacteroides caccae","Clostridia bacterium",-0.04
+"571","Faecalibacterium prausnitzii","Clostridia bacterium",-0.36
+"572","Bacteroides stercoris","Clostridia bacterium",-0.15
+"573","Bacteroides thetaiotaomicron","Clostridia bacterium",-0.21
+"574","Roseburia inulinivorans","Clostridia bacterium",0.14
+"575","Clostridiales bacterium","Clostridia bacterium",0.76
+"576","Eubacterium ventriosum","Clostridia bacterium",0.13
+"577","Bacteriophage sp.","Clostridia bacterium",0.29
+"578","Lachnospira eligens","Clostridia bacterium",0.23
+"579","Lachnospiraceae bacterium","Clostridia bacterium",0.54
+"580","Phocaeicola coprocola","Clostridia bacterium",0.06
+"581","Bacteroides finegoldii","Clostridia bacterium",-0.16
+"582","Bacteroides eggerthii","Clostridia bacterium",0.05
+"583","Bacteroides ovatus","Clostridia bacterium",-0.29
+"584","Prevotella sp. CAG:1058","Clostridia bacterium",0.25
+"585","Segatella copri","Clostridia bacterium",0.14
+"586","Phocaeicola vulgatus","Clostridia bacterium",-0.15
+"587","Oscillospiraceae bacterium","Clostridia bacterium",0.79
+"588","Roseburia hominis","Clostridia bacterium",0.41
+"589","Bacteroides xylanisolvens","Clostridia bacterium",-0.34
+"590","Bacteroides intestinalis","Clostridia bacterium",-0.2
+"591","Escherichia coli","Clostridia bacterium",0.13
+"592","Ruminococcus sp.","Clostridia bacterium",0.44
+"593","Faecalibacterium duncaniae","Clostridia bacterium",-0.07
+"594","Prevotella sp.","Clostridia bacterium",0.11
+"595","Dialister invisus","Clostridia bacterium",0.49
+"596","Phocaeicola plebeius","Leyella stercorea",0.03
+"597","Bacillota bacterium","Leyella stercorea",0.14
+"598","Caudoviricetes sp.","Leyella stercorea",0.14
+"599","Alistipes putredinis","Leyella stercorea",-0.07
+"600","Bacteroides uniformis","Leyella stercorea",-0.28
+"601","Bacteroides fragilis","Leyella stercorea",-0.24
+"602","Alistipes sp.","Leyella stercorea",0.07
+"603","Phocaeicola coprophilus","Leyella stercorea",0.15
+"604","Bacteroides caccae","Leyella stercorea",-0.05
+"605","Faecalibacterium prausnitzii","Leyella stercorea",-0.09
+"606","Bacteroides stercoris","Leyella stercorea",-0.29
+"607","Bacteroides thetaiotaomicron","Leyella stercorea",-0.32
+"608","Roseburia inulinivorans","Leyella stercorea",0.19
+"609","Clostridiales bacterium","Leyella stercorea",0.17
+"610","Eubacterium ventriosum","Leyella stercorea",0.02
+"611","Bacteriophage sp.","Leyella stercorea",0.13
+"612","Lachnospira eligens","Leyella stercorea",-0.11
+"613","Lachnospiraceae bacterium","Leyella stercorea",0.23
+"614","Phocaeicola coprocola","Leyella stercorea",-0.15
+"615","Bacteroides finegoldii","Leyella stercorea",-0.34
+"616","Bacteroides eggerthii","Leyella stercorea",-0.23
+"617","Bacteroides ovatus","Leyella stercorea",-0.49
+"618","Prevotella sp. CAG:1058","Leyella stercorea",0.41
+"619","Segatella copri","Leyella stercorea",0.78
+"620","Phocaeicola vulgatus","Leyella stercorea",-0.11
+"621","Oscillospiraceae bacterium","Leyella stercorea",0.29
+"622","Roseburia hominis","Leyella stercorea",0.25
+"623","Bacteroides xylanisolvens","Leyella stercorea",-0.24
+"624","Bacteroides intestinalis","Leyella stercorea",-0.46
+"625","Escherichia coli","Leyella stercorea",-0.22
+"626","Ruminococcus sp.","Leyella stercorea",0.13
+"627","Faecalibacterium duncaniae","Leyella stercorea",0.01
+"628","Prevotella sp.","Leyella stercorea",0.81
+"629","Dialister invisus","Leyella stercorea",0.1
+"630","Clostridia bacterium","Leyella stercorea",0.06
+"631","Phocaeicola plebeius","Agathobacter rectalis",0.12
+"632","Bacillota bacterium","Agathobacter rectalis",0.33
+"633","Caudoviricetes sp.","Agathobacter rectalis",0.39
+"634","Alistipes putredinis","Agathobacter rectalis",-0.03
+"635","Bacteroides uniformis","Agathobacter rectalis",-0.38
+"636","Bacteroides fragilis","Agathobacter rectalis",-0.02
+"637","Alistipes sp.","Agathobacter rectalis",-0.03
+"638","Phocaeicola coprophilus","Agathobacter rectalis",0.05
+"639","Bacteroides caccae","Agathobacter rectalis",-0.15
+"640","Faecalibacterium prausnitzii","Agathobacter rectalis",-0.1
+"641","Bacteroides stercoris","Agathobacter rectalis",0.07
+"642","Bacteroides thetaiotaomicron","Agathobacter rectalis",-0.33
+"643","Roseburia inulinivorans","Agathobacter rectalis",0.45
+"644","Clostridiales bacterium","Agathobacter rectalis",0.33
+"645","Eubacterium ventriosum","Agathobacter rectalis",0.23
+"646","Bacteriophage sp.","Agathobacter rectalis",0.08
+"647","Lachnospira eligens","Agathobacter rectalis",0.43
+"648","Lachnospiraceae bacterium","Agathobacter rectalis",0.47
+"649","Phocaeicola coprocola","Agathobacter rectalis",0.14
+"650","Bacteroides finegoldii","Agathobacter rectalis",-0.11
+"651","Bacteroides eggerthii","Agathobacter rectalis",-0.06
+"652","Bacteroides ovatus","Agathobacter rectalis",-0.2
+"653","Prevotella sp. CAG:1058","Agathobacter rectalis",-0.04
+"654","Segatella copri","Agathobacter rectalis",-0.02
+"655","Phocaeicola vulgatus","Agathobacter rectalis",-0.01
+"656","Oscillospiraceae bacterium","Agathobacter rectalis",0.35
+"657","Roseburia hominis","Agathobacter rectalis",0.4
+"658","Bacteroides xylanisolvens","Agathobacter rectalis",-0.22
+"659","Bacteroides intestinalis","Agathobacter rectalis",-0.1
+"660","Escherichia coli","Agathobacter rectalis",0.36
+"661","Ruminococcus sp.","Agathobacter rectalis",0.32
+"662","Faecalibacterium duncaniae","Agathobacter rectalis",0.23
+"663","Prevotella sp.","Agathobacter rectalis",0.02
+"664","Dialister invisus","Agathobacter rectalis",0.33
+"665","Clostridia bacterium","Agathobacter rectalis",0.55
+"666","Leyella stercorea","Agathobacter rectalis",0.03
+"667","Phocaeicola plebeius","Phocaeicola dorei",-0.29
+"668","Bacillota bacterium","Phocaeicola dorei",-0.1
+"669","Caudoviricetes sp.","Phocaeicola dorei",-0.32
+"670","Alistipes putredinis","Phocaeicola dorei",0.3
+"671","Bacteroides uniformis","Phocaeicola dorei",0.33
+"672","Bacteroides fragilis","Phocaeicola dorei",0.06
+"673","Alistipes sp.","Phocaeicola dorei",0.25
+"674","Phocaeicola coprophilus","Phocaeicola dorei",-0.27
+"675","Bacteroides caccae","Phocaeicola dorei",0.68
+"676","Faecalibacterium prausnitzii","Phocaeicola dorei",-0.03
+"677","Bacteroides stercoris","Phocaeicola dorei",-0.32
+"678","Bacteroides thetaiotaomicron","Phocaeicola dorei",0.43
+"679","Roseburia inulinivorans","Phocaeicola dorei",-0.14
+"680","Clostridiales bacterium","Phocaeicola dorei",0.02
+"681","Eubacterium ventriosum","Phocaeicola dorei",0.15
+"682","Bacteriophage sp.","Phocaeicola dorei",-0.19
+"683","Lachnospira eligens","Phocaeicola dorei",0.16
+"684","Lachnospiraceae bacterium","Phocaeicola dorei",0.2
+"685","Phocaeicola coprocola","Phocaeicola dorei",-0.02
+"686","Bacteroides finegoldii","Phocaeicola dorei",0.4
+"687","Bacteroides eggerthii","Phocaeicola dorei",-0.21
+"688","Bacteroides ovatus","Phocaeicola dorei",0.77
+"689","Prevotella sp. CAG:1058","Phocaeicola dorei",0.03
+"690","Segatella copri","Phocaeicola dorei",-0.32
+"691","Phocaeicola vulgatus","Phocaeicola dorei",0.79
+"692","Oscillospiraceae bacterium","Phocaeicola dorei",-0.09
+"693","Roseburia hominis","Phocaeicola dorei",0.09
+"694","Bacteroides xylanisolvens","Phocaeicola dorei",0.71
+"695","Bacteroides intestinalis","Phocaeicola dorei",0.4
+"696","Escherichia coli","Phocaeicola dorei",-0.13
+"697","Ruminococcus sp.","Phocaeicola dorei",0.13
+"698","Faecalibacterium duncaniae","Phocaeicola dorei",-0.2
+"699","Prevotella sp.","Phocaeicola dorei",-0.26
+"700","Dialister invisus","Phocaeicola dorei",-0.41
+"701","Clostridia bacterium","Phocaeicola dorei",-0.18
+"702","Leyella stercorea","Phocaeicola dorei",-0.19
+"703","Agathobacter rectalis","Phocaeicola dorei",-0.12
+"704","Phocaeicola plebeius","Eubacterium sp.",0.34
+"705","Bacillota bacterium","Eubacterium sp.",0.37
+"706","Caudoviricetes sp.","Eubacterium sp.",0.24
+"707","Alistipes putredinis","Eubacterium sp.",0.07
+"708","Bacteroides uniformis","Eubacterium sp.",-0.13
+"709","Bacteroides fragilis","Eubacterium sp.",-0.3
+"710","Alistipes sp.","Eubacterium sp.",-0.02
+"711","Phocaeicola coprophilus","Eubacterium sp.",0.2
+"712","Bacteroides caccae","Eubacterium sp.",0.05
+"713","Faecalibacterium prausnitzii","Eubacterium sp.",-0.18
+"714","Bacteroides stercoris","Eubacterium sp.",-0.05
+"715","Bacteroides thetaiotaomicron","Eubacterium sp.",-0.18
+"716","Roseburia inulinivorans","Eubacterium sp.",0.34
+"717","Clostridiales bacterium","Eubacterium sp.",0.28
+"718","Eubacterium ventriosum","Eubacterium sp.",0.22
+"719","Bacteriophage sp.","Eubacterium sp.",0.17
+"720","Lachnospira eligens","Eubacterium sp.",0.49
+"721","Lachnospiraceae bacterium","Eubacterium sp.",0.62
+"722","Phocaeicola coprocola","Eubacterium sp.",0.27
+"723","Bacteroides finegoldii","Eubacterium sp.",-0.06
+"724","Bacteroides eggerthii","Eubacterium sp.",-0.19
+"725","Bacteroides ovatus","Eubacterium sp.",-0.01
+"726","Prevotella sp. CAG:1058","Eubacterium sp.",0.1
+"727","Segatella copri","Eubacterium sp.",-0.05
+"728","Phocaeicola vulgatus","Eubacterium sp.",0.4
+"729","Oscillospiraceae bacterium","Eubacterium sp.",0.32
+"730","Roseburia hominis","Eubacterium sp.",0.56
+"731","Bacteroides xylanisolvens","Eubacterium sp.",-0.09
+"732","Bacteroides intestinalis","Eubacterium sp.",0.05
+"733","Escherichia coli","Eubacterium sp.",0.09
+"734","Ruminococcus sp.","Eubacterium sp.",0.45
+"735","Faecalibacterium duncaniae","Eubacterium sp.",0.28
+"736","Prevotella sp.","Eubacterium sp.",0.01
+"737","Dialister invisus","Eubacterium sp.",0.05
+"738","Clostridia bacterium","Eubacterium sp.",0.47
+"739","Leyella stercorea","Eubacterium sp.",0.01
+"740","Agathobacter rectalis","Eubacterium sp.",0.67
+"741","Phocaeicola dorei","Eubacterium sp.",0.2
+"742","Phocaeicola plebeius","[Ruminococcus] lactaris",0.05
+"743","Bacillota bacterium","[Ruminococcus] lactaris",-0.07
+"744","Caudoviricetes sp.","[Ruminococcus] lactaris",-0.02
+"745","Alistipes putredinis","[Ruminococcus] lactaris",-0.06
+"746","Bacteroides uniformis","[Ruminococcus] lactaris",-0.06
+"747","Bacteroides fragilis","[Ruminococcus] lactaris",-0.13
+"748","Alistipes sp.","[Ruminococcus] lactaris",-0.11
+"749","Phocaeicola coprophilus","[Ruminococcus] lactaris",0.25
+"750","Bacteroides caccae","[Ruminococcus] lactaris",0.12
+"751","Faecalibacterium prausnitzii","[Ruminococcus] lactaris",-0.19
+"752","Bacteroides stercoris","[Ruminococcus] lactaris",-0.1
+"753","Bacteroides thetaiotaomicron","[Ruminococcus] lactaris",-0.24
+"754","Roseburia inulinivorans","[Ruminococcus] lactaris",0.17
+"755","Clostridiales bacterium","[Ruminococcus] lactaris",-0.06
+"756","Eubacterium ventriosum","[Ruminococcus] lactaris",0.19
+"757","Bacteriophage sp.","[Ruminococcus] lactaris",0.09
+"758","Lachnospira eligens","[Ruminococcus] lactaris",0.38
+"759","Lachnospiraceae bacterium","[Ruminococcus] lactaris",0.34
+"760","Phocaeicola coprocola","[Ruminococcus] lactaris",-0.14
+"761","Bacteroides finegoldii","[Ruminococcus] lactaris",-0.09
+"762","Bacteroides eggerthii","[Ruminococcus] lactaris",-0.04
+"763","Bacteroides ovatus","[Ruminococcus] lactaris",-0.06
+"764","Prevotella sp. CAG:1058","[Ruminococcus] lactaris",0.25
+"765","Segatella copri","[Ruminococcus] lactaris",0.36
+"766","Phocaeicola vulgatus","[Ruminococcus] lactaris",0.19
+"767","Oscillospiraceae bacterium","[Ruminococcus] lactaris",-0.07
+"768","Roseburia hominis","[Ruminococcus] lactaris",0.32
+"769","Bacteroides xylanisolvens","[Ruminococcus] lactaris",0.02
+"770","Bacteroides intestinalis","[Ruminococcus] lactaris",-0.05
+"771","Escherichia coli","[Ruminococcus] lactaris",0.08
+"772","Ruminococcus sp.","[Ruminococcus] lactaris",0.25
+"773","Faecalibacterium duncaniae","[Ruminococcus] lactaris",0.14
+"774","Prevotella sp.","[Ruminococcus] lactaris",0.42
+"775","Dialister invisus","[Ruminococcus] lactaris",-0.03
+"776","Clostridia bacterium","[Ruminococcus] lactaris",0.06
+"777","Leyella stercorea","[Ruminococcus] lactaris",0.28
+"778","Agathobacter rectalis","[Ruminococcus] lactaris",0.36
+"779","Phocaeicola dorei","[Ruminococcus] lactaris",0.07
+"780","Eubacterium sp.","[Ruminococcus] lactaris",0.45
+"781","Phocaeicola plebeius","Odoribacter splanchnicus",0.1
+"782","Bacillota bacterium","Odoribacter splanchnicus",0.29
+"783","Caudoviricetes sp.","Odoribacter splanchnicus",0.33
+"784","Alistipes putredinis","Odoribacter splanchnicus",0.24
+"785","Bacteroides uniformis","Odoribacter splanchnicus",0.07
+"786","Bacteroides fragilis","Odoribacter splanchnicus",0.03
+"787","Alistipes sp.","Odoribacter splanchnicus",0.29
+"788","Phocaeicola coprophilus","Odoribacter splanchnicus",0.03
+"789","Bacteroides caccae","Odoribacter splanchnicus",0.27
+"790","Faecalibacterium prausnitzii","Odoribacter splanchnicus",-0.27
+"791","Bacteroides stercoris","Odoribacter splanchnicus",0
+"792","Bacteroides thetaiotaomicron","Odoribacter splanchnicus",0.3
+"793","Roseburia inulinivorans","Odoribacter splanchnicus",-0.11
+"794","Clostridiales bacterium","Odoribacter splanchnicus",0.26
+"795","Eubacterium ventriosum","Odoribacter splanchnicus",0.13
+"796","Bacteriophage sp.","Odoribacter splanchnicus",0.51
+"797","Lachnospira eligens","Odoribacter splanchnicus",-0.12
+"798","Lachnospiraceae bacterium","Odoribacter splanchnicus",0.24
+"799","Phocaeicola coprocola","Odoribacter splanchnicus",0.19
+"800","Bacteroides finegoldii","Odoribacter splanchnicus",0.27
+"801","Bacteroides eggerthii","Odoribacter splanchnicus",0.1
+"802","Bacteroides ovatus","Odoribacter splanchnicus",0.17
+"803","Prevotella sp. CAG:1058","Odoribacter splanchnicus",0.23
+"804","Segatella copri","Odoribacter splanchnicus",0.05
+"805","Phocaeicola vulgatus","Odoribacter splanchnicus",0.11
+"806","Oscillospiraceae bacterium","Odoribacter splanchnicus",0.22
+"807","Roseburia hominis","Odoribacter splanchnicus",0.08
+"808","Bacteroides xylanisolvens","Odoribacter splanchnicus",0.17
+"809","Bacteroides intestinalis","Odoribacter splanchnicus",0.1
+"810","Escherichia coli","Odoribacter splanchnicus",0.17
+"811","Ruminococcus sp.","Odoribacter splanchnicus",0.48
+"812","Faecalibacterium duncaniae","Odoribacter splanchnicus",-0.09
+"813","Prevotella sp.","Odoribacter splanchnicus",0.03
+"814","Dialister invisus","Odoribacter splanchnicus",0.09
+"815","Clostridia bacterium","Odoribacter splanchnicus",0.41
+"816","Leyella stercorea","Odoribacter splanchnicus",0.05
+"817","Agathobacter rectalis","Odoribacter splanchnicus",0.17
+"818","Phocaeicola dorei","Odoribacter splanchnicus",-0.06
+"819","Eubacterium sp.","Odoribacter splanchnicus",0.08
+"820","[Ruminococcus] lactaris","Odoribacter splanchnicus",-0.03
+"821","Phocaeicola plebeius","Paraprevotella xylaniphila",-0.1
+"822","Bacillota bacterium","Paraprevotella xylaniphila",-0.11
+"823","Caudoviricetes sp.","Paraprevotella xylaniphila",0.23
+"824","Alistipes putredinis","Paraprevotella xylaniphila",-0.12
+"825","Bacteroides uniformis","Paraprevotella xylaniphila",0.24
+"826","Bacteroides fragilis","Paraprevotella xylaniphila",0.01
+"827","Alistipes sp.","Paraprevotella xylaniphila",-0.06
+"828","Phocaeicola coprophilus","Paraprevotella xylaniphila",0.06
+"829","Bacteroides caccae","Paraprevotella xylaniphila",-0.04
+"830","Faecalibacterium prausnitzii","Paraprevotella xylaniphila",-0.11
+"831","Bacteroides stercoris","Paraprevotella xylaniphila",0.33
+"832","Bacteroides thetaiotaomicron","Paraprevotella xylaniphila",-0.05
+"833","Roseburia inulinivorans","Paraprevotella xylaniphila",0.15
+"834","Clostridiales bacterium","Paraprevotella xylaniphila",-0.06
+"835","Eubacterium ventriosum","Paraprevotella xylaniphila",-0.19
+"836","Bacteriophage sp.","Paraprevotella xylaniphila",0.38
+"837","Lachnospira eligens","Paraprevotella xylaniphila",-0.13
+"838","Lachnospiraceae bacterium","Paraprevotella xylaniphila",0.24
+"839","Phocaeicola coprocola","Paraprevotella xylaniphila",-0.1
+"840","Bacteroides finegoldii","Paraprevotella xylaniphila",0.25
+"841","Bacteroides eggerthii","Paraprevotella xylaniphila",0.26
+"842","Bacteroides ovatus","Paraprevotella xylaniphila",0.08
+"843","Prevotella sp. CAG:1058","Paraprevotella xylaniphila",-0.09
+"844","Segatella copri","Paraprevotella xylaniphila",0.05
+"845","Phocaeicola vulgatus","Paraprevotella xylaniphila",-0.08
+"846","Oscillospiraceae bacterium","Paraprevotella xylaniphila",-0.01
+"847","Roseburia hominis","Paraprevotella xylaniphila",-0.05
+"848","Bacteroides xylanisolvens","Paraprevotella xylaniphila",0.01
+"849","Bacteroides intestinalis","Paraprevotella xylaniphila",0.18
+"850","Escherichia coli","Paraprevotella xylaniphila",-0.33
+"851","Ruminococcus sp.","Paraprevotella xylaniphila",0.18
+"852","Faecalibacterium duncaniae","Paraprevotella xylaniphila",0.11
+"853","Prevotella sp.","Paraprevotella xylaniphila",0.06
+"854","Dialister invisus","Paraprevotella xylaniphila",-0.14
+"855","Clostridia bacterium","Paraprevotella xylaniphila",0.01
+"856","Leyella stercorea","Paraprevotella xylaniphila",-0.01
+"857","Agathobacter rectalis","Paraprevotella xylaniphila",-0.13
+"858","Phocaeicola dorei","Paraprevotella xylaniphila",-0.15
+"859","Eubacterium sp.","Paraprevotella xylaniphila",-0.1
+"860","[Ruminococcus] lactaris","Paraprevotella xylaniphila",-0.09
+"861","Odoribacter splanchnicus","Paraprevotella xylaniphila",0.27
+"862","Phocaeicola plebeius","uncultured Prevotella sp.",-0.19
+"863","Bacillota bacterium","uncultured Prevotella sp.",0.18
+"864","Caudoviricetes sp.","uncultured Prevotella sp.",0.25
+"865","Alistipes putredinis","uncultured Prevotella sp.",-0.11
+"866","Bacteroides uniformis","uncultured Prevotella sp.",-0.16
+"867","Bacteroides fragilis","uncultured Prevotella sp.",-0.26
+"868","Alistipes sp.","uncultured Prevotella sp.",-0.01
+"869","Phocaeicola coprophilus","uncultured Prevotella sp.",0.07
+"870","Bacteroides caccae","uncultured Prevotella sp.",-0.04
+"871","Faecalibacterium prausnitzii","uncultured Prevotella sp.",-0.2
+"872","Bacteroides stercoris","uncultured Prevotella sp.",-0.12
+"873","Bacteroides thetaiotaomicron","uncultured Prevotella sp.",-0.37
+"874","Roseburia inulinivorans","uncultured Prevotella sp.",0.07
+"875","Clostridiales bacterium","uncultured Prevotella sp.",0.18
+"876","Eubacterium ventriosum","uncultured Prevotella sp.",-0.1
+"877","Bacteriophage sp.","uncultured Prevotella sp.",0.2
+"878","Lachnospira eligens","uncultured Prevotella sp.",-0.26
+"879","Lachnospiraceae bacterium","uncultured Prevotella sp.",0.08
+"880","Phocaeicola coprocola","uncultured Prevotella sp.",-0.39
+"881","Bacteroides finegoldii","uncultured Prevotella sp.",-0.28
+"882","Bacteroides eggerthii","uncultured Prevotella sp.",-0.09
+"883","Bacteroides ovatus","uncultured Prevotella sp.",-0.49
+"884","Prevotella sp. CAG:1058","uncultured Prevotella sp.",0.46
+"885","Segatella copri","uncultured Prevotella sp.",0.82
+"886","Phocaeicola vulgatus","uncultured Prevotella sp.",-0.24
+"887","Oscillospiraceae bacterium","uncultured Prevotella sp.",0.27
+"888","Roseburia hominis","uncultured Prevotella sp.",0.05
+"889","Bacteroides xylanisolvens","uncultured Prevotella sp.",-0.27
+"890","Bacteroides intestinalis","uncultured Prevotella sp.",-0.4
+"891","Escherichia coli","uncultured Prevotella sp.",-0.04
+"892","Ruminococcus sp.","uncultured Prevotella sp.",0.29
+"893","Faecalibacterium duncaniae","uncultured Prevotella sp.",-0.02
+"894","Prevotella sp.","uncultured Prevotella sp.",0.79
+"895","Dialister invisus","uncultured Prevotella sp.",0.12
+"896","Clostridia bacterium","uncultured Prevotella sp.",0.25
+"897","Leyella stercorea","uncultured Prevotella sp.",0.69
+"898","Agathobacter rectalis","uncultured Prevotella sp.",-0.04
+"899","Phocaeicola dorei","uncultured Prevotella sp.",-0.36
+"900","Eubacterium sp.","uncultured Prevotella sp.",-0.04
+"901","[Ruminococcus] lactaris","uncultured Prevotella sp.",0.32
+"902","Odoribacter splanchnicus","uncultured Prevotella sp.",0.19
+"903","Paraprevotella xylaniphila","uncultured Prevotella sp.",0.27
+"904","Phocaeicola plebeius","Coprococcus eutactus",0.26
+"905","Bacillota bacterium","Coprococcus eutactus",0.74
+"906","Caudoviricetes sp.","Coprococcus eutactus",0.49
+"907","Alistipes putredinis","Coprococcus eutactus",0.2
+"908","Bacteroides uniformis","Coprococcus eutactus",-0.17
+"909","Bacteroides fragilis","Coprococcus eutactus",-0.43
+"910","Alistipes sp.","Coprococcus eutactus",0.27
+"911","Phocaeicola coprophilus","Coprococcus eutactus",-0.06
+"912","Bacteroides caccae","Coprococcus eutactus",-0.28
+"913","Faecalibacterium prausnitzii","Coprococcus eutactus",-0.47
+"914","Bacteroides stercoris","Coprococcus eutactus",-0.21
+"915","Bacteroides thetaiotaomicron","Coprococcus eutactus",-0.33
+"916","Roseburia inulinivorans","Coprococcus eutactus",0.19
+"917","Clostridiales bacterium","Coprococcus eutactus",0.7
+"918","Eubacterium ventriosum","Coprococcus eutactus",0.16
+"919","Bacteriophage sp.","Coprococcus eutactus",0.23
+"920","Lachnospira eligens","Coprococcus eutactus",0.3
+"921","Lachnospiraceae bacterium","Coprococcus eutactus",0.49
+"922","Phocaeicola coprocola","Coprococcus eutactus",0.12
+"923","Bacteroides finegoldii","Coprococcus eutactus",-0.35
+"924","Bacteroides eggerthii","Coprococcus eutactus",0
+"925","Bacteroides ovatus","Coprococcus eutactus",-0.48
+"926","Prevotella sp. CAG:1058","Coprococcus eutactus",0.13
+"927","Segatella copri","Coprococcus eutactus",0.33
+"928","Phocaeicola vulgatus","Coprococcus eutactus",-0.18
+"929","Oscillospiraceae bacterium","Coprococcus eutactus",0.68
+"930","Roseburia hominis","Coprococcus eutactus",0.56
+"931","Bacteroides xylanisolvens","Coprococcus eutactus",-0.41
+"932","Bacteroides intestinalis","Coprococcus eutactus",-0.36
+"933","Escherichia coli","Coprococcus eutactus",-0.1
+"934","Ruminococcus sp.","Coprococcus eutactus",0.29
+"935","Faecalibacterium duncaniae","Coprococcus eutactus",0
+"936","Prevotella sp.","Coprococcus eutactus",0.37
+"937","Dialister invisus","Coprococcus eutactus",0.38
+"938","Clostridia bacterium","Coprococcus eutactus",0.72
+"939","Leyella stercorea","Coprococcus eutactus",0.27
+"940","Agathobacter rectalis","Coprococcus eutactus",0.43
+"941","Phocaeicola dorei","Coprococcus eutactus",-0.2
+"942","Eubacterium sp.","Coprococcus eutactus",0.4
+"943","[Ruminococcus] lactaris","Coprococcus eutactus",0.14
+"944","Odoribacter splanchnicus","Coprococcus eutactus",0.13
+"945","Paraprevotella xylaniphila","Coprococcus eutactus",-0.01
+"946","uncultured Prevotella sp.","Coprococcus eutactus",0.24
+"947","Phocaeicola plebeius","Desulfovibrio sp.",0.11
+"948","Bacillota bacterium","Desulfovibrio sp.",0.62
+"949","Caudoviricetes sp.","Desulfovibrio sp.",0.56
+"950","Alistipes putredinis","Desulfovibrio sp.",0.17
+"951","Bacteroides uniformis","Desulfovibrio sp.",-0.29
+"952","Bacteroides fragilis","Desulfovibrio sp.",-0.08
+"953","Alistipes sp.","Desulfovibrio sp.",0.28
+"954","Phocaeicola coprophilus","Desulfovibrio sp.",-0.18
+"955","Bacteroides caccae","Desulfovibrio sp.",-0.29
+"956","Faecalibacterium prausnitzii","Desulfovibrio sp.",-0.06
+"957","Bacteroides stercoris","Desulfovibrio sp.",0.2
+"958","Bacteroides thetaiotaomicron","Desulfovibrio sp.",-0.19
+"959","Roseburia inulinivorans","Desulfovibrio sp.",0.22
+"960","Clostridiales bacterium","Desulfovibrio sp.",0.51
+"961","Eubacterium ventriosum","Desulfovibrio sp.",0.05
+"962","Bacteriophage sp.","Desulfovibrio sp.",0.25
+"963","Lachnospira eligens","Desulfovibrio sp.",0.07
+"964","Lachnospiraceae bacterium","Desulfovibrio sp.",0.08
+"965","Phocaeicola coprocola","Desulfovibrio sp.",0.15
+"966","Bacteroides finegoldii","Desulfovibrio sp.",-0.1
+"967","Bacteroides eggerthii","Desulfovibrio sp.",0.13
+"968","Bacteroides ovatus","Desulfovibrio sp.",-0.33
+"969","Prevotella sp. CAG:1058","Desulfovibrio sp.",0.1
+"970","Segatella copri","Desulfovibrio sp.",-0.09
+"971","Phocaeicola vulgatus","Desulfovibrio sp.",-0.45
+"972","Oscillospiraceae bacterium","Desulfovibrio sp.",0.62
+"973","Roseburia hominis","Desulfovibrio sp.",0.08
+"974","Bacteroides xylanisolvens","Desulfovibrio sp.",-0.38
+"975","Bacteroides intestinalis","Desulfovibrio sp.",-0.2
+"976","Escherichia coli","Desulfovibrio sp.",0.27
+"977","Ruminococcus sp.","Desulfovibrio sp.",0.26
+"978","Faecalibacterium duncaniae","Desulfovibrio sp.",0.03
+"979","Prevotella sp.","Desulfovibrio sp.",-0.17
+"980","Dialister invisus","Desulfovibrio sp.",0.41
+"981","Clostridia bacterium","Desulfovibrio sp.",0.58
+"982","Leyella stercorea","Desulfovibrio sp.",0.03
+"983","Agathobacter rectalis","Desulfovibrio sp.",0.39
+"984","Phocaeicola dorei","Desulfovibrio sp.",-0.45
+"985","Eubacterium sp.","Desulfovibrio sp.",0.1
+"986","[Ruminococcus] lactaris","Desulfovibrio sp.",-0.37
+"987","Odoribacter splanchnicus","Desulfovibrio sp.",0.26
+"988","Paraprevotella xylaniphila","Desulfovibrio sp.",-0.11
+"989","uncultured Prevotella sp.","Desulfovibrio sp.",0.01
+"990","Coprococcus eutactus","Desulfovibrio sp.",0.38
+"991","Phocaeicola plebeius","Eubacterium sp. CAG:252",0.15
+"992","Bacillota bacterium","Eubacterium sp. CAG:252",0.01
+"993","Caudoviricetes sp.","Eubacterium sp. CAG:252",0.04
+"994","Alistipes putredinis","Eubacterium sp. CAG:252",0.04
+"995","Bacteroides uniformis","Eubacterium sp. CAG:252",-0.15
+"996","Bacteroides fragilis","Eubacterium sp. CAG:252",-0.16
+"997","Alistipes sp.","Eubacterium sp. CAG:252",-0.16
+"998","Phocaeicola coprophilus","Eubacterium sp. CAG:252",0.04
+"999","Bacteroides caccae","Eubacterium sp. CAG:252",0.05
+"1000","Faecalibacterium prausnitzii","Eubacterium sp. CAG:252",0.06
+"1001","Bacteroides stercoris","Eubacterium sp. CAG:252",0.05
+"1002","Bacteroides thetaiotaomicron","Eubacterium sp. CAG:252",-0.16
+"1003","Roseburia inulinivorans","Eubacterium sp. CAG:252",0.42
+"1004","Clostridiales bacterium","Eubacterium sp. CAG:252",0
+"1005","Eubacterium ventriosum","Eubacterium sp. CAG:252",-0.04
+"1006","Bacteriophage sp.","Eubacterium sp. CAG:252",0.14
+"1007","Lachnospira eligens","Eubacterium sp. CAG:252",0.46
+"1008","Lachnospiraceae bacterium","Eubacterium sp. CAG:252",0.37
+"1009","Phocaeicola coprocola","Eubacterium sp. CAG:252",0.28
+"1010","Bacteroides finegoldii","Eubacterium sp. CAG:252",-0.11
+"1011","Bacteroides eggerthii","Eubacterium sp. CAG:252",-0.22
+"1012","Bacteroides ovatus","Eubacterium sp. CAG:252",0.05
+"1013","Prevotella sp. CAG:1058","Eubacterium sp. CAG:252",0.04
+"1014","Segatella copri","Eubacterium sp. CAG:252",-0.15
+"1015","Phocaeicola vulgatus","Eubacterium sp. CAG:252",0.22
+"1016","Oscillospiraceae bacterium","Eubacterium sp. CAG:252",0.01
+"1017","Roseburia hominis","Eubacterium sp. CAG:252",0.43
+"1018","Bacteroides xylanisolvens","Eubacterium sp. CAG:252",0.01
+"1019","Bacteroides intestinalis","Eubacterium sp. CAG:252",0.16
+"1020","Escherichia coli","Eubacterium sp. CAG:252",0.2
+"1021","Ruminococcus sp.","Eubacterium sp. CAG:252",0.07
+"1022","Faecalibacterium duncaniae","Eubacterium sp. CAG:252",0.4
+"1023","Prevotella sp.","Eubacterium sp. CAG:252",-0.12
+"1024","Dialister invisus","Eubacterium sp. CAG:252",-0.04
+"1025","Clostridia bacterium","Eubacterium sp. CAG:252",0.01
+"1026","Leyella stercorea","Eubacterium sp. CAG:252",-0.01
+"1027","Agathobacter rectalis","Eubacterium sp. CAG:252",0.48
+"1028","Phocaeicola dorei","Eubacterium sp. CAG:252",0.14
+"1029","Eubacterium sp.","Eubacterium sp. CAG:252",0.69
+"1030","[Ruminococcus] lactaris","Eubacterium sp. CAG:252",0.35
+"1031","Odoribacter splanchnicus","Eubacterium sp. CAG:252",-0.19
+"1032","Paraprevotella xylaniphila","Eubacterium sp. CAG:252",0.04
+"1033","uncultured Prevotella sp.","Eubacterium sp. CAG:252",-0.17
+"1034","Coprococcus eutactus","Eubacterium sp. CAG:252",0.06
+"1035","Desulfovibrio sp.","Eubacterium sp. CAG:252",-0.06
+"1036","Phocaeicola plebeius","Sutterella megalosphaeroides",0.32
+"1037","Bacillota bacterium","Sutterella megalosphaeroides",-0.22
+"1038","Caudoviricetes sp.","Sutterella megalosphaeroides",0.03
+"1039","Alistipes putredinis","Sutterella megalosphaeroides",-0.23
+"1040","Bacteroides uniformis","Sutterella megalosphaeroides",0.25
+"1041","Bacteroides fragilis","Sutterella megalosphaeroides",-0.35
+"1042","Alistipes sp.","Sutterella megalosphaeroides",-0.31
+"1043","Phocaeicola coprophilus","Sutterella megalosphaeroides",0.37
+"1044","Bacteroides caccae","Sutterella megalosphaeroides",-0.03
+"1045","Faecalibacterium prausnitzii","Sutterella megalosphaeroides",0.05
+"1046","Bacteroides stercoris","Sutterella megalosphaeroides",0
+"1047","Bacteroides thetaiotaomicron","Sutterella megalosphaeroides",-0.03
+"1048","Roseburia inulinivorans","Sutterella megalosphaeroides",-0.26
+"1049","Clostridiales bacterium","Sutterella megalosphaeroides",-0.27
+"1050","Eubacterium ventriosum","Sutterella megalosphaeroides",0.39
+"1051","Bacteriophage sp.","Sutterella megalosphaeroides",0.13
+"1052","Lachnospira eligens","Sutterella megalosphaeroides",0.05
+"1053","Lachnospiraceae bacterium","Sutterella megalosphaeroides",0.04
+"1054","Phocaeicola coprocola","Sutterella megalosphaeroides",-0.11
+"1055","Bacteroides finegoldii","Sutterella megalosphaeroides",-0.07
+"1056","Bacteroides eggerthii","Sutterella megalosphaeroides",0.13
+"1057","Bacteroides ovatus","Sutterella megalosphaeroides",0.02
+"1058","Prevotella sp. CAG:1058","Sutterella megalosphaeroides",0.16
+"1059","Segatella copri","Sutterella megalosphaeroides",0.32
+"1060","Phocaeicola vulgatus","Sutterella megalosphaeroides",0.07
+"1061","Oscillospiraceae bacterium","Sutterella megalosphaeroides",-0.18
+"1062","Roseburia hominis","Sutterella megalosphaeroides",0.1
+"1063","Bacteroides xylanisolvens","Sutterella megalosphaeroides",-0.1
+"1064","Bacteroides intestinalis","Sutterella megalosphaeroides",0.12
+"1065","Escherichia coli","Sutterella megalosphaeroides",-0.29
+"1066","Ruminococcus sp.","Sutterella megalosphaeroides",0.01
+"1067","Faecalibacterium duncaniae","Sutterella megalosphaeroides",0.37
+"1068","Prevotella sp.","Sutterella megalosphaeroides",0.25
+"1069","Dialister invisus","Sutterella megalosphaeroides",-0.01
+"1070","Clostridia bacterium","Sutterella megalosphaeroides",-0.16
+"1071","Leyella stercorea","Sutterella megalosphaeroides",0.08
+"1072","Agathobacter rectalis","Sutterella megalosphaeroides",-0.12
+"1073","Phocaeicola dorei","Sutterella megalosphaeroides",-0.03
+"1074","Eubacterium sp.","Sutterella megalosphaeroides",0.08
+"1075","[Ruminococcus] lactaris","Sutterella megalosphaeroides",0.36
+"1076","Odoribacter splanchnicus","Sutterella megalosphaeroides",-0.1
+"1077","Paraprevotella xylaniphila","Sutterella megalosphaeroides",0.18
+"1078","uncultured Prevotella sp.","Sutterella megalosphaeroides",0.15
+"1079","Coprococcus eutactus","Sutterella megalosphaeroides",0.14
+"1080","Desulfovibrio sp.","Sutterella megalosphaeroides",-0.39
+"1081","Eubacterium sp. CAG:252","Sutterella megalosphaeroides",0.06
+"1082","Phocaeicola plebeius","Eubacteriaceae bacterium Marseille-Q4139",0.04
+"1083","Bacillota bacterium","Eubacteriaceae bacterium Marseille-Q4139",-0.03
+"1084","Caudoviricetes sp.","Eubacteriaceae bacterium Marseille-Q4139",0.15
+"1085","Alistipes putredinis","Eubacteriaceae bacterium Marseille-Q4139",-0.44
+"1086","Bacteroides uniformis","Eubacteriaceae bacterium Marseille-Q4139",-0.04
+"1087","Bacteroides fragilis","Eubacteriaceae bacterium Marseille-Q4139",0.11
+"1088","Alistipes sp.","Eubacteriaceae bacterium Marseille-Q4139",-0.3
+"1089","Phocaeicola coprophilus","Eubacteriaceae bacterium Marseille-Q4139",0.13
+"1090","Bacteroides caccae","Eubacteriaceae bacterium Marseille-Q4139",-0.23
+"1091","Faecalibacterium prausnitzii","Eubacteriaceae bacterium Marseille-Q4139",0.26
+"1092","Bacteroides stercoris","Eubacteriaceae bacterium Marseille-Q4139",0.03
+"1093","Bacteroides thetaiotaomicron","Eubacteriaceae bacterium Marseille-Q4139",-0.39
+"1094","Roseburia inulinivorans","Eubacteriaceae bacterium Marseille-Q4139",0.15
+"1095","Clostridiales bacterium","Eubacteriaceae bacterium Marseille-Q4139",-0.06
+"1096","Eubacterium ventriosum","Eubacteriaceae bacterium Marseille-Q4139",0.06
+"1097","Bacteriophage sp.","Eubacteriaceae bacterium Marseille-Q4139",-0.08
+"1098","Lachnospira eligens","Eubacteriaceae bacterium Marseille-Q4139",0.11
+"1099","Lachnospiraceae bacterium","Eubacteriaceae bacterium Marseille-Q4139",0.06
+"1100","Phocaeicola coprocola","Eubacteriaceae bacterium Marseille-Q4139",0.05
+"1101","Bacteroides finegoldii","Eubacteriaceae bacterium Marseille-Q4139",-0.14
+"1102","Bacteroides eggerthii","Eubacteriaceae bacterium Marseille-Q4139",0.19
+"1103","Bacteroides ovatus","Eubacteriaceae bacterium Marseille-Q4139",-0.44
+"1104","Prevotella sp. CAG:1058","Eubacteriaceae bacterium Marseille-Q4139",0.05
+"1105","Segatella copri","Eubacteriaceae bacterium Marseille-Q4139",0.28
+"1106","Phocaeicola vulgatus","Eubacteriaceae bacterium Marseille-Q4139",-0.15
+"1107","Oscillospiraceae bacterium","Eubacteriaceae bacterium Marseille-Q4139",0.04
+"1108","Roseburia hominis","Eubacteriaceae bacterium Marseille-Q4139",-0.22
+"1109","Bacteroides xylanisolvens","Eubacteriaceae bacterium Marseille-Q4139",-0.52
+"1110","Bacteroides intestinalis","Eubacteriaceae bacterium Marseille-Q4139",-0.4
+"1111","Escherichia coli","Eubacteriaceae bacterium Marseille-Q4139",-0.21
+"1112","Ruminococcus sp.","Eubacteriaceae bacterium Marseille-Q4139",-0.04
+"1113","Faecalibacterium duncaniae","Eubacteriaceae bacterium Marseille-Q4139",0.04
+"1114","Prevotella sp.","Eubacteriaceae bacterium Marseille-Q4139",0.16
+"1115","Dialister invisus","Eubacteriaceae bacterium Marseille-Q4139",0.09
+"1116","Clostridia bacterium","Eubacteriaceae bacterium Marseille-Q4139",0.17
+"1117","Leyella stercorea","Eubacteriaceae bacterium Marseille-Q4139",0.34
+"1118","Agathobacter rectalis","Eubacteriaceae bacterium Marseille-Q4139",0.11
+"1119","Phocaeicola dorei","Eubacteriaceae bacterium Marseille-Q4139",-0.26
+"1120","Eubacterium sp.","Eubacteriaceae bacterium Marseille-Q4139",-0.04
+"1121","[Ruminococcus] lactaris","Eubacteriaceae bacterium Marseille-Q4139",-0.06
+"1122","Odoribacter splanchnicus","Eubacteriaceae bacterium Marseille-Q4139",-0.17
+"1123","Paraprevotella xylaniphila","Eubacteriaceae bacterium Marseille-Q4139",-0.1
+"1124","uncultured Prevotella sp.","Eubacteriaceae bacterium Marseille-Q4139",0.2
+"1125","Coprococcus eutactus","Eubacteriaceae bacterium Marseille-Q4139",0.03
+"1126","Desulfovibrio sp.","Eubacteriaceae bacterium Marseille-Q4139",0.1
+"1127","Eubacterium sp. CAG:252","Eubacteriaceae bacterium Marseille-Q4139",-0.12
+"1128","Sutterella megalosphaeroides","Eubacteriaceae bacterium Marseille-Q4139",-0.18
+"1129","Phocaeicola plebeius","Dialister sp.",-0.11
+"1130","Bacillota bacterium","Dialister sp.",0.41
+"1131","Caudoviricetes sp.","Dialister sp.",0.33
+"1132","Alistipes putredinis","Dialister sp.",0.12
+"1133","Bacteroides uniformis","Dialister sp.",-0.57
+"1134","Bacteroides fragilis","Dialister sp.",-0.29
+"1135","Alistipes sp.","Dialister sp.",0.23
+"1136","Phocaeicola coprophilus","Dialister sp.",-0.1
+"1137","Bacteroides caccae","Dialister sp.",-0.06
+"1138","Faecalibacterium prausnitzii","Dialister sp.",-0.08
+"1139","Bacteroides stercoris","Dialister sp.",-0.32
+"1140","Bacteroides thetaiotaomicron","Dialister sp.",-0.32
+"1141","Roseburia inulinivorans","Dialister sp.",0.02
+"1142","Clostridiales bacterium","Dialister sp.",0.53
+"1143","Eubacterium ventriosum","Dialister sp.",0.11
+"1144","Bacteriophage sp.","Dialister sp.",0.18
+"1145","Lachnospira eligens","Dialister sp.",0.01
+"1146","Lachnospiraceae bacterium","Dialister sp.",0.21
+"1147","Phocaeicola coprocola","Dialister sp.",-0.14
+"1148","Bacteroides finegoldii","Dialister sp.",-0.38
+"1149","Bacteroides eggerthii","Dialister sp.",-0.19
+"1150","Bacteroides ovatus","Dialister sp.",-0.42
+"1151","Prevotella sp. CAG:1058","Dialister sp.",0.3
+"1152","Segatella copri","Dialister sp.",0.31
+"1153","Phocaeicola vulgatus","Dialister sp.",-0.2
+"1154","Oscillospiraceae bacterium","Dialister sp.",0.51
+"1155","Roseburia hominis","Dialister sp.",0.33
+"1156","Bacteroides xylanisolvens","Dialister sp.",-0.32
+"1157","Bacteroides intestinalis","Dialister sp.",-0.48
+"1158","Escherichia coli","Dialister sp.",0.37
+"1159","Ruminococcus sp.","Dialister sp.",0.06
+"1160","Faecalibacterium duncaniae","Dialister sp.",-0.06
+"1161","Prevotella sp.","Dialister sp.",0.31
+"1162","Dialister invisus","Dialister sp.",0.63
+"1163","Clostridia bacterium","Dialister sp.",0.59
+"1164","Leyella stercorea","Dialister sp.",0.34
+"1165","Agathobacter rectalis","Dialister sp.",0.33
+"1166","Phocaeicola dorei","Dialister sp.",-0.2
+"1167","Eubacterium sp.","Dialister sp.",0.14
+"1168","[Ruminococcus] lactaris","Dialister sp.",0.1
+"1169","Odoribacter splanchnicus","Dialister sp.",0.26
+"1170","Paraprevotella xylaniphila","Dialister sp.",-0.13
+"1171","uncultured Prevotella sp.","Dialister sp.",0.37
+"1172","Coprococcus eutactus","Dialister sp.",0.41
+"1173","Desulfovibrio sp.","Dialister sp.",0.31
+"1174","Eubacterium sp. CAG:252","Dialister sp.",0.03
+"1175","Sutterella megalosphaeroides","Dialister sp.",-0.25
+"1176","Eubacteriaceae bacterium Marseille-Q4139","Dialister sp.",0.22
+"1177","Phocaeicola plebeius","Dialister succinatiphilus",0.37
+"1178","Bacillota bacterium","Dialister succinatiphilus",0.3
+"1179","Caudoviricetes sp.","Dialister succinatiphilus",0.34
+"1180","Alistipes putredinis","Dialister succinatiphilus",0.05
+"1181","Bacteroides uniformis","Dialister succinatiphilus",-0.35
+"1182","Bacteroides fragilis","Dialister succinatiphilus",-0.37
+"1183","Alistipes sp.","Dialister succinatiphilus",0.07
+"1184","Phocaeicola coprophilus","Dialister succinatiphilus",0.13
+"1185","Bacteroides caccae","Dialister succinatiphilus",-0.26
+"1186","Faecalibacterium prausnitzii","Dialister succinatiphilus",0.01
+"1187","Bacteroides stercoris","Dialister succinatiphilus",-0.27
+"1188","Bacteroides thetaiotaomicron","Dialister succinatiphilus",-0.19
+"1189","Roseburia inulinivorans","Dialister succinatiphilus",0.13
+"1190","Clostridiales bacterium","Dialister succinatiphilus",0.26
+"1191","Eubacterium ventriosum","Dialister succinatiphilus",0.22
+"1192","Bacteriophage sp.","Dialister succinatiphilus",0.24
+"1193","Lachnospira eligens","Dialister succinatiphilus",0.13
+"1194","Lachnospiraceae bacterium","Dialister succinatiphilus",0.16
+"1195","Phocaeicola coprocola","Dialister succinatiphilus",0.31
+"1196","Bacteroides finegoldii","Dialister succinatiphilus",-0.29
+"1197","Bacteroides eggerthii","Dialister succinatiphilus",-0.21
+"1198","Bacteroides ovatus","Dialister succinatiphilus",-0.33
+"1199","Prevotella sp. CAG:1058","Dialister succinatiphilus",0.09
+"1200","Segatella copri","Dialister succinatiphilus",0.16
+"1201","Phocaeicola vulgatus","Dialister succinatiphilus",-0.13
+"1202","Oscillospiraceae bacterium","Dialister succinatiphilus",0.43
+"1203","Roseburia hominis","Dialister succinatiphilus",0.41
+"1204","Bacteroides xylanisolvens","Dialister succinatiphilus",-0.36
+"1205","Bacteroides intestinalis","Dialister succinatiphilus",-0.34
+"1206","Escherichia coli","Dialister succinatiphilus",0.14
+"1207","Ruminococcus sp.","Dialister succinatiphilus",-0.05
+"1208","Faecalibacterium duncaniae","Dialister succinatiphilus",0.22
+"1209","Prevotella sp.","Dialister succinatiphilus",0.04
+"1210","Dialister invisus","Dialister succinatiphilus",0.67
+"1211","Clostridia bacterium","Dialister succinatiphilus",0.37
+"1212","Leyella stercorea","Dialister succinatiphilus",0.18
+"1213","Agathobacter rectalis","Dialister succinatiphilus",0.31
+"1214","Phocaeicola dorei","Dialister succinatiphilus",-0.19
+"1215","Eubacterium sp.","Dialister succinatiphilus",0.3
+"1216","[Ruminococcus] lactaris","Dialister succinatiphilus",0.01
+"1217","Odoribacter splanchnicus","Dialister succinatiphilus",-0.03
+"1218","Paraprevotella xylaniphila","Dialister succinatiphilus",-0.12
+"1219","uncultured Prevotella sp.","Dialister succinatiphilus",-0.01
+"1220","Coprococcus eutactus","Dialister succinatiphilus",0.46
+"1221","Desulfovibrio sp.","Dialister succinatiphilus",0.22
+"1222","Eubacterium sp. CAG:252","Dialister succinatiphilus",0.24
+"1223","Sutterella megalosphaeroides","Dialister succinatiphilus",0.16
+"1224","Eubacteriaceae bacterium Marseille-Q4139","Dialister succinatiphilus",0.09
+"1225","Dialister sp.","Dialister succinatiphilus",0.53

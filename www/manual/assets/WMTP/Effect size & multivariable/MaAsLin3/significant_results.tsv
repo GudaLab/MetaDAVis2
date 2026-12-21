@@ -1,0 +1,5 @@
+"feature"	"metadata"	"value"	"name"	"coef"	"null_hypothesis"	"stderr"	"pval_individual"	"qval_individual"	"pval_joint"	"qval_joint"	"error"	"model"	"N"	"N_not_zero"
+"Salvia miltiorrhiza"	"Condition"	"healthy_control"	"Conditionhealthy_control"	5.83692951298684	-0.0908306306938982	0.582624334039399	7.48357461621829e-06	0.0564486033301346	1.49670932285476e-05	0.0592547220918198	NA	"abundance"	60	10
+"Xylanibacter rarus"	"Condition"	"healthy_control"	"Conditionhealthy_control"	3.17658215973553	0	0.688931124001163	4.00958387303002e-06	0.0564486033301346	8.01915166929721e-06	0.0592547220918198	NA	"prevalence"	60	32
+"Salvia miltiorrhiza"	"Condition"	"healthy_control"	"Conditionhealthy_control"	-1.5380344331074	0	0.803739709219615	0.0556715832851892	0.71325595633622	1.49670932285476e-05	0.0592547220918198	NA	"prevalence"	60	10
+"Xylanibacter rarus"	"Condition"	"healthy_control"	"Conditionhealthy_control"	1.14787144646671	-0.0908306306938982	1.51392554587384	0.419712226868872	0.868501362202428	8.01915166929721e-06	0.0592547220918198	NA	"abundance"	60	32

@@ -1,0 +1,2 @@
+"cv_metric_AUC","logLoss","AUC","prAUC","Accuracy","Kappa","F1","Sensitivity","Specificity","Pos_Pred_Value","Neg_Pred_Value","Precision","Recall","Detection_Rate","Balanced_Accuracy","method","seed"
+0.618333333333333,0.360319374965471,0.972222222222222,0.807539682539683,0.75,0.5,0.666666666666667,0.5,1,1,0.666666666666667,1,0.5,0.25,0.75,"glmnet",2026

@@ -1,0 +1,395 @@
+"Time","Run","Section","Action","Status","Parameters","Message"
+"2026-11-04 02:09:43 PM",NA,"Navigation","bulk","Viewed","","Opened bulk tab."
+"2026-11-04 02:09:36 PM",NA,"Navigation","pangenome","Viewed","","Opened pangenome tab."
+"2026-11-04 02:09:21 PM",NA,"Navigation","home","Viewed","","Opened home tab."
+"2026-11-04 02:09:12 PM",25,"Taxon presence / Pangenome","Taxon presence / Pangenome","Completed successfully","Input: taxonomy
+Gene presence/absence file (CSV/TSV): Not selected
+Numeric matrix layout: features
+Accumulation permutations: 100
+Random seed: 2026
+Presence heatmap features: topn
+Top N most variable features: 50
+Heatmap and bar-chart sample order: condition
+Show all sample / genome labels: FALSE
+Use filtered data for downstream analyses?: yes
+Output image format: .jpg","Presence/absence analysis completed successfully."
+"2026-11-04 02:09:03 PM",25,"Taxon presence / Pangenome","Taxon presence / Pangenome","Submitted","Input: taxonomy
+Gene presence/absence file (CSV/TSV): Not selected
+Numeric matrix layout: features
+Accumulation permutations: 100
+Random seed: 2026
+Presence heatmap features: topn
+Top N most variable features: 50
+Heatmap and bar-chart sample order: condition
+Show all sample / genome labels: FALSE
+Use filtered data for downstream analyses?: yes
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 02:08:59 PM",NA,"Navigation","pangenome","Viewed","","Opened pangenome tab."
+"2026-11-04 02:08:39 PM",24,"Marker & Functional","Marker discovery","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Method: lefse
+LDA score cut-off (LEfSe): 2
+p-value cut-off: 0.05
+Output image format: .jpg","Marker discovery analysis completed successfully."
+"2026-11-04 02:07:04 PM",24,"Marker & Functional","Marker discovery","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Method: lefse
+LDA score cut-off (LEfSe): 2
+p-value cut-off: 0.05
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 02:07:00 PM",NA,"Navigation","da_marker","Viewed","","Opened da_marker tab."
+"2026-11-04 02:04:07 PM",23,"Community ecology","Community types","Completed successfully","Maximum community types: 4
+Most abundant taxa used: 100
+Model selection: Laplace
+Assignment confidence threshold: 0.8
+Random seed: 2026","Community types analysis completed successfully."
+"2026-11-04 02:04:03 PM",23,"Community ecology","Community types","Submitted","Maximum community types: 4
+Most abundant taxa used: 100
+Model selection: Laplace
+Assignment confidence threshold: 0.8
+Random seed: 2026","Submitted to the background R session."
+"2026-11-04 02:03:59 PM",NA,"Navigation","ecology_dmm","Viewed","","Opened ecology_dmm tab."
+"2026-11-04 02:03:38 PM",22,"Community ecology","Profiler / database agreement","Completed successfully","Reference profiler / database: C:\Users\s.jagadesan\Documents\subu\MetaDAVis2\www\example_data\taxprofiler\GSE113540\diamond\diamond_nr.tsv
+Comparison distance: bray
+Permutations: 999
+Mantel correlation: spearman
+PCoA axes used by PROTEST: 2
+Label sample IDs: FALSE
+Random seed: 2026","Profiler / database agreement analysis completed successfully."
+"2026-11-04 02:03:34 PM",22,"Community ecology","Profiler / database agreement","Submitted","Reference profiler / database: C:\Users\s.jagadesan\Documents\subu\MetaDAVis2\www\example_data\taxprofiler\GSE113540\diamond\diamond_nr.tsv
+Comparison distance: bray
+Permutations: 999
+Mantel correlation: spearman
+PCoA axes used by PROTEST: 2
+Label sample IDs: FALSE
+Random seed: 2026","Submitted to the background R session."
+"2026-11-04 02:03:29 PM",NA,"Navigation","ecology_compare","Viewed","","Opened ecology_compare tab."
+"2026-11-04 02:01:30 PM",21,"Community ecology","SIMPER taxon contributions","Completed successfully","Condition 1: healthy_control
+Condition 2: Autism_spectrum_disorder
+SIMPER permutations: 999
+Maximum taxa displayed: 20
+Restrict permutations within: 
+Display contributors up to cumulative (%): 100
+Random seed: 2026","SIMPER taxon contributions analysis completed successfully."
+"2026-11-04 02:01:05 PM",NA,"Navigation","ecology_simper","Viewed","","Opened ecology_simper tab."
+"2026-11-04 02:01:01 PM",NA,"Navigation","dr_ml","Viewed","","Opened dr_ml tab."
+"2026-11-04 02:00:54 PM",21,"Community ecology","SIMPER taxon contributions","Submitted","Condition 1: healthy_control
+Condition 2: Autism_spectrum_disorder
+SIMPER permutations: 999
+Maximum taxa displayed: 20
+Restrict permutations within: 
+Display contributors up to cumulative (%): 100
+Random seed: 2026","Submitted to the background R session."
+"2026-11-04 02:00:50 PM",NA,"Navigation","ecology_simper","Viewed","","Opened ecology_simper tab."
+"2026-11-04 02:00:02 PM",20,"Community ecology","Composition and dispersion","Completed successfully","Distance: aitchison
+CLR pseudocount on proportions: 1e-05
+Permutations: 999
+PERMANOVA covariates: Not selected
+Restrict permutations within: 
+Dispersion center: median
+PERMANOVA term tests: margin
+Random seed: 2026
+Label sample IDs: FALSE
+Show 95% group ellipses (at least four samples): FALSE","Composition and dispersion analysis completed successfully."
+"2026-11-04 01:59:58 PM",20,"Community ecology","Composition and dispersion","Submitted","Distance: aitchison
+CLR pseudocount on proportions: 1e-05
+Permutations: 999
+PERMANOVA covariates: Not selected
+Restrict permutations within: 
+Dispersion center: median
+PERMANOVA term tests: margin
+Random seed: 2026
+Label sample IDs: FALSE
+Show 95% group ellipses (at least four samples): FALSE","Submitted to the background R session."
+"2026-11-04 01:59:54 PM",NA,"Navigation","ecology_ordination","Viewed","","Opened ecology_ordination tab."
+"2026-11-04 01:57:59 PM",19,"Community ecology","Core microbiome","Completed successfully","Detection above relative abundance (%): 0.1
+Core prevalence at least (%): 80
+Taxa displayed: 30
+Rank displayed taxa by: abundance
+Display only taxa core across all samples: FALSE","Core microbiome analysis completed successfully."
+"2026-11-04 01:57:55 PM",19,"Community ecology","Core microbiome","Submitted","Detection above relative abundance (%): 0.1
+Core prevalence at least (%): 80
+Taxa displayed: 30
+Rank displayed taxa by: abundance
+Display only taxa core across all samples: FALSE","Submitted to the background R session."
+"2026-11-04 01:57:55 PM",NA,"Navigation","ecology_core","Viewed","","Opened ecology_core tab."
+"2026-11-04 01:57:51 PM",NA,"Navigation","da_maaslin3","Viewed","","Opened da_maaslin3 tab."
+"2026-11-04 01:57:48 PM",NA,"Navigation","da_lefse","Viewed","","Opened da_lefse tab."
+"2026-11-04 01:54:03 PM",18,"Effect size & multivariable","MaAsLin3","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select condition1 (Control): healthy_control
+Select condition2 (Test): Autism_spectrum_disorder
+Normalization: TSS
+Transformation: LOG
+Correction: BH
+FDR corrected q-value: 0.1","MaAsLin3 analysis completed successfully."
+"2026-11-04 01:44:38 PM",18,"Effect size & multivariable","MaAsLin3","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select condition1 (Control): healthy_control
+Select condition2 (Test): Autism_spectrum_disorder
+Normalization: TSS
+Transformation: LOG
+Correction: BH
+FDR corrected q-value: 0.1","Submitted to the background R session."
+"2026-11-04 01:44:37 PM",NA,"Navigation","da_maaslin3","Viewed","","Opened da_maaslin3 tab."
+"2026-11-04 01:44:33 PM",17,"Effect size & multivariable","LEfSe","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select condition1 (Control): healthy_control
+Select condition2 (Test): Autism_spectrum_disorder
+Method: BH
+kruskal.threshold: 0.05
+lda.threshold: 2
+Colors: RdYlBu
+Output image format: .jpg","LEfSe analysis completed successfully."
+"2026-11-04 01:44:28 PM",17,"Effect size & multivariable","LEfSe","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select condition1 (Control): healthy_control
+Select condition2 (Test): Autism_spectrum_disorder
+Method: BH
+kruskal.threshold: 0.05
+lda.threshold: 2
+Colors: RdYlBu
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:44:27 PM",NA,"Navigation","da_lefse","Viewed","","Opened da_lefse tab."
+"2026-11-04 01:43:48 PM",16,"Differential analysis","Differential analysis","Completed successfully","Comparison: two
+Method: deseq2
+Select condition1 (Control): healthy_control
+Select condition2 (Test): Autism_spectrum_disorder
+Test correction: padj
+FDR / P-value threshold: 0.05
+Types of plot: 1
+Significant taxa in plot: selected
+Number of significant taxa in plot: 25
+Show labels (volcano / MA / Manhattan / heatmap): TRUE
+Post-hoc test: No
+ANCOM-BC2 prevalence cut-off: 0.1
+ALDEx2 Monte-Carlo samples: 128
+Colors: RdYlBu
+Output image format: .jpg","Differential analysis completed successfully."
+"2026-11-04 01:43:44 PM",NA,"Navigation","diff","Viewed","","Opened diff tab."
+"2026-11-04 01:43:41 PM",NA,"Navigation","div_beta","Viewed","","Opened div_beta tab."
+"2026-11-04 01:43:41 PM",NA,"Navigation","div_alpha","Viewed","","Opened div_alpha tab."
+"2026-11-04 01:43:36 PM",16,"Differential analysis","Differential analysis","Submitted","Comparison: two
+Method: deseq2
+Select condition1 (Control): healthy_control
+Select condition2 (Test): Autism_spectrum_disorder
+Test correction: padj
+FDR / P-value threshold: 0.05
+Types of plot: 1
+Significant taxa in plot: selected
+Number of significant taxa in plot: 25
+Show labels (volcano / MA / Manhattan / heatmap): TRUE
+Post-hoc test: No
+ANCOM-BC2 prevalence cut-off: 0.1
+ALDEx2 Monte-Carlo samples: 128
+Colors: RdYlBu
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:43:28 PM",NA,"Navigation","diff","Viewed","","Opened diff tab."
+"2026-11-04 01:43:26 PM",15,"Heatmap","Heatmap","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Taxa to include: topn
+Top N most variable taxa: 50
+Clustering method rows: complete
+Clustering method columns: complete
+Normalization method: scale
+Colors: RdYlBu
+Show row names: TRUE
+Row name size: 7
+Show column names: TRUE
+Column name size: 7
+Show row cladogram: TRUE
+Show column cladogram: TRUE
+Output image format: .jpg","Heatmap analysis completed successfully."
+"2026-11-04 01:43:25 PM",15,"Heatmap","Heatmap","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Taxa to include: topn
+Top N most variable taxa: 50
+Clustering method rows: complete
+Clustering method columns: complete
+Normalization method: scale
+Colors: RdYlBu
+Show row names: TRUE
+Row name size: 7
+Show column names: TRUE
+Column name size: 7
+Show row cladogram: TRUE
+Show column cladogram: TRUE
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:43:18 PM",NA,"Navigation","heatmap","Viewed","","Opened heatmap tab."
+"2026-11-04 01:42:59 PM",14,"Correlation","Co-occurrence network","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Association measure: spearman
+Top N taxa (by frequency): 50
+Edge |association| threshold: 0.3
+Compare two conditions: TRUE
+Output image format: .jpg","Co-occurrence network analysis completed successfully."
+"2026-11-04 01:42:54 PM",14,"Correlation","Co-occurrence network","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Association measure: spearman
+Top N taxa (by frequency): 50
+Edge |association| threshold: 0.3
+Compare two conditions: TRUE
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:42:50 PM",NA,"Navigation","corr_network","Viewed","","Opened corr_network tab."
+"2026-11-04 01:42:44 PM",13,"Correlation","Sample-based","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select condition(s): healthy_control
+Correlation methods: spearman
+Label size: 3
+Geom shapes: circle
+Output image format: .jpg","Sample correlation analysis completed successfully."
+"2026-11-04 01:42:37 PM",13,"Correlation","Sample-based","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select condition(s): healthy_control
+Correlation methods: spearman
+Label size: 3
+Geom shapes: circle
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:42:36 PM",NA,"Navigation","corr_sample","Viewed","","Opened corr_sample tab."
+"2026-11-04 01:42:17 PM",12,"Correlation","Taxa-based","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select condition(s): healthy_control
+Correlation methods: spearman
+Label size: 3
+Geom shapes: circle
+Taxa to include: topn
+Number of taxa (N): 50
+Output image format: .jpg","Taxa-condition correlation analysis completed successfully."
+"2026-11-04 01:42:16 PM",12,"Correlation","Taxa-based","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select condition(s): healthy_control
+Correlation methods: spearman
+Label size: 3
+Geom shapes: circle
+Taxa to include: topn
+Number of taxa (N): 50
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:42:08 PM",NA,"Navigation","corr_taxa","Viewed","","Opened corr_taxa tab."
+"2026-11-04 01:39:24 PM",11,"ML classifier","ML classifier","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Algorithm: glmnet
+Cross-validation folds: 10
+Training fraction: 0.8
+Feature importance: model
+Maximum features to permute: 50
+Permutations per feature: 20
+Maximum CPUs: 8
+Output image format: .jpg","ML classifier analysis completed successfully."
+"2026-11-04 01:34:47 PM",11,"ML classifier","ML classifier","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Algorithm: glmnet
+Cross-validation folds: 10
+Training fraction: 0.8
+Feature importance: model
+Maximum features to permute: 50
+Permutations per feature: 20
+Maximum CPUs: 8
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:34:42 PM",NA,"Navigation","dr_ml","Viewed","","Opened dr_ml tab."
+"2026-11-04 01:34:40 PM",10,"Dimension reduction","UMAP","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select method: counts
+Select k value (for graph construction): 2
+Colors: RdYlBu
+Output image format: .jpg","UMAP analysis completed successfully."
+"2026-11-04 01:34:35 PM",10,"Dimension reduction","UMAP","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select method: counts
+Select k value (for graph construction): 2
+Colors: RdYlBu
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:34:34 PM",NA,"Navigation","dr_umap","Viewed","","Opened dr_umap tab."
+"2026-11-04 01:34:33 PM",NA,"Navigation","dr_tsne","Viewed","","Opened dr_tsne tab."
+"2026-11-04 01:34:32 PM",NA,"Navigation","dr_pca3d","Viewed","","Opened dr_pca3d tab."
+"2026-11-04 01:34:30 PM",9,"Dimension reduction","t-SNE","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select method: counts
+Select dimension to display: 2
+Colors: RdYlBu
+Output image format: .jpg","t-SNE analysis completed successfully."
+"2026-11-04 01:34:30 PM",9,"Dimension reduction","t-SNE","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select method: counts
+Select dimension to display: 2
+Colors: RdYlBu
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:34:28 PM",NA,"Navigation","dr_tsne","Viewed","","Opened dr_tsne tab."
+"2026-11-04 01:34:27 PM",8,"Dimension reduction","PCA-3D","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Colors: RdYlBu","PCA-3D analysis completed successfully."
+"2026-11-04 01:34:27 PM",8,"Dimension reduction","PCA-3D","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Colors: RdYlBu","Submitted to the background R session."
+"2026-11-04 01:34:26 PM",NA,"Navigation","dr_pca3d","Viewed","","Opened dr_pca3d tab."
+"2026-11-04 01:34:24 PM",7,"Dimension reduction","PCA-2D","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Label: FALSE
+Label size: 3
+Frame: FALSE
+Colors: RdYlBu
+Output image format: .jpg","PCA-2D analysis completed successfully."
+"2026-11-04 01:34:23 PM",7,"Dimension reduction","PCA-2D","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Label: FALSE
+Label size: 3
+Frame: FALSE
+Colors: RdYlBu
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:34:22 PM",NA,"Navigation","dr_pca2d","Viewed","","Opened dr_pca2d tab."
+"2026-11-04 01:34:19 PM",6,"Diversity","Beta","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select diversity methods: bray
+Number of permutations: 99
+Square root of dissimilarities: FALSE
+Boxplot Wilcoxon test: No
+PERMANOVA p-value: No
+Select ordination based method: PCoA
+Colors: RdYlBu
+Output image format: .jpg","Beta diversity analysis completed successfully."
+"2026-11-04 01:34:17 PM",6,"Diversity","Beta","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select diversity methods: bray
+Number of permutations: 99
+Square root of dissimilarities: FALSE
+Boxplot Wilcoxon test: No
+PERMANOVA p-value: No
+Select ordination based method: PCoA
+Colors: RdYlBu
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:34:16 PM",NA,"Navigation","div_beta","Viewed","","Opened div_beta tab."
+"2026-11-04 01:34:13 PM",5,"Diversity","Alpha","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select Method: 8
+Wilcoxon test: No
+Types of plot: 1
+Colors: RdYlBu
+Output image format: .jpg","Alpha diversity analysis completed successfully."
+"2026-11-04 01:34:11 PM",5,"Diversity","Alpha","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Select Method: 8
+Wilcoxon test: No
+Types of plot: 1
+Colors: RdYlBu
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:34:07 PM",NA,"Navigation","div_alpha","Viewed","","Opened div_alpha tab."
+"2026-11-04 01:34:04 PM",4,"Distribution","Individual","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Types of plot: 1
+Colors: RdYlBu
+Number of top taxa (Max = 100): 15
+Output image format: .jpg","Sample abundance distribution completed successfully."
+"2026-11-04 01:34:03 PM",4,"Distribution","Individual","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Types of plot: 1
+Colors: RdYlBu
+Number of top taxa (Max = 100): 15
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:34:01 PM",NA,"Navigation","dist_individual","Viewed","","Opened dist_individual tab."
+"2026-11-04 01:30:58 PM",3,"Distribution","Group","Completed successfully","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Types of plot: 1
+Colors: RdYlBu
+Number of top taxa (Max = 100): 15
+Output image format: .jpg","Group abundance distribution completed successfully."
+"2026-11-04 01:30:57 PM",3,"Distribution","Group","Submitted","Selected input: DIAMOND / nr (TAXPASTA) / diamond_nr.tsv
+Types of plot: 1
+Colors: RdYlBu
+Number of top taxa (Max = 100): 15
+Output image format: .jpg","Submitted to the background R session."
+"2026-11-04 01:30:57 PM",NA,"Navigation","dist_group","Viewed","","Opened dist_group tab."
+"2026-11-04 01:30:52 PM",2,"Quality control","Quality control","Completed successfully","Minimum taxon prevalence (% of samples): 10
+Minimum total abundance per taxon: 10
+Minimum sample total (input units): 0
+Use filtered data for downstream analyses?: yes","Quality-control filtering completed successfully."
+"2026-11-04 01:30:51 PM",2,"Quality control","Quality control","Submitted","Minimum taxon prevalence (% of samples): 10
+Minimum total abundance per taxon: 10
+Minimum sample total (input units): 0
+Use filtered data for downstream analyses?: yes","Submitted to the background R session."
+"2026-11-04 01:30:49 PM",NA,"Navigation","qc","Viewed","","Opened qc tab."
+"2026-11-04 01:29:54 PM",1,"Whole metagenome","Load taxprofiler / MEGAN results","Completed successfully","Data source: upload
+Profiler / database: C:\Users\s.jagadesan\Documents\subu\MetaDAVis2\www\example_data\taxprofiler\GSE113540\centrifuge\centrifuge_centrifuge_phv.tsv
+Merged profiler table: diamond_nr.tsv
+Sample metadata (first column = sample ID): metadata.tsv
+Table format / profiler / database: diamond_nr.tsv
+Taxonomic rank: Species
+Metadata column for condition groups: condition
+Measurement scale: counts","Whole-metagenome profile import completed successfully."
+"2026-11-04 01:29:49 PM",1,"Whole metagenome","Load taxprofiler / MEGAN results","Submitted","Data source: upload
+Profiler / database: C:\Users\s.jagadesan\Documents\subu\MetaDAVis2\www\example_data\taxprofiler\GSE113540\centrifuge\centrifuge_centrifuge_phv.tsv
+Merged profiler table: diamond_nr.tsv
+Sample metadata (first column = sample ID): metadata.tsv
+Table format / profiler / database: diamond_nr.tsv
+Taxonomic rank: Species
+Metadata column for condition groups: condition
+Measurement scale: counts","Submitted to the background R session."
+"2026-11-04 01:28:48 PM",NA,"Navigation","tp_upload","Viewed","","Opened tp_upload tab."
+"2026-11-04 01:28:30 PM",NA,"Navigation","home","Viewed","","Opened home tab."
