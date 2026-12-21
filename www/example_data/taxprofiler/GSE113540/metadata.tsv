@@ -1,0 +1,61 @@
+sample	geo_sample	biosample	geo_accession	diagnosis	condition	library_layout	platform	instrument	tissue
+SRR7057620	GSM3108750	SAMN08971386	GSM3108750	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057621	GSM3108751	SAMN08971385	GSM3108751	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057622	GSM3108752	SAMN08971384	GSM3108752	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057623	GSM3108753	SAMN08971383	GSM3108753	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057624	GSM3108754	SAMN08971382	GSM3108754	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057625	GSM3108755	SAMN08971381	GSM3108755	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057626	GSM3108756	SAMN08971380	GSM3108756	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057627	GSM3108757	SAMN08971379	GSM3108757	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057628	GSM3108758	SAMN08971378	GSM3108758	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057629	GSM3108759	SAMN08971377	GSM3108759	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057630	GSM3108760	SAMN08971376	GSM3108760	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057631	GSM3108761	SAMN08971328	GSM3108761	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057632	GSM3108762	SAMN08971327	GSM3108762	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057633	GSM3108763	SAMN08971326	GSM3108763	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057634	GSM3108764	SAMN08971325	GSM3108764	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057635	GSM3108765	SAMN08971324	GSM3108765	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057636	GSM3108766	SAMN08971375	GSM3108766	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057637	GSM3108767	SAMN08971374	GSM3108767	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057638	GSM3108768	SAMN08971329	GSM3108768	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057639	GSM3108769	SAMN08971323	GSM3108769	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057640	GSM3108770	SAMN08971322	GSM3108770	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057641	GSM3108771	SAMN08971321	GSM3108771	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057642	GSM3108772	SAMN08971320	GSM3108772	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057643	GSM3108773	SAMN08971319	GSM3108773	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057644	GSM3108774	SAMN08971318	GSM3108774	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057645	GSM3108775	SAMN08971388	GSM3108775	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057646	GSM3108776	SAMN08971387	GSM3108776	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057647	GSM3108777	SAMN08971317	GSM3108777	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057648	GSM3108778	SAMN08971358	GSM3108778	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057649	GSM3108779	SAMN08971357	GSM3108779	healthy control	healthy_control	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057650	GSM3108780	SAMN08971356	GSM3108780	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057651	GSM3108781	SAMN08971355	GSM3108781	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057652	GSM3108782	SAMN08971354	GSM3108782	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057653	GSM3108783	SAMN08971353	GSM3108783	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057654	GSM3108784	SAMN08971352	GSM3108784	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057655	GSM3108785	SAMN08971351	GSM3108785	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057656	GSM3108786	SAMN08971350	GSM3108786	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057657	GSM3108787	SAMN08971349	GSM3108787	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057658	GSM3108788	SAMN08971348	GSM3108788	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057659	GSM3108789	SAMN08971347	GSM3108789	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057660	GSM3108790	SAMN08971346	GSM3108790	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057661	GSM3108791	SAMN08971345	GSM3108791	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057662	GSM3108792	SAMN08971344	GSM3108792	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057663	GSM3108793	SAMN08971343	GSM3108793	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057664	GSM3108794	SAMN08971342	GSM3108794	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057665	GSM3108795	SAMN08971341	GSM3108795	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057666	GSM3108796	SAMN08971340	GSM3108796	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057667	GSM3108797	SAMN08971339	GSM3108797	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057668	GSM3108798	SAMN08971338	GSM3108798	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057669	GSM3108799	SAMN08971337	GSM3108799	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057670	GSM3108800	SAMN08971336	GSM3108800	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057671	GSM3108801	SAMN08971335	GSM3108801	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057672	GSM3108802	SAMN08971334	GSM3108802	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057673	GSM3108803	SAMN08971333	GSM3108803	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057674	GSM3108804	SAMN08971332	GSM3108804	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057675	GSM3108805	SAMN08971331	GSM3108805	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057676	GSM3108806	SAMN08971330	GSM3108806	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057677	GSM3108807	SAMN08971373	GSM3108807	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057678	GSM3108808	SAMN08971372	GSM3108808	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
+SRR7057679	GSM3108809	SAMN08971371	GSM3108809	Autism spectrum disorder	Autism_spectrum_disorder	PAIRED	ILLUMINA	HiSeq X Ten	feces
